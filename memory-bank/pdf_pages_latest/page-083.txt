@@ -1,0 +1,4 @@
+     
+Flickering  light  above  bird  screen:   
+ Light  flickers  between  3  states:  full-power,  half-power,  no  power.  Could  be  tertiary  encoding?    
+  

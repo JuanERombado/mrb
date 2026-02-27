@@ -1,0 +1,26 @@
+HTTP/1.1 200 OK
+Date: Sat, 21 Feb 2026 01:44:25 GMT
+Content-Type: application/json; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+CF-RAY: 9d128ef8d82d27e0-DFW
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+allow: GET
+cf-edge-cache: cache,platform=wordpress
+link: <https://beast.travel/wp-json/>; rel="https://api.w.org/"
+vary: Accept-Encoding
+vary: Origin
+x-content-type-options: nosniff
+x-gateway-cache-key: 1771621292.61|https|beast.travel|/wp-json/wp/v2/pages?per_page=100&_fields=id,slug,status,link,title,modified,parent,menu_order
+x-gateway-cache-status: HIT
+x-gateway-request-id: 14fe9247d5475fa985e8ae8d96d61022
+x-gateway-skip-cache: 0
+x-robots-tag: noindex
+x-wp-total: 5
+x-wp-totalpages: 1
+cf-cache-status: DYNAMIC
+Set-Cookie: __cf_bm=TKZ0dvc.KFyVueNGhjJGMtnJLFsmOTgZEFs_f9Qf6as-1771638265-1.0.1.1-ogdEMWoHaCy6R2rI3r3q40C1JFV5ykrg63OiQHaExsl1wsxgLNanYAKRq94yGrjIxjEf7t4FQTX_cm6QCW3BoWR1IJPudLKviZ9hX79oZA0; path=/; expires=Sat, 21-Feb-26 02:14:25 GMT; domain=.beast.travel; HttpOnly; Secure; SameSite=None
+Server: cloudflare
+alt-svc: h3=":443"; ma=86400
+

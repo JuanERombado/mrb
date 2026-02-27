@@ -1,0 +1,5 @@
+model_id	definition	full_pairs	tail_pairs	known_full_pairs	insert_slots_if_between_answers	insert_slots_if_between_pair_chunks	wording_fit	source_support	notes
+M1	Adjacent over all Stage 1 answers (1-2,3-4,...)	25	1	18	25	24	medium	medium	"Most literal reading of ""answer pairs"" in a canonical list; includes unknown rows."
+M2	Adjacent over known-only Stage 1 answers	21	1	21	21	20	low	low	Uses solved-only filtering not stated in clue.
+M3	Screen+Bank block only (12 rows -> 6 pairs)	6	0	4	6	5	low	high	Hints explicitly pair screen puzzles with bank puzzles, but those are puzzle pairs, not answer pairs.
+M4	Commercial block only (12 rows -> 6 pairs)	6	0	5	6	5	low	low	No explicit hint language calls out commercial-only pairing.

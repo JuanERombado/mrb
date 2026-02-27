@@ -1,0 +1,36 @@
+Link  (most  likely  fake  despite  using  name  which  was  used  for  puzzles  in  other  platforms)  https://www.youtube.com/@BeastForce67  It’s  only  account  post(POSSIBLY  FAKE)://    1.  THE  FIRST  SENTENCE  IS  A  LIE.  2.  THERE  IS  NOTHING  HIDDEN  HERE.  3.  EVERY  VOWEL  YOU  SEE  IS  A  TRAP.  4.  CONSONANTS  ARE  SAFE  TO  TRUST.  5.  IGNORE  ALL  RULES  WRITTEN  IN  LOWERCASE.  6.  ONLY  UPPERCASE  MATTERS.  7.  THE  ANSWER  HAS  EXACTLY  13  LETTERS  AND  NO  SPACES.  8.  IT  APPEARS  IN  FULL  EXACTLY  ONCE  BUT  SCRAMBLED  ACROSS  THREE  LINES.  9.  LINE  1  CONTAINS  4  OF  THEM.  10.  LINE  3  CONTAINS  5  OF  THEM.  11.  LINE  5  CONTAINS  THE  REMAINING  4.  12.  EVERY  OTHER  CHARACTER  IS  NOISE.  13.  START  COUNTING  FROM  THE  BOTTOM.  14.  THE  REAL  MESSAGE  IS  THE  ONLY  ONE  THAT  WAS  NEVER  MENTIONED.  15.  CONGRATULATIONS  YOU  ALREADY  FAILED.  16.  NOW  TRY  AGAIN.  17.  WATCH  CAREFULLY  THE  VICTORY  PHRASE  IS  SPELLED  BACKWARDS  
+SOMEWHERE.
+ 18.  NO  IT  ISN'T.  19.  YES  IT  IS.  20.  NO   5  Vowels  start  each  line.  Answer  is  DETERMINATION   1.  Filtering:  Ignored  all  lowercase  text  and  focused  on  uppercase  consonants  and  vowels,  as  the  prompt  stated  "ONLY  
+UPPERCASE
+ 
+MATTERS."
+ 2.  Line  Identification:  Counted  sentences  from  the  bottom  as  instructed  ("START  COUNTING  FROM  THE  BOTTOM").  1.  Line  1  (Bottom):  "NO  IT  ISN'T.  YES  IT  IS.  NO."  2.  Line  3  (from  Bottom):  "CONGRATULATIONS  YOU  ALREADY  FAILED.  NOW  TRY  AGAIN."  3.  Line  5  (from  Bottom):  "START  COUNTING  FROM  THE  BOTTOM."  Letter  Extraction:
+ 4.  From  Line  1,  I  extracted  4  letters:  T,  I,  O,  N.  5.  From  Line  3,  I  extracted  5  letters:  D,  E,  T,  E,  R.  6.  From  Line  5,  I  extracted  4  letters:  M,  I,  N,  A.  3.  Message  Formation:  Combining  these  13  letters  (4  +  5  +  4)  and  unscrambling  them  reveals  the  word  DETERMINATION.  4.  Verification:  The  word  has  exactly  13  letters,  no  spaces,  was  never  mentioned  in  the  text,  and  its  components  appear  
+exactly
+ 
+once
+ 
+in
+ 
+the
+ 
+specified
+ 
+lines
+ 
+(given
+ 
+the
+ 
+constraints
+ 
+of
+ 
+the
+ 
+other
+ 
+letters)
+ 
+ 
+ 

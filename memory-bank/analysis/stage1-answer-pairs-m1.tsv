@@ -1,0 +1,27 @@
+pair_id	left_index	left_category	left_location_raw	left_location_norm	left_known	right_index	right_category	right_location_raw	right_location_norm	right_known	pair_status
+1	1	Playlist	MAPUTO	MAPUTO	1	2	Screen 1 + Bank	BENIN CITY?	BENIN CITY	1	both_known
+2	3	Screen 2 + Bank	SEOUL	SEOUL	1	4	Screen 3 + Bank	CAIRO	CAIRO	1	both_known
+3	5	Screen 4 + Bank	UPPER HUTT	UPPER HUTT	1	6	Screen 5 + Bank	ANKARA	ANKARA	1	both_known
+4	7	Screen 6 + Bank	TBILISI?	TBILISI	1	8	Screen 7 + Bank	TOAD SUCK, AR	TOAD SUCK AR	1	both_known
+5	9	Screen 8 + Bank	TIJUANA	TIJUANA	1	10	Screen 9 + Bank	???		0	one_known
+6	11	Screen 10 + Bank	???		0	12	Screen 11 + Bank	???		0	both_unknown
+7	13	Screen 12 + Bank	MOSCOW	MOSCOW	1	14	Commercial	ACCRA	ACCRA	1	both_known
+8	15	Commercial	KABUL	KABUL	1	16	Commercial	ARLES	ARLES	1	both_known
+9	17	Commercial	KUPANG	KUPANG	1	18	Commercial	LAHORE	LAHORE	1	both_known
+10	19	Commercial	LIMA	LIMA	1	20	Commercial	TASHKENT	TASHKENT	1	both_known
+11	21	Commercial	TALLINN	TALLINN	1	22	Commercial	NEW ORLEANS?	NEW ORLEANS	1	both_known
+12	23	Commercial	YELLOWSTONE?	YELLOWSTONE	1	24	Commercial	???		0	one_known
+13	25	Commercial	???		0	26	Gift	ALGIERS	ALGIERS	1	one_known
+14	27	Gift	TAMPA	TAMPA	1	28	Gift	WICHITA	WICHITA	1	both_known
+15	29	Gift	TIERRA DEL FUEGO	TIERRA DEL FUEGO	1	30	Gift	DEKALB	DEKALB	1	both_known
+16	31	Gift	MONTREAL	MONTREAL	1	32	Gift	CAIRNS, QUEENSLAND	CAIRNS QUEENSLAND	1	both_known
+17	33	Gift	DIVO	DIVO	1	34	Gift	COPENHAGEN	COPENHAGEN	1	both_known
+18	35	Gift	BUFFALO	BUFFALO	1	36	Gift Unifier	???		0	one_known
+19	37	YT Short	QUITO, Ecuador	QUITO ECUADOR	1	38	YT Short	???		0	one_known
+20	39	SF: BTS (A1)	MALÉ, Maldives?	MAL MALDIVES	1	40	SF: BTS (A2)	ITURUP	ITURUP	1	both_known
+21	41	SF: BTS (A3)	YELLOWKNIFE	YELLOWKNIFE	1	42	SF: BTS (A4)	THANE, India?	THANE INDIA	1	both_known
+22	43	SF: Physical (B1)	NAZARÉ	NAZAR	1	44	SF: Physical (B2)	NOME	NOME	1	both_known
+23	45	SF: Physical (B3)	DIMTU	DIMTU	1	46	SF: Site (C1)	???		0	one_known
+24	47	SF: Site (C2)	BABYLON?	BABYLON	1	48	Lone Shark	HEARD ISLAND	HEARD ISLAND	1	both_known
+25	49	Lone Shark	ILE DE LA POSSESSION	ILE DE LA POSSESSION	1	50	Lone Shark	ASCENSION ISLAND	ASCENSION ISLAND	1	both_known
+26	51	Crossword	EYJAFJALLAJOKULL	EYJAFJALLAJOKULL	1						tail

@@ -1,0 +1,18 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local scratch
+*.tmp
+*.log
+
+# This file exceeds GitHub's normal 100 MB upload limit.
+The Mr. Beast Files (2).pdf
+
+# Preserve nested repo metadata locally without turning it into a submodule.
+memory-bank/raw/delfinadap-repo/.git.disabled/

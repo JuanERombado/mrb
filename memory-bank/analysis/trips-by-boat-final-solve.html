@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trips by Boat - Final Solve Progress</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-soft: #111827;
+      --panel: #172033;
+      --text: #e5edf7;
+      --muted: #9fb0c7;
+      --accent: #2dd4bf;
+      --warn: #f59e0b;
+      --ok: #22c55e;
+      --line: #2a3b56;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 8% -10%, #1c2a44 0%, transparent 60%),
+        radial-gradient(1000px 500px at 100% 0%, #1f3542 0%, transparent 58%),
+        linear-gradient(180deg, var(--bg) 0%, #0b1220 100%);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+
+    .hero {
+      background: linear-gradient(140deg, #18243a, #12273a);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 18px 16px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      letter-spacing: 0.2px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      background: #122033;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+
+    .chip.ok { color: #b6f5df; border-color: #1d5a49; background: #12362e; }
+    .chip.warn { color: #ffe1ab; border-color: #6b4a1d; background: #3a2a14; }
+    .chip.focus { color: #b7f3ea; border-color: #1d5a49; background: #13353b; }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      margin-top: 14px;
+    }
+
+    .card {
+      grid-column: span 12;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: #dbebff;
+      letter-spacing: 0.2px;
+    }
+
+    .mono {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.92rem;
+      line-height: 1.45;
+      color: #d6f4ff;
+      background: #0f1b2e;
+      border: 1px solid #27405e;
+      border-radius: 10px;
+      padding: 10px;
+      overflow-wrap: anywhere;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--text);
+    }
+
+    li { margin: 4px 0; line-height: 1.35; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border-bottom: 1px solid #2a3d5d;
+      padding: 8px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th { color: #cbe0ff; font-weight: 600; }
+    td { color: #d9e6f7; }
+
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 0.78rem;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .pill.locked { color: #b6f5df; background: #12362e; border-color: #1d5a49; }
+    .pill.candidate { color: #d9f3ff; background: #18354f; border-color: #2a5f84; }
+    .pill.deduced { color: #ffeec9; background: #3e2e14; border-color: #7b5a22; }
+    .pill.multi { color: #eddcff; background: #34244a; border-color: #5a3e7f; }
+    .pill.blocked { color: #ffe1ab; background: #3a2a14; border-color: #6b4a1d; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .links {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .links a:hover { text-decoration: underline; }
+
+    .note {
+      color: #b9cae0;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    .key-grid {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(13, minmax(0, 1fr));
+      gap: 4px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.72rem;
+      color: #d7e8ff;
+    }
+
+    .key-cell {
+      border: 1px solid #2f4768;
+      background: #10233b;
+      border-radius: 5px;
+      padding: 4px 3px;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .mirror-summary {
+      margin-top: 4px;
+      margin-bottom: 10px;
+      color: #c7d8ee;
+      font-size: 0.88rem;
+    }
+
+    .mirror-board {
+      border: 1px solid #2a3d5d;
+      border-radius: 10px;
+      background: #101b2f;
+      max-height: 68vh;
+      overflow: auto;
+    }
+
+    .mirror-line {
+      display: grid;
+      grid-template-columns: 44px 158px minmax(320px, 1fr) minmax(230px, 1fr);
+      gap: 8px;
+      align-items: center;
+      padding: 8px 10px;
+      border-bottom: 1px solid #1e2f4c;
+    }
+
+    .mirror-line:nth-child(2n) { background: #0e1829; }
+
+    .line-no {
+      font-family: Consolas, "Courier New", monospace;
+      color: #9fb6d8;
+      font-size: 0.85rem;
+    }
+
+    .token-cell {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .token-chip {
+      display: inline-block;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 0.72rem;
+      line-height: 1.1;
+      font-family: Consolas, "Courier New", monospace;
+      white-space: nowrap;
+    }
+
+    .token-letter {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.76rem;
+      color: #d8ebff;
+      border: 1px solid #35577d;
+      border-radius: 4px;
+      min-width: 20px;
+      text-align: center;
+      padding: 2px 4px;
+      background: #10233d;
+    }
+
+    .token-brown { background: #493528; border-color: #6f5240; color: #f3e2d6; }
+    .token-silver { background: #3a444d; border-color: #657787; color: #eff7ff; }
+    .token-purple { background: #4e3b77; border-color: #7760ad; color: #eee5ff; }
+    .token-green { background: #214f42; border-color: #3d8873; color: #dffbec; }
+    .token-gold { background: #5b4a1e; border-color: #8b7029; color: #fff3cf; }
+    .token-red { background: #5b2020; border-color: #8f3b3b; color: #ffe8e8; }
+    .token-blue { background: #1e3b6a; border-color: #3862a1; color: #e5f0ff; }
+    .token-black { background: #1b1b1b; border-color: #505050; color: #f2f2f2; }
+    .token-yellow { background: #55480e; border-color: #8a7620; color: #fff8d7; }
+
+    .slots {
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+
+    .slot-group {
+      display: inline-flex;
+      gap: 1px;
+      margin-right: 6px;
+    }
+
+    .slot-group:last-child { margin-right: 0; }
+
+    .slot {
+      width: 12px;
+      height: 12px;
+      border: 1px solid #40567d;
+      background: #13233c;
+      border-radius: 1px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8px;
+      color: #f7fbff;
+      line-height: 1;
+      font-family: Consolas, "Courier New", monospace;
+    }
+
+    .icon-slot {
+      border-color: #7ea3d3;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+      font-weight: 700;
+    }
+
+    .line-fill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 22px;
+    }
+
+    .fill-text {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.82rem;
+      color: #d7e6fa;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+      .mirror-line {
+        grid-template-columns: 40px 1fr;
+        gap: 6px;
+      }
+      .slots { grid-column: 1 / -1; }
+      .line-fill { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Trips by Boat - Final Solve Progress</h1>
+      <div class="meta">
+        Live working document for the endgame path only.<br />
+        Last updated: <strong>2026-02-21</strong>
+      </div>
+      <div class="chips">
+        <span class="chip focus">Scope: Endgame only</span>
+        <span class="chip ok">Boat instruction decoded</span>
+        <span class="chip ok">Boat labels resolved</span>
+        <span class="chip warn">Final code phrase still blocked</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Current Instruction</h2>
+        <div class="mono">IN JIMMY'S VAULT, FIRST PART STICKS ROAMY RESULTS IN BETWEEN STAGE ONE ANSWER PAIRS. LAST PART HE SHOWED AT START.</div>
+      </article>
+
+      <article class="card">
+        <h2>Hypothetical Final Solve (Key Letters Only)</h2>
+        <p class="note">
+          This strips each row down to only the icon-slot letter (one letter per row, in line order), to keep endgame assembly noise-free.
+        </p>
+        <div class="mono" id="key-letter-stream">Loading key-letter stream...</div>
+        <div class="mono" id="key-letter-interpret" style="margin-top:8px;">Loading interpretation...</div>
+        <div class="key-grid" id="key-letter-grid"></div>
+      </article>
+
+      <article class="card">
+        <h2>Confirmed Constants</h2>
+        <div class="two-col">
+          <div>
+            <ul>
+              <li>91 total lines on Trips by Boat.</li>
+              <li>Icon counts: 51 boat, 15 car, 9 horse, 16 plane.</li>
+              <li>ROAMY = Beast Travel mascot (human-confirmed).</li>
+            </ul>
+          </div>
+          <div>
+            <ul>
+              <li>Brown = THE PIONEER (THE GREAT ROUNDUP)</li>
+              <li>Silver = THE TIVOLI (THE SKY COLOSSUS)</li>
+              <li>Purple = THE ALBION (THE MAGIC RING)</li>
+              <li>Green = THE VEGA (THE FLYING SAUCER)</li>
+              <li>Gold = THE SPHINX (THE EYE OF HORUS)</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Car Mapping Progress (Main Blocker)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Line</th>
+              <th>Pattern</th>
+              <th>Status</th>
+              <th>Current mapping</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>5-4</td><td><span class="pill locked">locked</span></td><td>MOSUL IRAQ</td></tr>
+            <tr><td>4</td><td>7-6</td><td><span class="pill locked">locked</span></td><td>ARZAMAS RUSSIA</td></tr>
+            <tr><td>5</td><td>6-7</td><td><span class="pill locked">locked</span></td><td>CASPER WYOMING</td></tr>
+            <tr><td>6</td><td>7</td><td><span class="pill blocked">open</span></td><td>unresolved car clue</td></tr>
+            <tr><td>7</td><td>5-5</td><td><span class="pill candidate">candidate</span></td><td>GENOA ITALY (from clue-board image)</td></tr>
+            <tr><td>11</td><td>7-6</td><td><span class="pill locked">locked</span></td><td>GIRESUN TURKEY</td></tr>
+            <tr><td>15</td><td>4-10</td><td><span class="pill locked">locked</span></td><td>BAKU AZERBAIJAN</td></tr>
+            <tr><td>25</td><td>5-5</td><td><span class="pill locked">locked</span></td><td>SURAT INDIA</td></tr>
+            <tr><td>26</td><td>10-6</td><td><span class="pill locked">locked</span></td><td>LASCENSION QUEBEC</td></tr>
+            <tr><td>32</td><td>5-9</td><td><span class="pill blocked">open</span></td><td>unresolved car clue</td></tr>
+            <tr><td>33</td><td>6-6</td><td><span class="pill locked">locked</span></td><td>BEATTY NEVADA</td></tr>
+            <tr><td>37</td><td>4-7</td><td><span class="pill blocked">open</span></td><td>unresolved car clue</td></tr>
+            <tr><td>41</td><td>8-6</td><td><span class="pill locked">locked</span></td><td>ISTANBUL TURKEY</td></tr>
+            <tr><td>43</td><td>5-6</td><td><span class="pill locked">locked</span></td><td>VISBY SWEDEN</td></tr>
+            <tr><td>66</td><td>9-8</td><td><span class="pill locked">locked</span></td><td>MARQUETTE MICHIGAN</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="card">
+        <h2>Open Rebus Labels Behind the Remaining Unresolved Car Rows</h2>
+        <ul>
+          <li>FURFURACEOUS -> Home of Peace</li>
+          <li>HEKISTOTHERM -> Capital of the Plains</li>
+          <li>SALAMANDROID -> Lady of the Sea</li>
+          <li>SCAPULOMANCY -> Island of Death</li>
+          <li>Line 7 candidate now: GENOA ITALY (black car at Y-position).</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>What Is Blocking the Final Code Phrase</h2>
+        <p class="note">
+          The main unresolved step is the exact assembly transform for:
+          "sticks roamy results in between stage one answer pairs"
+          plus the exact source target for:
+          "last part he showed at start."
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Count Sanity Check</h2>
+        <ul>
+          <li>Stage 1 answers: 51</li>
+          <li>Pairwise from Stage 1: 25 full pairs + 1 tail</li>
+          <li>Non-boat beast.travel rows (Roamy results candidate set): 40</li>
+        </ul>
+        <p class="note">
+          This mismatch implies the insertion unit is still ambiguous
+          (entire results, selected subset, or extracted letter units).
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>HTML Inspection Findings</h2>
+        <ul>
+          <li>Trips-by-Boat hidden blocks only contain: <code>THERE ARE NO PUZZLES HIDING IN THE CODE. -SHANE</code>.</li>
+          <li>Salesforce home page did not expose additional hidden puzzle payload in comments/hidden markup.</li>
+          <li>Result: no new hidden-code clue extracted from these two pages in this pass.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Hypothesis Tracker</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Status</th>
+              <th>Hypothesis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>H1</td>
+              <td><span class="pill blocked">in progress</span></td>
+              <td>Stage 1 "answer pairs" means pairwise index order from <code>stage1-delfinadap-51.tsv</code>.</td>
+            </tr>
+            <tr>
+              <td>H2</td>
+              <td><span class="pill blocked">in progress</span></td>
+              <td>"Roamy results" means beast.travel result strings inserted between Stage 1 answer pairs.</td>
+            </tr>
+            <tr>
+              <td>H3</td>
+              <td><span class="pill blocked">open</span></td>
+              <td>"Last part he showed at start" target source is not yet fixed (commercial vs bank vs site).</td>
+            </tr>
+            <tr>
+              <td>H4</td>
+              <td><span class="pill blocked">open</span></td>
+              <td>Final submit format likely normalized uppercase without punctuation/diacritics.</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="card">
+        <h2>Open Boat Multi-Candidate Rows</h2>
+        <p class="note">
+          These are the four boat rows that still have multiple geometry-valid options.
+          No boat row is currently zero-candidate.
+        </p>
+        <ul>
+          <li>L8 (`8-8`, S at word2 pos4): BOBONONG BOTSWANA | COLUMBIA MISSOURI | GABORONE BOTSWANA | RAMOTSWA BOTSWANA | TLOKWENG BOTSWANA</li>
+          <li>L16 (`7-7`, R at word1 pos7): CALABAR NIGERIA | JUPITER FLORIDA | SHKODER ALBANIA | TANGIER MOROCCO | WETZLAR GERMANY | WINDSOR ONTARIO</li>
+          <li>L28 (`10-5`, S at word1 pos6): ANKLESHWAR INDIA | CHALISGAON INDIA | FORBESGANJ INDIA | KATSUSHIKA JAPAN | NAWANSHAHR INDIA | SANKESHWAR INDIA</li>
+          <li>L57 (`5-5`, E at word2 pos2): SEOUL SEOUL | DELHI DELHI | PATAN NEPAL | PLANO TEXAS | RUIRU KENYA | SANAA YEMEN | THIKA KENYA</li>
+        </ul>
+        <p class="note">
+          Current highest-confidence lead from clue-corpus overlap: <code>L57 -> SEOUL SEOUL</code> (still retained as multi pending direct board evidence).
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Trips by Boat Mirror (Line Geometry + Progress)</h2>
+        <p class="note">
+          This mirrors the 91-line boat layout geometry (slot lengths + icon position), so missing rows are easier to eyeball.
+          Fill status and selections are loaded from the reconciled candidate matrix.
+        </p>
+        <div class="mirror-summary" id="mirror-summary">Loading mirror...</div>
+        <div class="mirror-board" id="mirror-board"></div>
+      </article>
+
+      <article class="card">
+        <h2>Row Candidate Matrix (All 91 Lines)</h2>
+        <p class="note">
+          Each line keeps all surviving candidates. `deduced` means a single option remained after a strict uniqueness pass.
+          Rows sourced from `atlas.hypothesis` are provisional and remain low-confidence until source-backed.
+        </p>
+        <div class="mirror-board">
+          <table id="candidate-matrix-table">
+            <thead>
+              <tr>
+                <th>Line</th>
+                <th>Mode</th>
+                <th>Pattern</th>
+                <th>Status</th>
+                <th>Selected</th>
+                <th>Candidates</th>
+              </tr>
+            </thead>
+            <tbody id="candidate-matrix-body">
+              <tr><td colspan="6">Loading candidates...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Linked Working Files</h2>
+        <div class="links">
+          <div>Source notes: <a href="trips-by-boat-final-solve.md">trips-by-boat-final-solve.md</a></div>
+          <div>Human clarification queue: <a href="trips-by-boat-human-questions.md">trips-by-boat-human-questions.md</a></div>
+          <div>Main tracker: <a href="current-findings.md">current-findings.md</a></div>
+          <div>Stage 1 pair input: <a href="stage1-answer-pairs.tsv">stage1-answer-pairs.tsv</a></div>
+          <div>Geometry source: <a href="../parsed/trips-by-boat-geometry.tsv">../parsed/trips-by-boat-geometry.tsv</a></div>
+          <div>Reconciled candidates (JSON): <a href="trips-by-boat-row-candidates-reconciled.json">trips-by-boat-row-candidates-reconciled.json</a></div>
+          <div>Reconciled candidates (TSV): <a href="trips-by-boat-row-candidates-reconciled.tsv">trips-by-boat-row-candidates-reconciled.tsv</a></div>
+          <div>Candidate matrix (1 row per line): <a href="trips-by-boat-row-candidate-matrix.tsv">trips-by-boat-row-candidate-matrix.tsv</a></div>
+          <div>Reconciliation summary: <a href="trips-by-boat-row-candidates-summary.md">trips-by-boat-row-candidates-summary.md</a></div>
+          <div>Focused attack notes: <a href="trips-by-boat-open-boat-focused-attack.md">trips-by-boat-open-boat-focused-attack.md</a></div>
+          <div>Open-boat ranking (TSV): <a href="open-boat-candidate-ranking.tsv">open-boat-candidate-ranking.tsv</a></div>
+          <div>Open-boat ranking notes: <a href="open-boat-candidate-ranking.md">open-boat-candidate-ranking.md</a></div>
+          <div>Random-clues assessment: <a href="random-clues-assessment.md">random-clues-assessment.md</a></div>
+          <div>Hint #13 card playbook: <a href="hint13-puzzle-card-playbook.md">hint13-puzzle-card-playbook.md</a></div>
+          <div>Hint #13 candidate matrix: <a href="hint13-candidate-matrix.tsv">hint13-candidate-matrix.tsv</a></div>
+          <div>Hint #13 short prompts (<=500): <a href="hint13-500char-prompts.md">hint13-500char-prompts.md</a></div>
+          <div>Hint #15 impact memo: <a href="hint15-frontier-impact.md">hint15-frontier-impact.md</a></div>
+          <div>Million Sudoku tracker: <a href="million-sudoku-tracker.tsv">million-sudoku-tracker.tsv</a></div>
+          <div>OpenClaw monitor brief: <a href="openclaw-monitor-context.md">openclaw-monitor-context.md</a></div>
+          <div>OpenClaw findings log: <a href="openclaw-findings-log.md">openclaw-findings-log.md</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Recent Updates</h2>
+        <ul>
+          <li>2026-02-24: Ingested Salesforce <code>HINT #15</code> (dated <code>FEB 23</code>) from live source. Confirmed two major unsolved tracks: the location-names operation and the million-Sudoku branch that produces a Stage 1 answer.</li>
+          <li>2026-02-24: Added <code>hint15-frontier-impact.md</code> and shifted plan to parallel tracks (location-name assembly + Sudoku extraction) before final one-shot code attempts.</li>
+          <li>2026-02-24: Added <code>million-sudoku-tracker.tsv</code> seeded with IDs <code>000001</code> to <code>000025</code> for systematic intake of isolation/subtotal/total evidence.</li>
+          <li>2026-02-22: Rechecked after PDF refresh (<code>The Mr. Beast Files (2).pdf</code>, 311 pages). Core 91-letter instruction remains present; no deterministic replacement endgame instruction found.</li>
+          <li>2026-02-22: Logged hard Puzzle Card constraints (500-char message limit, no cross-card memory) and added a compact prompt pack for self-contained in-card A/B testing.</li>
+          <li>2026-02-22: Added structured Hint #13 candidate matrix and shifted next loop to A/B Puzzle Card comparisons (same game, different representation assumptions).</li>
+          <li>2026-02-22: Logged Puzzle Card transcript behavior: direct confirmations refused, but Slackbot requests structured candidate-card entries and will critique reasoning/process.</li>
+          <li>2026-02-22: Added <code>hint13-puzzle-card-playbook.md</code> with copy/paste candidate-card template and first candidate set for Hint #13.</li>
+          <li>2026-02-22: Ingested Salesforce <code>HINT #13</code> (dated <code>FEB 21</code>): Puzzle Card now exposes an assortment of options for one repeated logic-puzzle type; strategy updated toward option-pool modeling.</li>
+          <li>2026-02-21: Added random-clues reassessment notes; latest crops reconfirm anchors but do not collapse unresolved boat multi rows (L8/L16/L28/L57).</li>
+          <li>2026-02-21: Re-synced docs and dashboard to live reconciliation counts: 84 single, 4 multi, 3 zero.</li>
+          <li>2026-02-21: Refreshed Google Doc snapshot to <code>google-doc-main-latest.txt</code> and re-ranked unresolved boat pools.</li>
+          <li>2026-02-21: Added explicit open-boat multi-candidate card (L8/L16/L28/L57) with current shortlist per row.</li>
+          <li>2026-02-21: Screenshot-backed promotions: line 13 -> LOWER HUTT NEW ZEALAND, line 22 -> DIVO COT EDIVOIRE, line 70 -> DEKALB ILLINOIS.</li>
+          <li>2026-02-21: Focused open-boat attack promoted candidates for lines 17, 50, 74, and 76.</li>
+          <li>2026-02-21: Added key-letter-only hypothetical final solve section (91-letter stream + interpretation).</li>
+          <li>2026-02-21: Added reconciliation pipeline with strict uniqueness pass for row candidates.</li>
+          <li>2026-02-21: Added matrix files to store multiple candidates per line in clean TSV/JSON forms.</li>
+          <li>2026-02-21: Promoted line 71 to TOADSUCK ARKANSAS using concatenated city-token formatting.</li>
+          <li>2026-02-21: Deduced line 79 as MOSCOW RUSSIA and line 83 as YELLOWSTONE via uniqueness filtering.</li>
+          <li>2026-02-21: Created dedicated endgame-only monitoring workflow.</li>
+          <li>2026-02-21: Added explicit hypothesis tracker (H1-H4).</li>
+          <li>2026-02-21: Logged user-provided clarification that ROAMY is the mascot.</li>
+          <li>2026-02-21: Generated canonical Stage 1 pair input file for assembly tests.</li>
+          <li>2026-02-21: Imported Google Doc snapshot for local searchable reference.</li>
+          <li>2026-02-21: Added 91-line Trips-by-Boat mirror board with icon-slot geometry.</li>
+          <li>2026-02-21: Promoted line 7 car mapping candidate to GENOA ITALY from clue-board image.</li>
+          <li>2026-02-21: Added candidate late lines 87/89/90/91 from new clue-board screenshots.</li>
+          <li>2026-02-21: Completed hidden HTML inspection pass for Trips-by-Boat and Salesforce home pages.</li>
+        </ul>
+      </article>
+    </section>
+  </div>
+  <script id="mirror-geometry-json" type="application/json">[{"line":"1","icon":"RED_CAR","group_lengths":"5-4","icon_group":"2","icon_pos_in_group":"1"},{"line":"2","icon":"GREEN_PLANE","group_lengths":"9-5-8","icon_group":"2","icon_pos_in_group":"1"},{"line":"3","icon":"BLUE_PLANE","group_lengths":"7-10","icon_group":"1","icon_pos_in_group":"6"},{"line":"4","icon":"RED_CAR","group_lengths":"7-6","icon_group":"2","icon_pos_in_group":"5"},{"line":"5","icon":"PURPLE_CAR","group_lengths":"6-7","icon_group":"2","icon_pos_in_group":"4"},{"line":"6","icon":"PURPLE_CAR","group_lengths":"7","icon_group":"1","icon_pos_in_group":"1"},{"line":"7","icon":"BLACK_CAR","group_lengths":"5-5","icon_group":"2","icon_pos_in_group":"5"},{"line":"8","icon":"GREEN_BOAT","group_lengths":"8-8","icon_group":"2","icon_pos_in_group":"4"},{"line":"9","icon":"GREEN_HORSE","group_lengths":"4-6-6","icon_group":"1","icon_pos_in_group":"3"},{"line":"10","icon":"BROWN_BOAT","group_lengths":"5-11","icon_group":"2","icon_pos_in_group":"5"},{"line":"11","icon":"YELLOW_CAR","group_lengths":"7-6","icon_group":"1","icon_pos_in_group":"6"},{"line":"12","icon":"PURPLE_PLANE","group_lengths":"3-6-2-7-9","icon_group":"2","icon_pos_in_group":"6"},{"line":"13","icon":"PURPLE_BOAT","group_lengths":"5-4-3-7","icon_group":"2","icon_pos_in_group":"3"},{"line":"14","icon":"BLACK_PLANE","group_lengths":"5-10-4","icon_group":"1","icon_pos_in_group":"5"},{"line":"15","icon":"RED_CAR","group_lengths":"4-10","icon_group":"2","icon_pos_in_group":"7"},{"line":"16","icon":"SILVER_BOAT","group_lengths":"7-7","icon_group":"1","icon_pos_in_group":"7"},{"line":"17","icon":"GREEN_BOAT","group_lengths":"5-7","icon_group":"1","icon_pos_in_group":"1"},{"line":"18","icon":"PURPLE_BOAT","group_lengths":"5-5","icon_group":"2","icon_pos_in_group":"5"},{"line":"19","icon":"YELLOW_PLANE","group_lengths":"4-5","icon_group":"1","icon_pos_in_group":"1"},{"line":"20","icon":"BROWN_BOAT","group_lengths":"7-3-4","icon_group":"1","icon_pos_in_group":"5"},{"line":"21","icon":"SILVER_BOAT","group_lengths":"6-3-5","icon_group":"1","icon_pos_in_group":"5"},{"line":"22","icon":"PURPLE_BOAT","group_lengths":"4-3-8","icon_group":"2","icon_pos_in_group":"3"},{"line":"23","icon":"GREEN_BOAT","group_lengths":"4-6","icon_group":"2","icon_pos_in_group":"4"},{"line":"24","icon":"PURPLE_BOAT","group_lengths":"7-7","icon_group":"2","icon_pos_in_group":"3"},{"line":"25","icon":"RED_CAR","group_lengths":"5-5","icon_group":"2","icon_pos_in_group":"4"},{"line":"26","icon":"BLUE_CAR","group_lengths":"10-6","icon_group":"1","icon_pos_in_group":"4"},{"line":"27","icon":"BLACK_HORSE","group_lengths":"7-6","icon_group":"2","icon_pos_in_group":"4"},{"line":"28","icon":"GREEN_BOAT","group_lengths":"10-5","icon_group":"1","icon_pos_in_group":"6"},{"line":"29","icon":"SILVER_BOAT","group_lengths":"5-6","icon_group":"1","icon_pos_in_group":"4"},{"line":"30","icon":"RED_PLANE","group_lengths":"9-6","icon_group":"1","icon_pos_in_group":"6"},{"line":"31","icon":"BROWN_BOAT","group_lengths":"16-7","icon_group":"1","icon_pos_in_group":"10"},{"line":"32","icon":"PURPLE_CAR","group_lengths":"5-9","icon_group":"1","icon_pos_in_group":"1"},{"line":"33","icon":"BLACK_CAR","group_lengths":"6-6","icon_group":"1","icon_pos_in_group":"6"},{"line":"34","icon":"SILVER_BOAT","group_lengths":"4-4","icon_group":"2","icon_pos_in_group":"3"},{"line":"35","icon":"GOLD_BOAT","group_lengths":"10-7","icon_group":"1","icon_pos_in_group":"9"},{"line":"36","icon":"GREEN_BOAT","group_lengths":"7-7","icon_group":"1","icon_pos_in_group":"7"},{"line":"37","icon":"YELLOW_CAR","group_lengths":"4-7","icon_group":"1","icon_pos_in_group":"2"},{"line":"38","icon":"PURPLE_PLANE","group_lengths":"5-5-9","icon_group":"3","icon_pos_in_group":"7"},{"line":"39","icon":"PURPLE_BOAT","group_lengths":"5-7","icon_group":"1","icon_pos_in_group":"4"},{"line":"40","icon":"GREEN_BOAT","group_lengths":"5-6","icon_group":"1","icon_pos_in_group":"5"},{"line":"41","icon":"RED_CAR","group_lengths":"8-6","icon_group":"1","icon_pos_in_group":"1"},{"line":"42","icon":"GREEN_PLANE","group_lengths":"6-6","icon_group":"1","icon_pos_in_group":"3"},{"line":"43","icon":"GREEN_CAR","group_lengths":"5-6","icon_group":"1","icon_pos_in_group":"4"},{"line":"44","icon":"GOLD_BOAT","group_lengths":"9-6","icon_group":"1","icon_pos_in_group":"4"},{"line":"45","icon":"PURPLE_BOAT","group_lengths":"6-6","icon_group":"1","icon_pos_in_group":"2"},{"line":"46","icon":"YELLOW_HORSE","group_lengths":"12-3-7","icon_group":"2","icon_pos_in_group":"3"},{"line":"47","icon":"GOLD_BOAT","group_lengths":"3-7-9","icon_group":"2","icon_pos_in_group":"4"},{"line":"48","icon":"GOLD_BOAT","group_lengths":"4-8","icon_group":"2","icon_pos_in_group":"7"},{"line":"49","icon":"GREEN_PLANE","group_lengths":"9-8","icon_group":"1","icon_pos_in_group":"5"},{"line":"50","icon":"GREEN_BOAT","group_lengths":"10-7","icon_group":"1","icon_pos_in_group":"3"},{"line":"51","icon":"PURPLE_BOAT","group_lengths":"6-10","icon_group":"1","icon_pos_in_group":"5"},{"line":"52","icon":"BROWN_BOAT","group_lengths":"6-6","icon_group":"1","icon_pos_in_group":"6"},{"line":"53","icon":"PURPLE_HORSE","group_lengths":"7-6-8","icon_group":"3","icon_pos_in_group":"6"},{"line":"54","icon":"GOLD_BOAT","group_lengths":"5-4","icon_group":"2","icon_pos_in_group":"4"},{"line":"55","icon":"RED_PLANE","group_lengths":"9-7","icon_group":"2","icon_pos_in_group":"4"},{"line":"56","icon":"GREEN_PLANE","group_lengths":"8-7","icon_group":"1","icon_pos_in_group":"5"},{"line":"57","icon":"GOLD_BOAT","group_lengths":"5-5","icon_group":"2","icon_pos_in_group":"2"},{"line":"58","icon":"BROWN_BOAT","group_lengths":"6-9","icon_group":"1","icon_pos_in_group":"4"},{"line":"59","icon":"GREEN_PLANE","group_lengths":"7-7","icon_group":"1","icon_pos_in_group":"5"},{"line":"60","icon":"GREEN_BOAT","group_lengths":"6-8","icon_group":"2","icon_pos_in_group":"5"},{"line":"61","icon":"YELLOW_HORSE","group_lengths":"6-3-6","icon_group":"3","icon_pos_in_group":"5"},{"line":"62","icon":"GOLD_BOAT","group_lengths":"3-2-2-10","icon_group":"4","icon_pos_in_group":"5"},{"line":"63","icon":"SILVER_BOAT","group_lengths":"5-3-7","icon_group":"3","icon_pos_in_group":"4"},{"line":"64","icon":"YELLOW_PLANE","group_lengths":"8-3-11","icon_group":"3","icon_pos_in_group":"6"},{"line":"65","icon":"BROWN_BOAT","group_lengths":"5-5","icon_group":"1","icon_pos_in_group":"3"},{"line":"66","icon":"RED_CAR","group_lengths":"9-8","icon_group":"2","icon_pos_in_group":"2"},{"line":"67","icon":"SILVER_BOAT","group_lengths":"6-5-7","icon_group":"2","icon_pos_in_group":"3"},{"line":"68","icon":"GREEN_BOAT","group_lengths":"7-7","icon_group":"1","icon_pos_in_group":"6"},{"line":"69","icon":"PURPLE_PLANE","group_lengths":"11-6","icon_group":"1","icon_pos_in_group":"2"},{"line":"70","icon":"BROWN_BOAT","group_lengths":"6-8","icon_group":"1","icon_pos_in_group":"4"},{"line":"71","icon":"GREEN_BOAT","group_lengths":"8-8","icon_group":"1","icon_pos_in_group":"5"},{"line":"72","icon":"PURPLE_BOAT","group_lengths":"6-5-8","icon_group":"2","icon_pos_in_group":"5"},{"line":"73","icon":"YELLOW_PLANE","group_lengths":"11","icon_group":"1","icon_pos_in_group":"6"},{"line":"74","icon":"BROWN_BOAT","group_lengths":"10-9","icon_group":"1","icon_pos_in_group":"8"},{"line":"75","icon":"SILVER_BOAT","group_lengths":"5-4-7","icon_group":"2","icon_pos_in_group":"3"},{"line":"76","icon":"PURPLE_BOAT","group_lengths":"4-5","icon_group":"2","icon_pos_in_group":"3"},{"line":"77","icon":"RED_HORSE","group_lengths":"5-10-7","icon_group":"3","icon_pos_in_group":"5"},{"line":"78","icon":"GOLD_BOAT","group_lengths":"11-9-11","icon_group":"1","icon_pos_in_group":"11"},{"line":"79","icon":"GREEN_BOAT","group_lengths":"6-6","icon_group":"2","icon_pos_in_group":"4"},{"line":"80","icon":"RED_HORSE","group_lengths":"6-5","icon_group":"2","icon_pos_in_group":"2"},{"line":"81","icon":"RED_PLANE","group_lengths":"10-7","icon_group":"1","icon_pos_in_group":"2"},{"line":"82","icon":"YELLOW_HORSE","group_lengths":"5-3-7","icon_group":"2","icon_pos_in_group":"3"},{"line":"83","icon":"GOLD_BOAT","group_lengths":"11","icon_group":"1","icon_pos_in_group":"2"},{"line":"84","icon":"BLUE_HORSE","group_lengths":"6-4","icon_group":"1","icon_pos_in_group":"5"},{"line":"85","icon":"BROWN_BOAT","group_lengths":"5-5","icon_group":"1","icon_pos_in_group":"1"},{"line":"86","icon":"PURPLE_BOAT","group_lengths":"12-10","icon_group":"1","icon_pos_in_group":"3"},{"line":"87","icon":"GREEN_BOAT","group_lengths":"8-10","icon_group":"1","icon_pos_in_group":"3"},{"line":"88","icon":"PURPLE_BOAT","group_lengths":"5-8","icon_group":"1","icon_pos_in_group":"4"},{"line":"89","icon":"BROWN_BOAT","group_lengths":"7-6","icon_group":"1","icon_pos_in_group":"5"},{"line":"90","icon":"SILVER_BOAT","group_lengths":"8-6","icon_group":"1","icon_pos_in_group":"5"},{"line":"91","icon":"PURPLE_BOAT","group_lengths":"7-6","icon_group":"1","icon_pos_in_group":"6"}]</script>
+  <script id="mirror-candidates-json" type="application/json">[{"line":1,"mode":"car","icon":"RED_CAR","group_lengths":"5-4","required_letter":"I","icon_group":2,"icon_pos_in_group":1,"line_status_raw":"locked","locked_or_selected_phrase_raw":"MOSUL IRAQ","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MOSUL IRAQ","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"MOSUL IRAQ","source":"stage2.location_strong","confidence":"Confirmed","root_key":"MOSUL","sig_key":"MOSULIRAQ"}]},{"line":2,"mode":"plane","icon":"GREEN_PLANE","group_lengths":"9-5-8","required_letter":"N","icon_group":2,"icon_pos_in_group":1,"line_status_raw":"locked","locked_or_selected_phrase_raw":"CHARLOTTE NORTH CAROLINA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CHARLOTTE NORTH CAROLINA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"CHARLOTTE NORTH CAROLINA","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"CHARLOTTE","sig_key":"CHARLOTTENORTHCAROLINA"}]},{"line":3,"mode":"plane","icon":"BLUE_PLANE","group_lengths":"7-10","required_letter":"J","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"AMBANJA MADAGASCAR","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"AMBANJA MADAGASCAR","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"AMBANJA MADAGASCAR","source":"stage2.location_strong","confidence":"Confirmed","root_key":"AMBANJA","sig_key":"AMBANJAMADAGASCAR"}]},{"line":4,"mode":"car","icon":"RED_CAR","group_lengths":"7-6","required_letter":"I","icon_group":2,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"ARZAMAS RUSSIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ARZAMAS RUSSIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"ARZAMAS RUSSIA","source":"stage2.location_strong","confidence":"Probable","root_key":"ARZAMAS","sig_key":"ARZAMASRUSSIA"}]},{"line":5,"mode":"car","icon":"PURPLE_CAR","group_lengths":"6-7","required_letter":"M","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"locked","locked_or_selected_phrase_raw":"CASPER WYOMING","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CASPER WYOMING","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"CASPER WYOMING","source":"stage2.location_strong","confidence":"Probable","root_key":"CASPER","sig_key":"CASPERWYOMING"}]},{"line":6,"mode":"car","icon":"PURPLE_CAR","group_lengths":"7","required_letter":"M","icon_group":1,"icon_pos_in_group":1,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":0,"candidate_count":0,"selected_phrase":"","selection_status":"open","selection_reason":"no candidate currently fits constraints","candidates":[]},{"line":7,"mode":"car","icon":"BLACK_CAR","group_lengths":"5-5","required_letter":"Y","icon_group":2,"icon_pos_in_group":5,"line_status_raw":"candidate","locked_or_selected_phrase_raw":"GENOA ITALY","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"GENOA ITALY","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"GENOA ITALY","source":"clue-board","confidence":"Candidate","root_key":"GENOA","sig_key":"GENOAITALY"}]},{"line":8,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"8-8","required_letter":"S","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":5,"candidate_count":5,"selected_phrase":"","selection_status":"multi","selection_reason":"multiple candidates remain after uniqueness pass","candidates":[{"phrase":"BOBONONG BOTSWANA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"BOBONONG","sig_key":"BOBONONGBOTSWANA"},{"phrase":"COLUMBIA MISSOURI","source":"atlas.pool","confidence":"Unconfirmed","root_key":"COLUMBIA","sig_key":"COLUMBIAMISSOURI"},{"phrase":"GABORONE BOTSWANA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"GABORONE","sig_key":"GABORONEBOTSWANA"},{"phrase":"RAMOTSWA BOTSWANA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"RAMOTSWA","sig_key":"RAMOTSWABOTSWANA"},{"phrase":"TLOKWENG BOTSWANA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"TLOKWENG","sig_key":"TLOKWENGBOTSWANA"}]},{"line":9,"mode":"horse","icon":"GREEN_HORSE","group_lengths":"4-6-6","required_letter":"V","icon_group":1,"icon_pos_in_group":3,"line_status_raw":"locked","locked_or_selected_phrase_raw":"NOVA RUSSAS BRAZIL","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"NOVA RUSSAS BRAZIL","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"NOVA RUSSAS BRAZIL","source":"stage2.location_strong","confidence":"Confirmed","root_key":"NOVA","sig_key":"NOVARUSSASBRAZIL"}]},{"line":10,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"5-11","required_letter":"A","icon_group":2,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"KABUL AFGHANISTAN","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"KABUL AFGHANISTAN","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"KABUL","sig_key":"KABULAFGHANISTAN"}]},{"line":11,"mode":"car","icon":"YELLOW_CAR","group_lengths":"7-6","required_letter":"U","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"GIRESUN TURKEY","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"GIRESUN TURKEY","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"GIRESUN TURKEY","source":"stage2.location_strong","confidence":"Probable","root_key":"GIRESUN","sig_key":"GIRESUNTURKEY"}]},{"line":12,"mode":"plane","icon":"PURPLE_PLANE","group_lengths":"3-6-2-7-9","required_letter":"L","icon_group":2,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"SAN MIGUEL DE TUCUMAN ARGENTINA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"SAN MIGUEL DE TUCUMAN ARGENTINA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"SAN MIGUEL DE TUCUMAN ARGENTINA","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"SAN","sig_key":"SANMIGUELDETUCUMANARGENTINA"}]},{"line":13,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"5-4-3-7","required_letter":"T","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":2,"candidate_count":1,"selected_phrase":"LOWER HUTT NEW ZEALAND","selection_status":"deduced","selection_reason":"clue-board screenshot shows LOWER HU[icon]T NEW ZEALAND pattern","candidates":[{"phrase":"LOWER HUTT NEW ZEALAND","source":"clue-board.screenshot","confidence":"Probable","root_key":"LOWER","sig_key":"LOWERHUTTNEWZEALAND"}]},{"line":14,"mode":"plane","icon":"BLACK_PLANE","group_lengths":"5-10-4","required_letter":"F","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"NATIF WATERFALLS OMAN","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"NATIF WATERFALLS OMAN","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"NATIF WATERFALLS OMAN","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"NATIF","sig_key":"NATIFWATERFALLSOMAN"}]},{"line":15,"mode":"car","icon":"RED_CAR","group_lengths":"4-10","required_letter":"I","icon_group":2,"icon_pos_in_group":7,"line_status_raw":"locked","locked_or_selected_phrase_raw":"BAKU AZERBAIJAN","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"BAKU AZERBAIJAN","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"BAKU AZERBAIJAN","source":"stage2.location_strong","confidence":"Confirmed","root_key":"BAKU","sig_key":"BAKUAZERBAIJAN"}]},{"line":16,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"7-7","required_letter":"R","icon_group":1,"icon_pos_in_group":7,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":6,"candidate_count":6,"selected_phrase":"","selection_status":"multi","selection_reason":"multiple candidates remain after uniqueness pass","candidates":[{"phrase":"CALABAR NIGERIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"CALABAR","sig_key":"CALABARNIGERIA"},{"phrase":"JUPITER FLORIDA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"JUPITER","sig_key":"JUPITERFLORIDA"},{"phrase":"SHKODER ALBANIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"SHKODER","sig_key":"SHKODERALBANIA"},{"phrase":"TANGIER MOROCCO","source":"atlas.pool","confidence":"Unconfirmed","root_key":"TANGIER","sig_key":"TANGIERMOROCCO"},{"phrase":"WETZLAR GERMANY","source":"atlas.pool","confidence":"Unconfirmed","root_key":"WETZLAR","sig_key":"WETZLARGERMANY"},{"phrase":"WINDSOR ONTARIO","source":"atlas.pool","confidence":"Unconfirmed","root_key":"WINDSOR","sig_key":"WINDSORONTARIO"}]},{"line":17,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"5-7","required_letter":"S","icon_group":1,"icon_pos_in_group":1,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"SUCRE BOLIVIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"SUCRE BOLIVIA","source":"focused.attack","confidence":"Probable","root_key":"SUCRE","sig_key":"SUCREBOLIVIA"}]},{"line":18,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"5-5","required_letter":"T","icon_group":2,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CAIRO EGYPT","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"CAIRO EGYPT","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"CAIRO","sig_key":"CAIROEGYPT"}]},{"line":19,"mode":"plane","icon":"YELLOW_PLANE","group_lengths":"4-5","required_letter":"P","icon_group":1,"icon_pos_in_group":1,"line_status_raw":"locked","locked_or_selected_phrase_raw":"PUNE INDIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"PUNE INDIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"PUNE INDIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"PUNE","sig_key":"PUNEINDIA"}]},{"line":20,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"7-3-4","required_letter":"A","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"BUFFALO NEW YORK","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"BUFFALO NEW YORK","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"BUFFALO","sig_key":"BUFFALONEWYORK"}]},{"line":21,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"6-3-5","required_letter":"R","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TIERRA DEL FUEGO","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TIERRA DEL FUEGO","source":"stage1.raw","confidence":"Confirmed","root_key":"TIERRA","sig_key":"TIERRADELFUEGO"}]},{"line":22,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"4-3-8","required_letter":"T","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":3,"candidate_count":1,"selected_phrase":"DIVO COT EDIVOIRE","selection_status":"deduced","selection_reason":"latest clue-board crop shows DIVO CO[icon] EDIVOIRE with line 22 geometry","candidates":[{"phrase":"DIVO COT EDIVOIRE","source":"clue-board.screenshot","confidence":"Probable","root_key":"DIVO","sig_key":"DIVOCOTEDIVOIRE"}]},{"line":23,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"4-6","required_letter":"S","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"NOME ALASKA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"NOME ALASKA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"NOME","sig_key":"NOMEALASKA"}]},{"line":24,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"7-7","required_letter":"T","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TALLINN ESTONIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TALLINN ESTONIA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"TALLINN","sig_key":"TALLINNESTONIA"}]},{"line":25,"mode":"car","icon":"RED_CAR","group_lengths":"5-5","required_letter":"I","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"locked","locked_or_selected_phrase_raw":"SURAT INDIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"SURAT INDIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"SURAT INDIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"SURAT","sig_key":"SURATINDIA"}]},{"line":26,"mode":"car","icon":"BLUE_CAR","group_lengths":"10-6","required_letter":"C","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"locked","locked_or_selected_phrase_raw":"LASCENSION QUEBEC","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"LASCENSION QUEBEC","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"LASCENSION QUEBEC","source":"manual.locked_or_candidate","confidence":"Locked","root_key":"LASCENSION","sig_key":"LASCENSIONQUEBEC"}]},{"line":27,"mode":"horse","icon":"BLACK_HORSE","group_lengths":"7-6","required_letter":"K","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"locked","locked_or_selected_phrase_raw":"ANTALYA TURKEY","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ANTALYA TURKEY","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"ANTALYA TURKEY","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"ANTALYA","sig_key":"ANTALYATURKEY"}]},{"line":28,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"10-5","required_letter":"S","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":6,"candidate_count":6,"selected_phrase":"","selection_status":"multi","selection_reason":"multiple candidates remain after uniqueness pass","candidates":[{"phrase":"ANKLESHWAR INDIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"ANKLESHWAR","sig_key":"ANKLESHWARINDIA"},{"phrase":"CHALISGAON INDIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"CHALISGAON","sig_key":"CHALISGAONINDIA"},{"phrase":"FORBESGANJ INDIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"FORBESGANJ","sig_key":"FORBESGANJINDIA"},{"phrase":"KATSUSHIKA JAPAN","source":"atlas.pool","confidence":"Unconfirmed","root_key":"KATSUSHIKA","sig_key":"KATSUSHIKAJAPAN"},{"phrase":"NAWANSHAHR INDIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"NAWANSHAHR","sig_key":"NAWANSHAHRINDIA"},{"phrase":"SANKESHWAR INDIA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"SANKESHWAR","sig_key":"SANKESHWARINDIA"}]},{"line":29,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"5-6","required_letter":"R","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"HEARD ISLAND","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"HEARD ISLAND","source":"stage1.raw","confidence":"Confirmed","root_key":"HEARD","sig_key":"HEARDISLAND"}]},{"line":30,"mode":"plane","icon":"RED_PLANE","group_lengths":"9-6","required_letter":"O","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"KRASNODAR RUSSIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"KRASNODAR RUSSIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"KRASNODAR RUSSIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"KRASNODAR","sig_key":"KRASNODARRUSSIA"}]},{"line":31,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"16-7","required_letter":"A","icon_group":1,"icon_pos_in_group":10,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"EYJAFJALLAJOKULL ICELAND","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"EYJAFJALLAJOKULL ICELAND","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"EYJAFJALLAJOKULL","sig_key":"EYJAFJALLAJOKULLICELAND"}]},{"line":32,"mode":"car","icon":"PURPLE_CAR","group_lengths":"5-9","required_letter":"M","icon_group":1,"icon_pos_in_group":1,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":0,"candidate_count":0,"selected_phrase":"","selection_status":"open","selection_reason":"no candidate currently fits constraints","candidates":[]},{"line":33,"mode":"car","icon":"BLACK_CAR","group_lengths":"6-6","required_letter":"Y","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"BEATTY NEVADA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"BEATTY NEVADA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"BEATTY NEVADA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"BEATTY","sig_key":"BEATTYNEVADA"}]},{"line":34,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"4-4","required_letter":"R","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"LIMA PERU","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"LIMA PERU","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"LIMA","sig_key":"LIMAPERU"}]},{"line":35,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"10-7","required_letter":"E","icon_group":1,"icon_pos_in_group":9,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"COPENHAGEN DENMARK","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"COPENHAGEN DENMARK","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"COPENHAGEN","sig_key":"COPENHAGENDENMARK"}]},{"line":36,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"7-7","required_letter":"S","icon_group":1,"icon_pos_in_group":7,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ALGIERS ALGERIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ALGIERS ALGERIA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"ALGIERS","sig_key":"ALGIERSALGERIA"}]},{"line":37,"mode":"car","icon":"YELLOW_CAR","group_lengths":"4-7","required_letter":"U","icon_group":1,"icon_pos_in_group":2,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":0,"candidate_count":0,"selected_phrase":"","selection_status":"open","selection_reason":"no candidate currently fits constraints","candidates":[]},{"line":38,"mode":"plane","icon":"PURPLE_PLANE","group_lengths":"5-5-9","required_letter":"L","icon_group":3,"icon_pos_in_group":7,"line_status_raw":"locked","locked_or_selected_phrase_raw":"DERBY WHARF AUSTRALIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"DERBY WHARF AUSTRALIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"DERBY WHARF AUSTRALIA","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"DERBY","sig_key":"DERBYWHARFAUSTRALIA"}]},{"line":39,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"5-7","required_letter":"T","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"QUITO ECUADOR","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"QUITO ECUADOR","source":"stage1.raw","confidence":"Confirmed","root_key":"QUITO","sig_key":"QUITOECUADOR"}]},{"line":40,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"5-6","required_letter":"S","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ARLES FRANCE","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ARLES FRANCE","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"ARLES","sig_key":"ARLESFRANCE"}]},{"line":41,"mode":"car","icon":"RED_CAR","group_lengths":"8-6","required_letter":"I","icon_group":1,"icon_pos_in_group":1,"line_status_raw":"locked","locked_or_selected_phrase_raw":"ISTANBUL TURKEY","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ISTANBUL TURKEY","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"ISTANBUL TURKEY","source":"stage2.location_strong","confidence":"Probable","root_key":"ISTANBUL","sig_key":"ISTANBULTURKEY"}]},{"line":42,"mode":"plane","icon":"GREEN_PLANE","group_lengths":"6-6","required_letter":"N","icon_group":1,"icon_pos_in_group":3,"line_status_raw":"locked","locked_or_selected_phrase_raw":"MANAUS BRAZIL","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MANAUS BRAZIL","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"MANAUS BRAZIL","source":"stage2.location_strong","confidence":"Confirmed","root_key":"MANAUS","sig_key":"MANAUSBRAZIL"}]},{"line":43,"mode":"car","icon":"GREEN_CAR","group_lengths":"5-6","required_letter":"B","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"locked","locked_or_selected_phrase_raw":"VISBY SWEDEN","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"VISBY SWEDEN","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"VISBY SWEDEN","source":"stage2.location_strong","confidence":"Confirmed","root_key":"VISBY","sig_key":"VISBYSWEDEN"}]},{"line":44,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"9-6","required_letter":"E","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ASCENSION ISLAND","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ASCENSION ISLAND","source":"stage1.raw","confidence":"Confirmed","root_key":"ASCENSION","sig_key":"ASCENSIONISLAND"}]},{"line":45,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"6-6","required_letter":"T","icon_group":1,"icon_pos_in_group":2,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ITURUP RUSSIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ITURUP RUSSIA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"ITURUP","sig_key":"ITURUPRUSSIA"}]},{"line":46,"mode":"horse","icon":"YELLOW_HORSE","group_lengths":"12-3-7","required_letter":"W","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"locked","locked_or_selected_phrase_raw":"CHRISTCHURCH NEW ZEALAND","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CHRISTCHURCH NEW ZEALAND","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"CHRISTCHURCH NEW ZEALAND","source":"stage2.location_strong","confidence":"Confirmed","root_key":"CHRISTCHURCH","sig_key":"CHRISTCHURCHNEWZEALAND"}]},{"line":47,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"3-7-9","required_letter":"E","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"NEW ORLEANS LOUISIANA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"NEW ORLEANS LOUISIANA","source":"stage1.manual_expand","confidence":"Unconfirmed","root_key":"NEW","sig_key":"NEWORLEANSLOUISIANA"}]},{"line":48,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"4-8","required_letter":"E","icon_group":2,"icon_pos_in_group":7,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MALE MALDIVES","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"MALE MALDIVES","source":"stage1.raw","confidence":"Probable","root_key":"MALE","sig_key":"MALEMALDIVES"}]},{"line":49,"mode":"plane","icon":"GREEN_PLANE","group_lengths":"9-8","required_letter":"N","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"VELINGRAD BULGARIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"VELINGRAD BULGARIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"VELINGRAD BULGARIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"VELINGRAD","sig_key":"VELINGRADBULGARIA"}]},{"line":50,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"10-7","required_letter":"S","icon_group":1,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CASABLANCA MOROCCO","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"CASABLANCA MOROCCO","source":"focused.attack","confidence":"Probable","root_key":"CASABLANCA","sig_key":"CASABLANCAMOROCCO"}]},{"line":51,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"6-10","required_letter":"T","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MAPUTO MOZAMBIQUE","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"MAPUTO MOZAMBIQUE","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"MAPUTO","sig_key":"MAPUTOMOZAMBIQUE"}]},{"line":52,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"6-6","required_letter":"A","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ANKARA TURKEY","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ANKARA TURKEY","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"ANKARA","sig_key":"ANKARATURKEY"}]},{"line":53,"mode":"horse","icon":"PURPLE_HORSE","group_lengths":"7-6-8","required_letter":"G","icon_group":3,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"CASTELO BRANCO PORTUGAL","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CASTELO BRANCO PORTUGAL","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"CASTELO BRANCO PORTUGAL","source":"stage2.location_strong","confidence":"Confirmed","root_key":"CASTELO","sig_key":"CASTELOBRANCOPORTUGAL"}]},{"line":54,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"5-4","required_letter":"E","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ALOFI NIUE","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ALOFI NIUE","source":"atlas.hypothesis","confidence":"Unconfirmed","root_key":"ALOFI","sig_key":"ALOFINIUE"}]},{"line":55,"mode":"plane","icon":"RED_PLANE","group_lengths":"9-7","required_letter":"O","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"locked","locked_or_selected_phrase_raw":"MARRAKESH MOROCCO","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MARRAKESH MOROCCO","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"MARRAKESH MOROCCO","source":"stage2.location_strong","confidence":"Confirmed","root_key":"MARRAKESH","sig_key":"MARRAKESHMOROCCO"}]},{"line":56,"mode":"plane","icon":"GREEN_PLANE","group_lengths":"8-7","required_letter":"N","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"EDMONTON ALBERTA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"EDMONTON ALBERTA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"EDMONTON ALBERTA","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"EDMONTON","sig_key":"EDMONTONALBERTA"}]},{"line":57,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"5-5","required_letter":"E","icon_group":2,"icon_pos_in_group":2,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":7,"candidate_count":7,"selected_phrase":"","selection_status":"multi","selection_reason":"multiple candidates remain after uniqueness pass","candidates":[{"phrase":"SEOUL SEOUL","source":"atlas.pool","confidence":"Probable","root_key":"SEOUL","sig_key":"SEOULSEOUL"},{"phrase":"DELHI DELHI","source":"atlas.pool","confidence":"Unconfirmed","root_key":"DELHI","sig_key":"DELHIDELHI"},{"phrase":"PATAN NEPAL","source":"atlas.pool","confidence":"Unconfirmed","root_key":"PATAN","sig_key":"PATANNEPAL"},{"phrase":"PLANO TEXAS","source":"atlas.pool","confidence":"Unconfirmed","root_key":"PLANO","sig_key":"PLANOTEXAS"},{"phrase":"RUIRU KENYA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"RUIRU","sig_key":"RUIRUKENYA"},{"phrase":"SANAA YEMEN","source":"atlas.pool","confidence":"Unconfirmed","root_key":"SANAA","sig_key":"SANAAYEMEN"},{"phrase":"THIKA KENYA","source":"atlas.pool","confidence":"Unconfirmed","root_key":"THIKA","sig_key":"THIKAKENYA"}]},{"line":58,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"6-9","required_letter":"A","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"KUPANG INDONESIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"KUPANG INDONESIA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"KUPANG","sig_key":"KUPANGINDONESIA"}]},{"line":59,"mode":"plane","icon":"GREEN_PLANE","group_lengths":"7-7","required_letter":"N","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"ORLANDO FLORIDA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ORLANDO FLORIDA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"ORLANDO FLORIDA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"ORLANDO","sig_key":"ORLANDOFLORIDA"}]},{"line":60,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"6-8","required_letter":"S","icon_group":2,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"LAHORE PAKISTAN","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"LAHORE PAKISTAN","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"LAHORE","sig_key":"LAHOREPAKISTAN"}]},{"line":61,"mode":"horse","icon":"YELLOW_HORSE","group_lengths":"6-3-6","required_letter":"W","icon_group":3,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"MONKEY BAY MALAWI","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MONKEY BAY MALAWI","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"MONKEY BAY MALAWI","source":"stage2.location_strong","confidence":"Confirmed","root_key":"MONKEY","sig_key":"MONKEYBAYMALAWI"}]},{"line":62,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"3-2-2-10","required_letter":"E","icon_group":4,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ILE DE LA POSSESSION","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ILE DE LA POSSESSION","source":"stage1.raw","confidence":"Confirmed","root_key":"ILE","sig_key":"ILEDELAPOSSESSION"}]},{"line":63,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"5-3-7","required_letter":"R","icon_group":3,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TAMPA BAY FLORIDA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TAMPA BAY FLORIDA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"TAMPA","sig_key":"TAMPABAYFLORIDA"}]},{"line":64,"mode":"plane","icon":"YELLOW_PLANE","group_lengths":"8-3-11","required_letter":"P","icon_group":3,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"TACURONG THE PHILIPPINES","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TACURONG THE PHILIPPINES","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"TACURONG THE PHILIPPINES","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"TACURONG","sig_key":"TACURONGTHEPHILIPPINES"}]},{"line":65,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"5-5","required_letter":"A","icon_group":1,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"THANE INDIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"THANE INDIA","source":"stage1.raw","confidence":"Probable","root_key":"THANE","sig_key":"THANEINDIA"}]},{"line":66,"mode":"car","icon":"RED_CAR","group_lengths":"9-8","required_letter":"I","icon_group":2,"icon_pos_in_group":2,"line_status_raw":"locked","locked_or_selected_phrase_raw":"MARQUETTE MICHIGAN","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MARQUETTE MICHIGAN","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"MARQUETTE MICHIGAN","source":"manual.locked_or_candidate","confidence":"Locked","root_key":"MARQUETTE","sig_key":"MARQUETTEMICHIGAN"}]},{"line":67,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"6-5-7","required_letter":"R","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MARINA GORKA BELARUS","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"MARINA GORKA BELARUS","source":"atlas.hypothesis","confidence":"Unconfirmed","root_key":"MARINA","sig_key":"MARINAGORKABELARUS"}]},{"line":68,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"7-7","required_letter":"S","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TBILISI GEORGIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TBILISI GEORGIA","source":"stage1.manual_expand","confidence":"Probable","root_key":"TBILISI","sig_key":"TBILISIGEORGIA"}]},{"line":69,"mode":"plane","icon":"PURPLE_PLANE","group_lengths":"11-6","required_letter":"L","icon_group":1,"icon_pos_in_group":2,"line_status_raw":"locked","locked_or_selected_phrase_raw":"VLADIVOSTOK RUSSIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"VLADIVOSTOK RUSSIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"VLADIVOSTOK RUSSIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"VLADIVOSTOK","sig_key":"VLADIVOSTOKRUSSIA"}]},{"line":70,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"6-8","required_letter":"A","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"candidate","locked_or_selected_phrase_raw":"DEKALB ILLINOIS","candidate_count_raw":2,"candidate_count":1,"selected_phrase":"DEKALB ILLINOIS","selection_status":"deduced","selection_reason":"clue-board screenshot shows DEK[icon]AB ILLINOIS pattern","candidates":[{"phrase":"DEKALB ILLINOIS","source":"clue-board.screenshot","confidence":"Probable","root_key":"DEKALB","sig_key":"DEKALBILLINOIS"}]},{"line":71,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"8-8","required_letter":"S","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TOADSUCK ARKANSAS","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TOADSUCK ARKANSAS","source":"manual.addition","confidence":"Probable","root_key":"TOADSUCK","sig_key":"TOADSUCKARKANSAS"}]},{"line":72,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"6-5-8","required_letter":"T","icon_group":2,"icon_pos_in_group":5,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"SUNGAI SIPUT MALAYSIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"SUNGAI SIPUT MALAYSIA","source":"atlas.hypothesis","confidence":"Unconfirmed","root_key":"SUNGAI","sig_key":"SUNGAISIPUTMALAYSIA"}]},{"line":73,"mode":"plane","icon":"YELLOW_PLANE","group_lengths":"11","required_letter":"P","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"locked","locked_or_selected_phrase_raw":"SAINT-PIERRE","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"SAINTPIERRE","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"SAINTPIERRE","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"SAINTPIERRE","sig_key":"SAINTPIERRE"}]},{"line":74,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"10-9","required_letter":"A","icon_group":1,"icon_pos_in_group":8,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"QUEENSLAND AUSTRALIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"QUEENSLAND AUSTRALIA","source":"focused.attack","confidence":"Probable","root_key":"QUEENSLAND","sig_key":"QUEENSLANDAUSTRALIA"}]},{"line":75,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"5-4-7","required_letter":"R","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"KUTNA HORA CZECHIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"KUTNA HORA CZECHIA","source":"atlas.hypothesis","confidence":"Unconfirmed","root_key":"KUTNA","sig_key":"KUTNAHORACZECHIA"}]},{"line":76,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"4-5","required_letter":"T","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"DOHA QATAR","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"DOHA QATAR","source":"focused.attack","confidence":"Probable","root_key":"DOHA","sig_key":"DOHAQATAR"}]},{"line":77,"mode":"horse","icon":"RED_HORSE","group_lengths":"5-10-7","required_letter":"H","icon_group":3,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"CESKE BUDEJOVICE CZECHIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CESKE BUDEJOVICE CZECHIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"CESKE BUDEJOVICE CZECHIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"CESKE","sig_key":"CESKEBUDEJOVICECZECHIA"}]},{"line":78,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"11-9-11","required_letter":"E","icon_group":1,"icon_pos_in_group":11,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"YELLOWKNIFE NORTHWEST TERRITORIES","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"YELLOWKNIFE NORTHWEST TERRITORIES","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"YELLOWKNIFE","sig_key":"YELLOWKNIFENORTHWESTTERRITORIES"}]},{"line":79,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"6-6","required_letter":"S","icon_group":2,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":2,"candidate_count":1,"selected_phrase":"MOSCOW RUSSIA","selection_status":"deduced","selection_reason":"uniqueness pass removed roots already used by single-candidate lines","candidates":[{"phrase":"MOSCOW RUSSIA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"MOSCOW","sig_key":"MOSCOWRUSSIA"}]},{"line":80,"mode":"horse","icon":"RED_HORSE","group_lengths":"6-5","required_letter":"H","icon_group":2,"icon_pos_in_group":2,"line_status_raw":"locked","locked_or_selected_phrase_raw":"CURICO CHILE","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"CURICO CHILE","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"CURICO CHILE","source":"confirmed-line-mappings","confidence":"Confirmed","root_key":"CURICO","sig_key":"CURICOCHILE"}]},{"line":81,"mode":"plane","icon":"RED_PLANE","group_lengths":"10-7","required_letter":"O","icon_group":1,"icon_pos_in_group":2,"line_status_raw":"locked","locked_or_selected_phrase_raw":"COCHABAMBA BOLIVIA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"COCHABAMBA BOLIVIA","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"COCHABAMBA BOLIVIA","source":"stage2.location_strong","confidence":"Confirmed","root_key":"COCHABAMBA","sig_key":"COCHABAMBABOLIVIA"}]},{"line":82,"mode":"horse","icon":"YELLOW_HORSE","group_lengths":"5-3-7","required_letter":"W","icon_group":2,"icon_pos_in_group":3,"line_status_raw":"locked","locked_or_selected_phrase_raw":"OKATO NEW ZEALAND","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"OKATO NEW ZEALAND","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"OKATO NEW ZEALAND","source":"stage2.location_strong","confidence":"Confirmed","root_key":"OKATO","sig_key":"OKATONEWZEALAND"}]},{"line":83,"mode":"boat","icon":"GOLD_BOAT","group_lengths":"11","required_letter":"E","icon_group":1,"icon_pos_in_group":2,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":2,"candidate_count":1,"selected_phrase":"YELLOWSTONE","selection_status":"deduced","selection_reason":"uniqueness pass removed roots already used by single-candidate lines","candidates":[{"phrase":"YELLOWSTONE","source":"stage1.raw","confidence":"Unconfirmed","root_key":"YELLOWSTONE","sig_key":"YELLOWSTONE"}]},{"line":84,"mode":"horse","icon":"BLUE_HORSE","group_lengths":"6-4","required_letter":"D","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"locked","locked_or_selected_phrase_raw":"SOKODE TOGO","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"SOKODE TOGO","selection_status":"confirmed","selection_reason":"single candidate","candidates":[{"phrase":"SOKODE TOGO","source":"stage2.location_strong","confidence":"Confirmed","root_key":"SOKODE","sig_key":"SOKODETOGO"}]},{"line":85,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"5-5","required_letter":"A","icon_group":1,"icon_pos_in_group":1,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ACCRA GHANA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ACCRA GHANA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"ACCRA","sig_key":"ACCRAGHANA"}]},{"line":86,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"12-10","required_letter":"T","icon_group":1,"icon_pos_in_group":3,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"ANTANANARIVO MADAGASCAR","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"ANTANANARIVO MADAGASCAR","source":"atlas.hypothesis","confidence":"Unconfirmed","root_key":"ANTANANARIVO","sig_key":"ANTANANARIVOMADAGASCAR"}]},{"line":87,"mode":"boat","icon":"GREEN_BOAT","group_lengths":"8-10","required_letter":"S","icon_group":1,"icon_pos_in_group":3,"line_status_raw":"candidate","locked_or_selected_phrase_raw":"TASHKENT UZBEKISTAN","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TASHKENT UZBEKISTAN","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TASHKENT UZBEKISTAN","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"TASHKENT","sig_key":"TASHKENTUZBEKISTAN"}]},{"line":88,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"5-8","required_letter":"T","icon_group":1,"icon_pos_in_group":4,"line_status_raw":"open","locked_or_selected_phrase_raw":"","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"DIMTU ETHIOPIA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"DIMTU ETHIOPIA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"DIMTU","sig_key":"DIMTUETHIOPIA"}]},{"line":89,"mode":"boat","icon":"BROWN_BOAT","group_lengths":"7-6","required_letter":"A","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"candidate","locked_or_selected_phrase_raw":"TIJUANA MEXICO","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"TIJUANA MEXICO","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"TIJUANA MEXICO","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"TIJUANA","sig_key":"TIJUANAMEXICO"}]},{"line":90,"mode":"boat","icon":"SILVER_BOAT","group_lengths":"8-6","required_letter":"R","icon_group":1,"icon_pos_in_group":5,"line_status_raw":"candidate","locked_or_selected_phrase_raw":"MONTREAL CANADA","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"MONTREAL CANADA","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"MONTREAL CANADA","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"MONTREAL","sig_key":"MONTREALCANADA"}]},{"line":91,"mode":"boat","icon":"PURPLE_BOAT","group_lengths":"7-6","required_letter":"T","icon_group":1,"icon_pos_in_group":6,"line_status_raw":"candidate","locked_or_selected_phrase_raw":"WICHITA KANSAS","candidate_count_raw":1,"candidate_count":1,"selected_phrase":"WICHITA KANSAS","selection_status":"candidate","selection_reason":"single candidate","candidates":[{"phrase":"WICHITA KANSAS","source":"stage1.manual_expand","confidence":"Confirmed","root_key":"WICHITA","sig_key":"WICHITAKANSAS"}]}]</script>
+  <script>
+    (function () {
+      var geometryNode = document.getElementById("mirror-geometry-json");
+      var board = document.getElementById("mirror-board");
+      var summary = document.getElementById("mirror-summary");
+      var keyLetterStream = document.getElementById("key-letter-stream");
+      var keyLetterInterpret = document.getElementById("key-letter-interpret");
+      var keyLetterGrid = document.getElementById("key-letter-grid");
+      if (!geometryNode || !board || !summary) return;
+
+      var geometry = JSON.parse(geometryNode.textContent || "[]");
+      var iconLetters = {
+        BROWN_BOAT: "A",
+        PURPLE_BOAT: "T",
+        SILVER_BOAT: "R",
+        GOLD_BOAT: "E",
+        GREEN_BOAT: "S",
+        RED_CAR: "I",
+        PURPLE_CAR: "M",
+        BLUE_CAR: "C",
+        BLACK_CAR: "Y",
+        YELLOW_CAR: "U",
+        GREEN_CAR: "B",
+        GREEN_PLANE: "N",
+        RED_PLANE: "O",
+        BLUE_PLANE: "J",
+        YELLOW_PLANE: "P",
+        PURPLE_PLANE: "L",
+        BLACK_PLANE: "F",
+        YELLOW_HORSE: "W",
+        RED_HORSE: "H",
+        GREEN_HORSE: "V",
+        PURPLE_HORSE: "G",
+        BLUE_HORSE: "D",
+        BLACK_HORSE: "K"
+      };
+
+      var candidateNode = document.getElementById("mirror-candidates-json");
+      var matrixBody = document.getElementById("candidate-matrix-body");
+      var candidateRows = [];
+      if (candidateNode && candidateNode.textContent) {
+        try {
+          candidateRows = JSON.parse(candidateNode.textContent);
+        } catch (err) {
+          candidateRows = [];
+        }
+      }
+      var candidateByLine = {};
+      for (var r = 0; r < candidateRows.length; r++) {
+        var candidateRow = candidateRows[r];
+        candidateByLine[String(candidateRow.line)] = candidateRow;
+      }
+
+      // Deterministic 91-letter stream from icon substitution only (one letter per row).
+      var keyStream = "";
+      var keyCells = [];
+      for (var k = 0; k < geometry.length; k++) {
+        var gRow = geometry[k];
+        var keyChar = iconLetters[gRow.icon] || "?";
+        keyStream += keyChar;
+        keyCells.push("L" + gRow.line + ":" + keyChar);
+      }
+      var knownInstructionStream = "INJIMMYSVAULTFIRSTPARTSTICKSROAMYRESULTSINBETWEENSTAGEONEANSWERPAIRSLASTPARTHESHOWEDATSTART";
+      var knownInstructionPretty = "IN JIMMY'S VAULT, FIRST PART STICKS ROAMY RESULTS IN BETWEEN STAGE ONE ANSWER PAIRS. LAST PART HE SHOWED AT START.";
+      if (keyLetterStream) {
+        keyLetterStream.textContent = "Key-letter stream (91): " + keyStream;
+      }
+      if (keyLetterInterpret) {
+        if (keyStream === knownInstructionStream) {
+          keyLetterInterpret.textContent = "Interpretation: " + knownInstructionPretty;
+        } else {
+          keyLetterInterpret.textContent = "Interpretation: stream mismatch with expected instruction text (needs review).";
+        }
+      }
+      if (keyLetterGrid) {
+        keyLetterGrid.innerHTML = "";
+        for (var kc = 0; kc < keyCells.length; kc++) {
+          var cell = document.createElement("div");
+          cell.className = "key-cell";
+          cell.textContent = keyCells[kc];
+          keyLetterGrid.appendChild(cell);
+        }
+      }
+
+      function colorClass(token) {
+        if (token.indexOf("BROWN_") === 0) return "token-brown";
+        if (token.indexOf("SILVER_") === 0) return "token-silver";
+        if (token.indexOf("PURPLE_") === 0) return "token-purple";
+        if (token.indexOf("GREEN_") === 0) return "token-green";
+        if (token.indexOf("GOLD_") === 0) return "token-gold";
+        if (token.indexOf("RED_") === 0) return "token-red";
+        if (token.indexOf("BLUE_") === 0) return "token-blue";
+        if (token.indexOf("BLACK_") === 0) return "token-black";
+        if (token.indexOf("YELLOW_") === 0) return "token-yellow";
+        return "";
+      }
+
+      function tokenLabel(token) {
+        return token.replace(/_/g, " ");
+      }
+
+      function escapeHtml(text) {
+        return String(text || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function buildSlots(row, iconClass, iconLetter) {
+        var groups = String(row.group_lengths).split("-").map(function (n) { return Number(n); });
+        var iconGroup = Number(row.icon_group);
+        var iconPos = Number(row.icon_pos_in_group);
+        var html = "";
+        for (var g = 0; g < groups.length; g++) {
+          var len = groups[g];
+          html += '<span class="slot-group">';
+          for (var p = 1; p <= len; p++) {
+            if ((g + 1) === iconGroup && p === iconPos) {
+              html += '<span class="slot icon-slot ' + iconClass + '" title="' + row.icon + '">' + iconLetter + "</span>";
+            } else {
+              html += '<span class="slot" title="blank"></span>';
+            }
+          }
+          html += "</span>";
+        }
+        return html;
+      }
+
+      function statusClass(status) {
+        if (status === "confirmed") return "locked";
+        if (status === "candidate") return "candidate";
+        if (status === "deduced") return "deduced";
+        if (status === "multi") return "multi";
+        return "blocked";
+      }
+
+      function fillText(info) {
+        if (!info || !info.candidates || !info.candidates.length) return "_";
+        var selected = info.selected_phrase || info.candidates[0].phrase;
+        var extra = Number(info.candidate_count || 0) - 1;
+        if (extra > 0) return selected + " (+" + extra + " alt)";
+        return selected;
+      }
+
+      function candidatesText(info) {
+        if (!info || !info.candidates || !info.candidates.length) return "_";
+        var parts = [];
+        for (var i = 0; i < info.candidates.length; i++) {
+          parts.push(info.candidates[i].phrase);
+        }
+        return parts.join(" | ");
+      }
+
+      var counts = {
+        confirmed: 0,
+        candidate: 0,
+        deduced: 0,
+        multi: 0,
+        open: 0
+      };
+
+      for (var i = 0; i < geometry.length; i++) {
+        var row = geometry[i];
+        var info = candidateByLine[row.line] || null;
+        var status = info ? String(info.selection_status || "open") : "open";
+        if (!counts[status]) counts[status] = 0;
+        counts[status] += 1;
+        var iconClass = colorClass(row.icon);
+        var letter = iconLetters[row.icon] || "?";
+        var selected = fillText(info);
+        var allCandidates = candidatesText(info);
+        var reason = info ? String(info.selection_reason || "") : "";
+        var line = document.createElement("div");
+        line.className = "mirror-line";
+        line.innerHTML =
+          '<div class="line-no">L' + row.line + "</div>" +
+          '<div class="token-cell"><span class="token-chip ' + iconClass + '">' + tokenLabel(row.icon) + '</span><span class="token-letter">' + letter + "</span></div>" +
+          '<div class="slots">' + buildSlots(row, iconClass, letter) + "</div>" +
+          '<div class="line-fill"><span class="pill ' + statusClass(status) + '">' + status + '</span><span class="fill-text" title="' + escapeHtml(allCandidates + (reason ? " | " + reason : "")) + '">' + escapeHtml(selected) + "</span></div>";
+        board.appendChild(line);
+      }
+
+      if (matrixBody) {
+        matrixBody.innerHTML = "";
+        for (var j = 0; j < geometry.length; j++) {
+          var matrixRow = geometry[j];
+          var matrixInfo = candidateByLine[matrixRow.line] || null;
+          var matrixStatus = matrixInfo ? String(matrixInfo.selection_status || "open") : "open";
+          var matrixSelected = fillText(matrixInfo);
+          var matrixCandidates = candidatesText(matrixInfo);
+          var tr = document.createElement("tr");
+          tr.innerHTML =
+            "<td>L" + escapeHtml(matrixRow.line) + "</td>" +
+            "<td>" + escapeHtml((matrixInfo && matrixInfo.mode) ? matrixInfo.mode : "") + "</td>" +
+            "<td>" + escapeHtml(matrixRow.group_lengths) + "</td>" +
+            '<td><span class="pill ' + statusClass(matrixStatus) + '">' + escapeHtml(matrixStatus) + "</span></td>" +
+            "<td>" + escapeHtml(matrixSelected) + "</td>" +
+            '<td title="' + escapeHtml((matrixInfo && matrixInfo.selection_reason) ? matrixInfo.selection_reason : "") + '">' + escapeHtml(matrixCandidates) + "</td>";
+          matrixBody.appendChild(tr);
+        }
+      }
+
+      summary.textContent =
+        "Line fill status: " +
+        counts.confirmed +
+        " confirmed, " +
+        counts.candidate +
+        " candidate, " +
+        counts.deduced +
+        " deduced, " +
+        counts.multi +
+        " multi, " +
+        counts.open +
+        " open. Icon letters are shown inside each icon slot.";
+    })();
+  </script>
+</body>
+</html>

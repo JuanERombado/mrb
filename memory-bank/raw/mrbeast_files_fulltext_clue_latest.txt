@@ -1,0 +1,135 @@
+SUDOKU  
+ People  ask  Sudoku  from  the  bot  and  get  to  separate  Sudoku  site,  where  everybody  gets  a  different  Sudoku,  generally  with  numbers  roughly  between  100K  and  200K.    Related  to  1 0 ^5  (100,000)  screen.    Also  likely  mentioned  in  the  Hint  #7  
+ 
+ 
+
+
+ Sudoku  partially  solved BEASTBOT  tip: Euler  number Collection  of  SUDOKUS FILLED: UNFILLED: >  200K  SUDOKU: Interface  around  the  Sudoku Welcome  screen: Verification  screen: Phrase  on  top:   
+
+
+Sudoku  partially  solved  
+ 
+WHY  SO  MANY?  BECAUSE  I  AM  BORED  AND  I  NEED  TO  COUNT  ON  SOMETHING.  (WH)YS(OM)AN(YB)EC(AU)SE(IA)MB(OR)ED(AN)DI(NE)ED(TO)CO(UN)TO(NS)OM(ET)HI(N
+G).
+   
+
+
+ 
+
+
+ 
+-  Sidenote  the  rotation  number  for  the  20th  iteration  of  sudoku’s  was  
+679
+ 
+Huge  credits  to  @Kaleokai  on  discord  for  this  genius  work  to  decode  this  
+hint.
+ 
+ 
+
+
+Can  you  show  the  transformation  of  one  sudoku?  
+https://www.dropbox.com/scl/fo/h3w0gbnabbpo08zgsvaj9/AF3nk3OW77CAeKSyRSj-oJ8?dl=0&e=3&preview=SomeSudoku.txt&rlkey=0j48rlvdhoyif9i7r202ut84a&st=mjyol7i7 
+Uh  what  do  we  make  of  this…  
+
+  Very  weak  link  for  the  “solve”  of  the  sudoku,  kind  of  thrown  to  wayside  with  the  recent  Hint  #15.  
+Anagram
+ 
+from
+ 
+the
+ 
+sudoku
+ 
+spells
+ 
+out
+ 
+Comuna
+ 
+Noria,
+ 
+Romania.
+ 
+But
+ 
+a
+ 
+lot
+ 
+of
+ 
+external
+ 
+factors
+ 
+are
+ 
+against
+ 
+this
+ 
+solve.
+ 
+  
+
+
+BEASTBOT  tips:  
+   Could  it  refer  to  the  combinatorics  of  Sudoku?  Some  reference on  Sudoku  variants  counting:   
+  
+Euler  number  
+ New  puzzles  serve  PDFs  of  the  form  271828  which  looks  like  e  (Euler’s  number).    
+  Can  1 0 ^5  mean  replacing  zero  with  e  and  getting  e^5  (which  is  148.413 ).  
+   
+
+
+NEW  TIPS  FROM  BEASTBOT:   
+ 
+ 
+ 
+
+
+ 
+Collection  of  SUDOKUS   
+ One  can  also  generate  new  version  of  Sudoku  using  incognito.      
+FILLED:   
+  
+
+
+ 
+
+
+   
+UNFILLED:   
+ 
+
+
+ 
+ 
+
+
+ 
+
+
+    
+>  200K  SUDOKU:   
+ 
+
+
+    
+Interface  around  the  Sudoku  
+ 
+
+
+Welcome  screen:   
+ 
+Verification  screen:   
+ 
+
+
+  YOU  +  HU  seems  underscored,  coincidence?    Could  this  relate  to  the  smoke  bomb  in  the  vault  commercial?  It  had  similar  structure   
+Phrase  on  top:   
+ In  terms  of  numbers  of  letters:  10  +  8  |  7  +  5  +  7  =  18  |  19  =  37  
+
+
+ 
+    

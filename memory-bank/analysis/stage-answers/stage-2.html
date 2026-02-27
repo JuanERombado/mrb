@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stage 2 Answers</title>
+  <style>
+  :root {
+    --bg: #091223;
+    --panel: #111f39;
+    --panel-2: #0d1a31;
+    --line: #2a4168;
+    --text: #e8eef9;
+    --muted: #9fb2d1;
+    --accent: #4ec3ff;
+    --good: #38d07d;
+    --warn: #ffbf3f;
+    --bad: #ff6b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: var(--text);
+    background: radial-gradient(1200px 700px at 50% -200px, #12264a 10%, #091223 65%);
+  }
+  .wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+  .head, .card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+  }
+  .head {
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 1.35rem;
+  }
+  .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .tabs {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .tab {
+    text-decoration: none;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 12px;
+    background: var(--panel-2);
+    font-size: 0.88rem;
+  }
+  .tab.active {
+    color: #04101f;
+    border-color: #71d6ff;
+    background: linear-gradient(180deg, #66d1ff, #42b9fa);
+    font-weight: 600;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .col-12 { grid-column: span 12; }
+  .col-6 { grid-column: span 6; }
+  .col-4 { grid-column: span 4; }
+  @media (max-width: 960px) {
+    .col-6, .col-4 { grid-column: span 12; }
+  }
+  .card {
+    padding: 12px;
+  }
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.02rem;
+    color: #d7e8ff;
+  }
+  .kpi {
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin: 2px 0 3px;
+  }
+  .small {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  .mono {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.86rem;
+  }
+  .badge {
+    display: inline-block;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 8px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    background: var(--panel-2);
+  }
+  .good { border-color: #1f6f46; color: #b8f8d4; background: #0e2d1e; }
+  .warn { border-color: #7e5b1f; color: #ffe1a5; background: #342610; }
+  .bad { border-color: #7d2f2f; color: #ffc2c2; background: #321818; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  th, td {
+    border-bottom: 1px solid #263e63;
+    padding: 7px 6px;
+    vertical-align: top;
+    text-align: left;
+  }
+  th {
+    color: #d8e9ff;
+    position: sticky;
+    top: 0;
+    background: #11213c;
+  }
+  td {
+    color: #deebfa;
+  }
+  .tblwrap {
+    max-height: 64vh;
+    overflow: auto;
+    border: 1px solid #243a5e;
+    border-radius: 10px;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  ul { margin: 0; padding-left: 18px; }
+  li { margin: 6px 0; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="head">
+      <h1>Stage 2 Answers</h1>
+      <div class="sub">MrBeast puzzle workbook generated from local tracked files.</div>
+      <div class="tabs">
+<a class="tab" href="index.html">Overview</a>
+<a class="tab" href="stage-0.html">Stage 0</a>
+<a class="tab" href="stage-1.html">Stage 1</a>
+<a class="tab active" href="stage-2.html">Stage 2</a>
+<a class="tab" href="stage-3-frontier.html">Stage 3 / Frontier</a>
+</div>
+    </section>
+    
+<section class="grid">
+  <article class="card col-4">
+    <h2>Car</h2>
+    <div class="kpi">15</div>
+    <div class="small">Trips by Car rows</div>
+  </article>
+  <article class="card col-4">
+    <h2>Horse</h2>
+    <div class="kpi">9</div>
+    <div class="small">Trips by Horse rows</div>
+  </article>
+  <article class="card col-4">
+    <h2>Plane</h2>
+    <div class="kpi">16</div>
+    <div class="small">Trips by Plane rows</div>
+  </article>
+  <article class="card col-12">
+    <h2>Trips by Boat Instruction Output</h2>
+    <div class="mono">IN JIMMYS VAULT FIRST PART STICKS ROAMY RESULTS IN BETWEEN STAGE ONE ANSWER PAIRS LAST PART HE SHOWED AT START</div>
+    <div class="small" style="margin-top:8px;">This output is treated as a stage handoff instruction into the frontier solve process.</div>
+  </article>
+  <article class="card col-12">
+    <h2>Stage 2 Non-Boat Rows</h2>
+    <div class="tblwrap"><table><thead><tr><th>Mode</th><th>Destination Token</th><th>Caption</th><th>Decode / W3W</th><th>Location</th><th>Status</th></tr></thead><tbody><tr><td>car</td><td>BARODYNAMICS</td><td>“Join us at”</td><td>“Oil City”</td><td>CASPER, Wyoming</td><td>Probable</td></tr><tr><td>car</td><td>EBULLIOSCOPE</td><td>“See lovely”</td><td>“City of 33 Churches”</td><td>ARZAMAS, Russia</td><td>Probable</td></tr><tr><td>car</td><td>FURFURACEOUS</td><td>“Meet us at”</td><td>“Home of Peace”</td><td>MAIDUGURI, Nigeria</td><td>Unconfirmed</td></tr><tr><td>car</td><td>HAPAXANTHOUS</td><td>“You’ll like”</td><td>“City of Winds”</td><td>BAKU, Azerbaijan</td><td>Confirmed</td></tr><tr><td>car</td><td>HEKISTOTHERM</td><td>“Get down to”</td><td>“Capital of ___” + jets/plains</td><td>WINNIPEG, Canada</td><td>Probable</td></tr><tr><td>car</td><td>INCLINOMETER</td><td>“Come to”</td><td>“Diamond City of India”</td><td>SURAT, India</td><td>Confirmed</td></tr><tr><td>car</td><td>MARIMBAPHONE</td><td>“Head off to”</td><td>“Queen City of the North”</td><td>MARQUETTE, MI</td><td>Probable</td></tr><tr><td>car</td><td>NEBULOPHOBIA</td><td>“Return to”</td><td>“Gateway to Death Valley”</td><td>BEATTY, Nevada</td><td>Confirmed</td></tr><tr><td>car</td><td>OCHROLEUCOUS</td><td>“Drop in on”</td><td>“Pearl of the North” (Arabic)</td><td>MOSUL, Iraq</td><td>Confirmed</td></tr><tr><td>car</td><td>RECEPTACULAR</td><td>“Stay at”</td><td>“City of Roses” + “City of Ruins”</td><td>VISBY, Sweden</td><td>Confirmed</td></tr><tr><td>car</td><td>RISORGIMENTO</td><td>“Take in”</td><td>“City on Two Continents”</td><td>ISTANBUL, Turkey</td><td>Probable</td></tr><tr><td>car</td><td>SALAMANDROID</td><td>“Stop off at”</td><td>“Lady of the Sea”</td><td>NANTUCKET, MA</td><td>Unconfirmed</td></tr><tr><td>car</td><td>SCAPULOMANCY</td><td>“Relax at”</td><td>“Island of ___” (partial)</td><td>POVEGLIA, Italy</td><td>Unconfirmed</td></tr><tr><td>car</td><td>THEANTHROPIC</td><td>“Encounter”</td><td>“Motherland of Cherry”</td><td>GIRESUN, Turkey</td><td>Probable</td></tr><tr><td>car</td><td>ULTRAMONTANE</td><td>“Hop over to”</td><td>“Valley of the Rouge”</td><td>L’ASCENSION, Quebec</td><td>Unconfirmed</td></tr><tr><td>horse</td><td>ABERUNCATORS</td><td>“Vacation at”</td><td>reclined.smokes.mazelike</td><td>OKATO, New Zealand</td><td>Confirmed</td></tr><tr><td>horse</td><td>DEAMBULATORY</td><td>“Find us in”</td><td>headstart.anagram.griddled</td><td>NOVA RUSSAS, Brazil</td><td>Confirmed</td></tr><tr><td>horse</td><td>FISSICOSTATE</td><td>“Have fun at”</td><td>towers.decoder.models</td><td>ČESKÉ BUDĚJOVICE, Czechia</td><td>Confirmed</td></tr><tr><td>horse</td><td>LACHRYMIFORM</td><td>“Now booking”</td><td>driven.hint.improving</td><td>CHRISTCHURCH, New Zealand</td><td>Confirmed</td></tr><tr><td>horse</td><td>LAEVODUCTION</td><td>“Ride out to”</td><td>dusts.enigma.desks</td><td>CASTELO BRANCO, Portugal</td><td>Confirmed</td></tr><tr><td>horse</td><td>OLERICULTURE</td><td>NEW</td><td>calibrate.charted.nuzzle</td><td>SOKODE, Togo</td><td>Confirmed</td></tr><tr><td>horse</td><td>SCAFFMASTERS</td><td>NEW</td><td>quiz.delivers.equality</td><td>CURICÓ, Chile</td><td>Probable</td></tr><tr><td>horse</td><td>UNDERBRIDGES</td><td>NEW</td><td>cryptically.packaging.bathrooms</td><td>MONKEY BAY, Malawi</td><td>Confirmed</td></tr><tr><td>horse</td><td>WINDCHEATERS</td><td>NEW</td><td>sticky.rejected.jigsaw</td><td>ANTALYA, Turkey</td><td>Probable</td></tr><tr><td>plane</td><td>ABOUTSLEDGES</td><td>“See you at”</td><td></td><td>AMBANJA, Madagascar</td><td>Confirmed</td></tr><tr><td>plane</td><td>ABSQUATULATE</td><td>“Such fun at”</td><td></td><td>SAINT-PIERRE, SPM</td><td>Confirmed</td></tr><tr><td>plane</td><td>ECTYPOGRAPHY</td><td>“Come visit”</td><td></td><td>KRASNODAR, Russia</td><td>Confirmed</td></tr><tr><td>plane</td><td>ELEEMOSYNARY</td><td>“Chill at”</td><td></td><td>TUCUMÁN, Argentina</td><td>Confirmed</td></tr><tr><td>plane</td><td>EPANASTROPHE</td><td>“Be well at”</td><td></td><td>DERBY, Western Australia</td><td>Confirmed</td></tr><tr><td>plane</td><td>EXSANGUINOUS</td><td>“You’ll love”</td><td></td><td>MANAUS, Brazil</td><td>Confirmed</td></tr><tr><td>plane</td><td>LAMPADEPHORE</td><td>“Go to”</td><td></td><td>PUNE, India</td><td>Confirmed</td></tr><tr><td>plane</td><td>LIGNIPERDOUS</td><td>“Now enjoy”</td><td></td><td>HASIK, Oman</td><td>Confirmed</td></tr><tr><td>plane</td><td>MACHAIRODONT</td><td>NEW</td><td></td><td>VELINGRAD, Bulgaria</td><td>Confirmed</td></tr><tr><td>plane</td><td>NARRISCHKEIT</td><td>NEW</td><td></td><td>MARRAKESH, Morocco</td><td>Confirmed</td></tr><tr><td>plane</td><td>ODORIVECTORS</td><td>NEW</td><td></td><td>ORLANDO, Florida</td><td>Confirmed</td></tr><tr><td>plane</td><td>SAPONIFIABLE</td><td>NEW</td><td></td><td>CHARLOTTE, NC</td><td>Confirmed</td></tr><tr><td>plane</td><td>SERPENTICIDE</td><td>NEW</td><td></td><td>EDMONTON, Canada</td><td>Confirmed</td></tr><tr><td>plane</td><td>SNALLYGASTER</td><td>NEW</td><td></td><td>VLADIVOSTOK, Russia</td><td>Confirmed</td></tr><tr><td>plane</td><td>TERAMORPHOUS</td><td>NEW</td><td></td><td>COCHABAMBA, Bolivia</td><td>Confirmed</td></tr><tr><td>plane</td><td>WINTERBOURNE</td><td>NEW</td><td></td><td>TACURONG, Philippines</td><td>Confirmed</td></tr></tbody></table></div>
+    <div class="small" style="margin-top:8px;">
+      Source: <code>memory-bank/parsed/stage2-delfinadap-locations.tsv</code>.
+    </div>
+  </article>
+</section>
+
+  </div>
+</body>
+</html>

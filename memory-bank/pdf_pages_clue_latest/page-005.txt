@@ -1,0 +1,8 @@
+ 
+-  Sidenote  the  rotation  number  for  the  20th  iteration  of  sudoku’s  was  
+679
+ 
+Huge  credits  to  @Kaleokai  on  discord  for  this  genius  work  to  decode  this  
+hint.
+ 
+ 

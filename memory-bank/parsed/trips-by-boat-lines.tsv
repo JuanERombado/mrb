@@ -1,0 +1,92 @@
+line	token	slot_groups	normalized
+1	RED_CAR		⬜⬜⬜⬜⬜ [RED_CAR]⬜⬜⬜
+2	GREEN_PLANE		⬜⬜⬜⬜⬜⬜⬜⬜⬜ [GREEN_PLANE]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜
+3	BLUE_PLANE		⬜⬜⬜⬜⬜[BLUE_PLANE]⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+4	RED_CAR		⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[RED_CAR]⬜
+5	PURPLE_CAR		⬜⬜⬜⬜⬜⬜ ⬜⬜⬜[PURPLE_CAR]⬜⬜⬜
+6	PURPLE_CAR		[PURPLE_CAR]⬜⬜⬜⬜⬜⬜
+7	BLACK_CAR		⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[BLACK_CAR]
+8	GREEN_BOAT		⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜[GREEN_BOAT]⬜⬜⬜⬜
+9	GREEN_HORSE		⬜⬜[GREEN_HORSE]⬜ ⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+10	BROWN_BOAT		⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[BROWN_BOAT]⬜⬜⬜⬜⬜⬜
+11	YELLOW_CAR		⬜⬜⬜⬜⬜[YELLOW_CAR]⬜ ⬜⬜⬜⬜⬜⬜
+12	PURPLE_PLANE		⬜⬜⬜ ⬜⬜⬜⬜⬜[PURPLE_PLANE] ⬜⬜ ⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜
+13	PURPLE_BOAT		⬜⬜⬜⬜⬜ ⬜⬜[PURPLE_BOAT]⬜ ⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+14	BLACK_PLANE		⬜⬜⬜⬜[BLACK_PLANE] ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜
+15	RED_CAR		⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜[RED_CAR]⬜⬜⬜
+16	SILVER_BOAT		⬜⬜⬜⬜⬜⬜[SILVER_BOAT] ⬜⬜⬜⬜⬜⬜⬜
+17	GREEN_BOAT		[GREEN_BOAT]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+18	PURPLE_BOAT		⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[PURPLE_BOAT]
+19	YELLOW_PLANE		[YELLOW_PLANE]⬜⬜⬜ ⬜⬜⬜⬜⬜
+20	BROWN_BOAT		⬜⬜⬜⬜[BROWN_BOAT]⬜⬜ ⬜⬜⬜ ⬜⬜⬜⬜
+21	SILVER_BOAT		⬜⬜⬜⬜[SILVER_BOAT]⬜ ⬜⬜⬜ ⬜⬜⬜⬜⬜
+22	PURPLE_BOAT		⬜⬜⬜⬜ ⬜⬜[PURPLE_BOAT] ⬜'⬜⬜⬜⬜⬜⬜⬜
+23	GREEN_BOAT		⬜⬜⬜⬜ ⬜⬜⬜[GREEN_BOAT]⬜⬜
+24	PURPLE_BOAT		⬜⬜⬜⬜⬜⬜⬜ ⬜⬜[PURPLE_BOAT]⬜⬜⬜⬜
+25	RED_CAR		⬜⬜⬜⬜⬜ ⬜⬜⬜[RED_CAR]⬜
+26	BLUE_CAR		⬜'⬜⬜[BLUE_CAR]⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+27	BLACK_HORSE		⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜[BLACK_HORSE]⬜⬜
+28	GREEN_BOAT		⬜⬜⬜⬜⬜[GREEN_BOAT]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜
+29	SILVER_BOAT		⬜⬜⬜[SILVER_BOAT]⬜ ⬜⬜⬜⬜⬜⬜
+30	RED_PLANE		⬜⬜⬜⬜⬜[RED_PLANE]⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+31	BROWN_BOAT		⬜⬜⬜⬜⬜⬜⬜⬜⬜[BROWN_BOAT]⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+32	PURPLE_CAR		[PURPLE_CAR]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜
+33	BLACK_CAR		⬜⬜⬜⬜⬜[BLACK_CAR] ⬜⬜⬜⬜⬜⬜
+34	SILVER_BOAT		⬜⬜⬜⬜ ⬜⬜[SILVER_BOAT]⬜
+35	GOLD_BOAT		⬜⬜⬜⬜⬜⬜⬜⬜[GOLD_BOAT]⬜ ⬜⬜⬜⬜⬜⬜⬜
+36	GREEN_BOAT		⬜⬜⬜⬜⬜⬜[GREEN_BOAT] ⬜⬜⬜⬜⬜⬜⬜
+37	YELLOW_CAR		⬜[YELLOW_CAR]⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+38	PURPLE_PLANE		⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜[PURPLE_PLANE]⬜⬜
+39	PURPLE_BOAT		⬜⬜⬜[PURPLE_BOAT]⬜ ⬜⬜⬜⬜⬜⬜⬜
+40	GREEN_BOAT		⬜⬜⬜⬜[GREEN_BOAT] ⬜⬜⬜⬜⬜⬜
+41	RED_CAR		[RED_CAR]⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+42	GREEN_PLANE		⬜⬜[GREEN_PLANE]⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+43	GREEN_CAR		⬜⬜⬜[GREEN_CAR]⬜ ⬜⬜⬜⬜⬜⬜
+44	GOLD_BOAT		⬜⬜⬜[GOLD_BOAT]⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+45	PURPLE_BOAT		⬜[PURPLE_BOAT]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+46	YELLOW_HORSE		⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜[YELLOW_HORSE] ⬜⬜⬜⬜⬜⬜⬜
+47	GOLD_BOAT		⬜⬜⬜ ⬜⬜⬜[GOLD_BOAT]⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜
+48	GOLD_BOAT		⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜[GOLD_BOAT]⬜
+49	GREEN_PLANE		⬜⬜⬜⬜[GREEN_PLANE]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜
+50	GREEN_BOAT		⬜⬜[GREEN_BOAT]⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+51	PURPLE_BOAT		⬜⬜⬜⬜[PURPLE_BOAT]⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+52	BROWN_BOAT		⬜⬜⬜⬜⬜[BROWN_BOAT] ⬜⬜⬜⬜⬜⬜
+53	PURPLE_HORSE		⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜[PURPLE_HORSE]⬜⬜
+54	GOLD_BOAT		⬜⬜⬜⬜⬜ ⬜⬜⬜[GOLD_BOAT]
+55	RED_PLANE		⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜[RED_PLANE]⬜⬜⬜
+56	GREEN_PLANE		⬜⬜⬜⬜[GREEN_PLANE]⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+57	GOLD_BOAT		⬜⬜⬜⬜⬜ ⬜[GOLD_BOAT]⬜⬜⬜
+58	BROWN_BOAT		⬜⬜⬜[BROWN_BOAT]⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜
+59	GREEN_PLANE		⬜⬜⬜⬜[GREEN_PLANE]⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+60	GREEN_BOAT		⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[GREEN_BOAT]⬜⬜⬜
+61	YELLOW_HORSE		⬜⬜⬜⬜⬜⬜ ⬜⬜⬜ ⬜⬜⬜⬜[YELLOW_HORSE]⬜
+62	GOLD_BOAT		⬜⬜⬜ ⬜⬜ ⬜⬜ ⬜⬜⬜⬜[GOLD_BOAT]⬜⬜⬜⬜⬜
+63	SILVER_BOAT		⬜⬜⬜⬜⬜ ⬜⬜⬜ ⬜⬜⬜[SILVER_BOAT]⬜⬜⬜
+64	YELLOW_PLANE		⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜ ⬜⬜⬜⬜⬜[YELLOW_PLANE]⬜⬜⬜⬜⬜
+65	BROWN_BOAT		⬜⬜[BROWN_BOAT]⬜⬜ ⬜⬜⬜⬜⬜
+66	RED_CAR		⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜[RED_CAR]⬜⬜⬜⬜⬜⬜
+67	SILVER_BOAT		⬜⬜⬜⬜⬜⬜ ⬜⬜[SILVER_BOAT]⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+68	GREEN_BOAT		⬜⬜⬜⬜⬜[GREEN_BOAT]⬜ ⬜⬜⬜⬜⬜⬜⬜
+69	PURPLE_PLANE		⬜[PURPLE_PLANE]⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+70	BROWN_BOAT		⬜⬜⬜[BROWN_BOAT]⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜
+71	GREEN_BOAT		⬜⬜⬜⬜[GREEN_BOAT]⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜
+72	PURPLE_BOAT		⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[PURPLE_BOAT] ⬜⬜⬜⬜⬜⬜⬜⬜
+73	YELLOW_PLANE		⬜⬜⬜⬜⬜-[YELLOW_PLANE]⬜⬜⬜⬜⬜
+74	BROWN_BOAT		⬜⬜⬜⬜⬜⬜⬜[BROWN_BOAT]⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜
+75	SILVER_BOAT		⬜⬜⬜⬜⬜ ⬜⬜[SILVER_BOAT]⬜ ⬜⬜⬜⬜⬜⬜⬜
+76	PURPLE_BOAT		⬜⬜⬜⬜ ⬜⬜[PURPLE_BOAT]⬜⬜
+77	RED_HORSE		⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜[RED_HORSE]⬜⬜
+78	GOLD_BOAT		⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜[GOLD_BOAT] ⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+79	GREEN_BOAT		⬜⬜⬜⬜⬜⬜ ⬜⬜⬜[GREEN_BOAT]⬜⬜
+80	RED_HORSE		⬜⬜⬜⬜⬜⬜ ⬜[RED_HORSE]⬜⬜⬜
+81	RED_PLANE		⬜[RED_PLANE]⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜
+82	YELLOW_HORSE		⬜⬜⬜⬜⬜ ⬜⬜[YELLOW_HORSE] ⬜⬜⬜⬜⬜⬜⬜
+83	GOLD_BOAT		⬜[GOLD_BOAT]⬜⬜⬜⬜⬜⬜⬜⬜⬜
+84	BLUE_HORSE		⬜⬜⬜⬜[BLUE_HORSE]⬜ ⬜⬜⬜⬜
+85	BROWN_BOAT		[BROWN_BOAT]⬜⬜⬜⬜ ⬜⬜⬜⬜⬜
+86	PURPLE_BOAT		⬜⬜[PURPLE_BOAT]⬜⬜⬜⬜⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+87	GREEN_BOAT		⬜⬜[GREEN_BOAT]⬜⬜⬜⬜⬜ ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+88	PURPLE_BOAT		⬜⬜⬜[PURPLE_BOAT]⬜ ⬜⬜⬜⬜⬜⬜⬜⬜
+89	BROWN_BOAT		⬜⬜⬜⬜[BROWN_BOAT]⬜⬜ ⬜⬜⬜⬜⬜⬜
+90	SILVER_BOAT		⬜⬜⬜⬜[SILVER_BOAT]⬜⬜⬜ ⬜⬜⬜⬜⬜⬜
+91	PURPLE_BOAT		⬜⬜⬜⬜⬜[PURPLE_BOAT]⬜ ⬜⬜⬜⬜⬜⬜

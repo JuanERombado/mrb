@@ -1,0 +1,46 @@
+Blinking  light  on  door  ( SOLVED :  Kabul,  Afghanistan)  
+ 
+Treating  the  blinking  light  as  Morse  code,  but  running  it  backwards  and  treating  off  as  signal  
+gives
+ 
+us:
+ 
+  dash  dot  dash    space  dot  dash         space  dash  dot  dot  dot  space  dot  dot  dash     space  dot  dash  dot  dot   
+Which
+ 
+is
+ 
+KABUL
+ 
+(as
+ 
+without
+ 
+reverse
+ 
+tricks
+ 
+we
+ 
+were
+ 
+getting
+ 
+IAUSTAI,
+ 
+not
+ 
+giving
+ 
+much).
+ 
+  Kudos  to  @davidstrauss  for  the  idea  of  reverse  run,  supported  by  the  earlier  hint  to  look  
+backwards:
+  
+ 
+Braille-like  code  on  doors  ( SOLVED:  Lahore,  
+Pakistan
+)
+ 
+ 
+Solved  by  turning  into  atomic  numbers,   solution  write-up  from  Team  Omega:   

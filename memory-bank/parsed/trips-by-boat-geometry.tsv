@@ -1,0 +1,92 @@
+line	icon	group_lengths	icon_group	icon_pos_in_group	total_letters	apostrophe_groups	hyphen_groups	template
+1	RED_CAR	5-4	2	1	9			_____ [RED_CAR]___
+2	GREEN_PLANE	9-5-8	2	1	22			_________ [GREEN_PLANE]____ ________
+3	BLUE_PLANE	7-10	1	6	17			_____[BLUE_PLANE]_ __________
+4	RED_CAR	7-6	2	5	13			_______ ____[RED_CAR]_
+5	PURPLE_CAR	6-7	2	4	13			______ ___[PURPLE_CAR]___
+6	PURPLE_CAR	7	1	1	7			[PURPLE_CAR]______
+7	BLACK_CAR	5-5	2	5	10			_____ ____[BLACK_CAR]
+8	GREEN_BOAT	8-8	2	4	16			________ ___[GREEN_BOAT]____
+9	GREEN_HORSE	4-6-6	1	3	16			__[GREEN_HORSE]_ ______ ______
+10	BROWN_BOAT	5-11	2	5	16			_____ ____[BROWN_BOAT]______
+11	YELLOW_CAR	7-6	1	6	13			_____[YELLOW_CAR]_ ______
+12	PURPLE_PLANE	3-6-2-7-9	2	6	27			___ _____[PURPLE_PLANE] __ _______ _________
+13	PURPLE_BOAT	5-4-3-7	2	3	19			_____ __[PURPLE_BOAT]_ ___ _______
+14	BLACK_PLANE	5-10-4	1	5	19			____[BLACK_PLANE] __________ ____
+15	RED_CAR	4-10	2	7	14			____ ______[RED_CAR]___
+16	SILVER_BOAT	7-7	1	7	14			______[SILVER_BOAT] _______
+17	GREEN_BOAT	5-7	1	1	12			[GREEN_BOAT]____ _______
+18	PURPLE_BOAT	5-5	2	5	10			_____ ____[PURPLE_BOAT]
+19	YELLOW_PLANE	4-5	1	1	9			[YELLOW_PLANE]___ _____
+20	BROWN_BOAT	7-3-4	1	5	14			____[BROWN_BOAT]__ ___ ____
+21	SILVER_BOAT	6-3-5	1	5	14			____[SILVER_BOAT]_ ___ _____
+22	PURPLE_BOAT	4-3-8	2	3	15	3		____ __[PURPLE_BOAT] _'_______
+23	GREEN_BOAT	4-6	2	4	10			____ ___[GREEN_BOAT]__
+24	PURPLE_BOAT	7-7	2	3	14			_______ __[PURPLE_BOAT]____
+25	RED_CAR	5-5	2	4	10			_____ ___[RED_CAR]_
+26	BLUE_CAR	10-6	1	4	16	1		_'__[BLUE_CAR]______ ______
+27	BLACK_HORSE	7-6	2	4	13			_______ ___[BLACK_HORSE]__
+28	GREEN_BOAT	10-5	1	6	15			_____[GREEN_BOAT]____ _____
+29	SILVER_BOAT	5-6	1	4	11			___[SILVER_BOAT]_ ______
+30	RED_PLANE	9-6	1	6	15			_____[RED_PLANE]___ ______
+31	BROWN_BOAT	16-7	1	10	23			_________[BROWN_BOAT]______ _______
+32	PURPLE_CAR	5-9	1	1	14			[PURPLE_CAR]____ _________
+33	BLACK_CAR	6-6	1	6	12			_____[BLACK_CAR] ______
+34	SILVER_BOAT	4-4	2	3	8			____ __[SILVER_BOAT]_
+35	GOLD_BOAT	10-7	1	9	17			________[GOLD_BOAT]_ _______
+36	GREEN_BOAT	7-7	1	7	14			______[GREEN_BOAT] _______
+37	YELLOW_CAR	4-7	1	2	11			_[YELLOW_CAR]__ _______
+38	PURPLE_PLANE	5-5-9	3	7	19			_____ _____ ______[PURPLE_PLANE]__
+39	PURPLE_BOAT	5-7	1	4	12			___[PURPLE_BOAT]_ _______
+40	GREEN_BOAT	5-6	1	5	11			____[GREEN_BOAT] ______
+41	RED_CAR	8-6	1	1	14			[RED_CAR]_______ ______
+42	GREEN_PLANE	6-6	1	3	12			__[GREEN_PLANE]___ ______
+43	GREEN_CAR	5-6	1	4	11			___[GREEN_CAR]_ ______
+44	GOLD_BOAT	9-6	1	4	15			___[GOLD_BOAT]_____ ______
+45	PURPLE_BOAT	6-6	1	2	12			_[PURPLE_BOAT]____ ______
+46	YELLOW_HORSE	12-3-7	2	3	22			____________ __[YELLOW_HORSE] _______
+47	GOLD_BOAT	3-7-9	2	4	19			___ ___[GOLD_BOAT]___ _________
+48	GOLD_BOAT	4-8	2	7	12			____ ______[GOLD_BOAT]_
+49	GREEN_PLANE	9-8	1	5	17			____[GREEN_PLANE]____ ________
+50	GREEN_BOAT	10-7	1	3	17			__[GREEN_BOAT]_______ _______
+51	PURPLE_BOAT	6-10	1	5	16			____[PURPLE_BOAT]_ __________
+52	BROWN_BOAT	6-6	1	6	12			_____[BROWN_BOAT] ______
+53	PURPLE_HORSE	7-6-8	3	6	21			_______ ______ _____[PURPLE_HORSE]__
+54	GOLD_BOAT	5-4	2	4	9			_____ ___[GOLD_BOAT]
+55	RED_PLANE	9-7	2	4	16			_________ ___[RED_PLANE]___
+56	GREEN_PLANE	8-7	1	5	15			____[GREEN_PLANE]___ _______
+57	GOLD_BOAT	5-5	2	2	10			_____ _[GOLD_BOAT]___
+58	BROWN_BOAT	6-9	1	4	15			___[BROWN_BOAT]__ _________
+59	GREEN_PLANE	7-7	1	5	14			____[GREEN_PLANE]__ _______
+60	GREEN_BOAT	6-8	2	5	14			______ ____[GREEN_BOAT]___
+61	YELLOW_HORSE	6-3-6	3	5	15			______ ___ ____[YELLOW_HORSE]_
+62	GOLD_BOAT	3-2-2-10	4	5	17			___ __ __ ____[GOLD_BOAT]_____
+63	SILVER_BOAT	5-3-7	3	4	15			_____ ___ ___[SILVER_BOAT]___
+64	YELLOW_PLANE	8-3-11	3	6	22			________ ___ _____[YELLOW_PLANE]_____
+65	BROWN_BOAT	5-5	1	3	10			__[BROWN_BOAT]__ _____
+66	RED_CAR	9-8	2	2	17			_________ _[RED_CAR]______
+67	SILVER_BOAT	6-5-7	2	3	18			______ __[SILVER_BOAT]__ _______
+68	GREEN_BOAT	7-7	1	6	14			_____[GREEN_BOAT]_ _______
+69	PURPLE_PLANE	11-6	1	2	17			_[PURPLE_PLANE]_________ ______
+70	BROWN_BOAT	6-8	1	4	14			___[BROWN_BOAT]__ ________
+71	GREEN_BOAT	8-8	1	5	16			____[GREEN_BOAT]___ ________
+72	PURPLE_BOAT	6-5-8	2	5	19			______ ____[PURPLE_BOAT] ________
+73	YELLOW_PLANE	11	1	6	11		1	_____-[YELLOW_PLANE]_____
+74	BROWN_BOAT	10-9	1	8	19			_______[BROWN_BOAT]__ _________
+75	SILVER_BOAT	5-4-7	2	3	16			_____ __[SILVER_BOAT]_ _______
+76	PURPLE_BOAT	4-5	2	3	9			____ __[PURPLE_BOAT]__
+77	RED_HORSE	5-10-7	3	5	22			_____ __________ ____[RED_HORSE]__
+78	GOLD_BOAT	11-9-11	1	11	31			__________[GOLD_BOAT] _________ ___________
+79	GREEN_BOAT	6-6	2	4	12			______ ___[GREEN_BOAT]__
+80	RED_HORSE	6-5	2	2	11			______ _[RED_HORSE]___
+81	RED_PLANE	10-7	1	2	17			_[RED_PLANE]________ _______
+82	YELLOW_HORSE	5-3-7	2	3	15			_____ __[YELLOW_HORSE] _______
+83	GOLD_BOAT	11	1	2	11			_[GOLD_BOAT]_________
+84	BLUE_HORSE	6-4	1	5	10			____[BLUE_HORSE]_ ____
+85	BROWN_BOAT	5-5	1	1	10			[BROWN_BOAT]____ _____
+86	PURPLE_BOAT	12-10	1	3	22			__[PURPLE_BOAT]_________ __________
+87	GREEN_BOAT	8-10	1	3	18			__[GREEN_BOAT]_____ __________
+88	PURPLE_BOAT	5-8	1	4	13			___[PURPLE_BOAT]_ ________
+89	BROWN_BOAT	7-6	1	5	13			____[BROWN_BOAT]__ ______
+90	SILVER_BOAT	8-6	1	5	14			____[SILVER_BOAT]___ ______
+91	PURPLE_BOAT	7-6	1	6	13			_____[PURPLE_BOAT]_ ______

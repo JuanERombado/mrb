@@ -1,0 +1,2 @@
+ 
+  21  clocks   6  calendars  32  exclamations  7  bears  10  puzzles  7  surprises  8  coffins  6  surprises  2  explosions  1  fire  8  sacks  4  monies  8  explosions  6  bears  7  cars  4  chickens  8  eyes  7  thinkers  6  elephants  ?  monies  (could  be  2)  ?  7  flame  extinguishers   So  we  get   21-6  32-7  10-7  8-6  2-1  8-4  8-8-7-4  8-7  6-?  ?-7   

@@ -1,0 +1,9 @@
+  
+Funnel  of  numbers  on  the  board:   
+  Numbers  show:    
+51
+ 
+->
+ 
+20
+ 20  ->  10  10  ->  10  

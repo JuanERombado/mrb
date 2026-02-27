@@ -1,0 +1,43 @@
+  Reading  first  and  last  letters  in  the  ladder  gives:  “ASK  THE  AI  FOR  A  SUDOKU”,  which  when  done  links  to  website  with  Sudoku puzzle.    What’s  even  more  fascinating  is  that  the  whole  message  is  81  words  (number  of  
+Sudoku
+ 
+cells).
+ 
+  But  not  a  true  wordoku  if  we  take  the  first  letters  of  the  words,  as  the  diversity  of  letters  
+is
+ 
+much
+ 
+higher
+ 
+(in
+ 
+wordoku
+ 
+you
+ 
+would
+ 
+have
+ 
+just
+ 
+9
+ 
+letters,
+ 
+with
+ 
+the
+ 
+same
+ 
+rules
+ 
+as
+ 
+for
+ 
+sudoku).
+  
+  Other  interesting  moments  here:   ●  Clock  shows  12:23pm  ●  Message  at  11:52  ●  Number  of  people  in  the  group  74.     Linked  to  10^5  puzzle.     

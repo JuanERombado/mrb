@@ -1,0 +1,35 @@
+ 
+  First  out  of  order  card  9  of  Clubs  -  CITY  Second  9  of  Diamonds  -  NAME  Third  2  of  Hearts  -  FOUND  Fourth  5  of  Hearts  -  WITHIN  Fifth  Queen  of  Hearts  -  THE  Sixth  3  of  Clubs  -  OFFICIAL  Seventh  2  of  Diamonds  -  TITLE  Eighth  Ace  of  Spades  -  OF  Ninth  6  of  Hearts  -  THIS  Tenth  7  of  Hearts  -  PLACE   *CITY  NAME  FOUND  WITHIN  THE  OFFICIAL  TITLE  OF  THIS  PLACE*   Converting  the  missing  cards  to  the  indices  in  a  52  Card  deck  gives  us  these  values  
+  9♣  9♦  2♥  5♥  Q♥  3♣  2♦  A♠  6♥  7♥  9  22  41  44  51  3  15  27  45  46   
+ 
+ 
+ 
+   
+ I     V    O   R    Y     C    O     A    S     T   Putting  this  through  a  A1Z26  Cipher  gives  us  IVORY  COAST,  might  be  a  
+city
+ 
+within
+ 
+the
+ 
+Ivory
+ 
+Coast?(Has
+ 
+Mr
+ 
+Beast
+ 
+done
+ 
+work
+ 
+in
+ 
+the
+ 
+Ivory
+ 
+Coast?)
+ 
+ 

@@ -1,0 +1,8 @@
+  
+DOCS:  
+  ●   (well-structured,  updates  roughly  once  per  day  so  far)  mr beast $1m write-up●   Beasty Files●   Copy of Copy of The Beast Files●   Beast Philanthropy locations●   Mr. Beast Puzzle Answers 
+WEBSITES:      ●  Well-organized  puzzle  tracker:  https://delfinadap.github.io/mrbeast-51-locations/  ●  Compiled  info  and  potential  solves  (updates  irregularly):  https://www.anagramsolver.com/blog/mrbeast-million-dollar-puzzle-salesforce  ●  Really  well  made  puzzle  tracker  for  all  categories,  interactive  and  has  a  built  in  voting  system:  https://www.huntthebeast.com/   
+CODES:   Book  by  the  puzzle  creator  Mike ,  which  mentions  a  lot  of  ideas  we  already  encountered  in  the  
+puzzle:
+ 
+ ●  Encoding  by  atomic  numbers.   ●  Bear  appearing  among  chaos  (like  playing  basketball  players).   ●  Getting  clue  from  one  riddle  about  what  type  the  answers  to  other  riddles  will  be.    Link:  https://www.scribd.com/document/540461233/Puzzlecraft  

@@ -1,0 +1,35 @@
+ 
+  This  connects  to  the  parking  sign  with  obvious  rhyming  of  Tank/Bank,  taking  ARA  from  
+Arabesque
+ 
+and
+ 
+Arachnid,
+ 
+and
+ 
+ANK
+ 
+from
+ 
+the
+ 
+previous
+ 
+pair
+ 
+gives
+ 
+ANKARA
+.
+ 
+See
+ 
+more
+ here.    BeastBot  approves  this  solution:   
+    
+Screen  6:  Bird  screen( Potentially  Solved:  Tbilisi,  
+Georgia)
+ 
+1    2   3    4   5   7  
+  8    6   UP  R,  UP  L,  CENTER  L,  DOWN  L,  HIDDEN  DOWN  L,  HIDDEN  CENTER  DOWN,  UP  R,  UP  L  

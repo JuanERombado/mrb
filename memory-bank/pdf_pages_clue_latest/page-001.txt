@@ -1,0 +1,4 @@
+SUDOKU  
+ People  ask  Sudoku  from  the  bot  and  get  to  separate  Sudoku  site,  where  everybody  gets  a  different  Sudoku,  generally  with  numbers  roughly  between  100K  and  200K.    Related  to  1 0 ^5  (100,000)  screen.    Also  likely  mentioned  in  the  Hint  #7  
+ 
+ 

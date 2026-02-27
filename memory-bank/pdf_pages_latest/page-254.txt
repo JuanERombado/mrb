@@ -1,0 +1,39 @@
+   Food  combo  Row  1  Plum  +  Mustard  Row  2  Molasses  +  Meatballs  Row  3  Oatmeal  +  Falafel  Row  4  Yakisoba  +  Dried  Coconut  
+Row  5  Cheesecake  +  Franks  Row  6  Cilantro  +  Tahini   
+Row  7  
+Rambutan  (Super  Tree)  +  Goulash  Row  8  Salmon  Caviar  +  Rotini  Pasta  
+Row  9  Tiramisu  +  Sherbet  Row  10  Apricot  +  Anchovies  
+Row  11  Herring  +  Ravioli   
+ The  pattern  is:  take  the  end  of  the  first  item  and  the  start  of  the  second,  combine  
+letters
+ 
+from
+ 
+that
+ 
+middle
+ 
+region,
+ 
+and
+ 
+add
+ 
+1
+ 
+more
+ 
+letter
+ 
+to
+ 
+get
+ 
+a
+ 
+new
+ 
+food.
+ 
+  1.  um  +  mus,  Hummus  2.  ses  +  me,  sesAme  3.  al  +  fala,  alfalFa  4.  ba  +  co,  bacoN  5.  ke  +  fr,  kefIr  6.  tro  +  t,  troUt  7.  an  +  go,  Mango  8.  ar  +  rot,  Carrot  
+ 

@@ -1,0 +1,57 @@
+ 
+  
+ 
+Can  it  be  guessed  without  all  50  locations?   
+ Potentially  yes,  by  guessing  intermediate  connections  as  we  know  the  rule  of  connections  and  
+know
+ 
+that
+ 
+locations
+ 
+on
+ 
+the
+ 
+path
+ 
+should
+ 
+be
+ 
+at
+ 
+least
+ 
+somewhat
+ 
+significant.
+ 
+  
+Potential  issues:   
+ The  problem  is  that  big  locations  can  span  multiple  geo-minutes ,  but  if  this  theory  is  true  most  
+likely
+ 
+“official”
+ 
+centralized
+ 
+coordinates
+ 
+which
+ 
+are
+ 
+used
+ 
+by
+ 
+geo-systems
+ 
+should
+ 
+be
+ 
+applied.
+ 
+  Here  is  the  site  where  one  can  test  “official”  coordinates  for  the  place:  https://www.latlong.net/      I  JUST  FOUND  THIS.  (I  honestly  don’t  know  if  it’s  right  but  still…)  

@@ -1,0 +1,26 @@
+_ L _
+_ LA _
+_ O _
+_ ULE _
+_COPY_
+_CURRENCY_
+_F_
+_GENERIC_
+_LONG_
+_NO_
+_SAFE_
+_VLOOKUP_
+141/142
+29/4
+A/D
+A/M
+A/P
+A/T
+B/E
+C/L
+D/Q
+G/R
+I/C
+P/L
+R/U
+W/I

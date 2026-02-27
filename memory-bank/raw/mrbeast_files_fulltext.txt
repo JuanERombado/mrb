@@ -1,0 +1,9562 @@
+
+
+===== PAGE 1 =====
+Primary
+ 
+
+===== PAGE 2 =====
+This  is  a  document  compiling  available  information  for  this  entire  Mr.  Beast  Challenge.   Make  as  many  comments  and  suggestions  as  you  like  to  help  improve  this  document.  We  will  sort  it  the  best  we  can  in  the  meantime.   Main  website:  https://mrbeast.salesforce.com/  RECOMMENDED  USE:    ●  Find  the  puzzles  that  are  NOT  YET  SOLVED  (as  we  still  get  people  in  communities  
+initiating
+ 
+discussion
+ 
+about
+ 
+puzzles
+ 
+from
+ 
+9
+ 
+videos
+ 
+playlist,
+ 
+while
+ 
+this
+ 
+phase
+ 
+is
+ 
+LONG
+ 
+BEHIND).
+ 
+ ●  For  those  puzzles  check  the  current  clues  (and  known  Beastbot  hints)  in  the  relevant  
+section.
+ 
+ ●  And  if  you  have  new  fresh  ideas  to  that,  feel  free  to  discuss  in  the  communities  linked.   ●  If  you  found  that  some  important  clues  were  not  mentioned  in  the  doc,  feel  free  to  
+suggest.
+ 
+  Use  a  sidebar  to  the  left  to  move  through  sections.  It  has:   ●  Useful  resources  (channels  for  communication,  other  public  docs)  ●  Section  on  playlist  puzzles  (SOLVED).   ●  Section  on  crossword  (SOLVED)  ●  Section  on  location  solutions  placed  into  confidence  categories  ( 80%  solved).   ●  Section  on  commercial  and  bank  videos  clues  (most  are  solved).   ●  Section  on  celebrity  hints  (SOLVED,  but  uniting  puzzles  not  solved  yet).   ●  Section  on  other  media  (various  social  media,  BTS  posts  and  promos,  often  shared  
+after
+ 
+challenge
+ 
+start),
+ 
+most
+ 
+likely
+ 
+not
+ 
+strictly
+ 
+needed
+ 
+for
+ 
+final
+ 
+solution,
+ 
+but
+ 
+can
+ 
+give
+ 
+useful
+ 
+hints
+ ●  Section  on  sudoku  (including  various  examples  submitted  by  users).    
+NOT  EVERYTHING  ON  THIS  
+DOC
+ 
+IS
+ 
+GUARANTEED
+ 
+TO
+ 
+BE
+ 
+REAL.
+ 
+ 
+
+===== PAGE 3 =====
+   Lone  Shark  Games  has  said  that  we  should  be  paying  attention  their  social  medias,  going  to  link  
+those
+ 
+here:
+  Facebook  Instagram  Bluesky
+                    
+
+
+===== PAGE 4 =====
+Resources  and  Communities  
+
+===== PAGE 5 =====
+ 
+Communities: DISCORD: SLACK:  (good  at  supporting  threads  for  sub-discussions) Docs: Websites: Codes: Codes  mentioned  by  the  book: Morse  code: Braille: Sign  language: ASCII: Flags  encoding: Semaphore  encoding: Moon  type Tap  code Table  of  elements General  Puzzle  Tips 
+ 
+Communities:   
+DISCORD:  
+ ●  Lone  Shark  Games  server  (better  for  focused  brainstorms  on  clues ):  Discord  –  Lone  Shark  Games  ●  MrBeast  Scavenger  Hunt.  Most  popular  server  by  participants  (but  weak  moderation,  
+so
+ 
+became
+ 
+more
+ 
+chaotic
+ 
+with
+ 
+time):
+ https://discord.gg/uhA4wqqA  ●  Puzzle  section  of  the  Scavenger  Hunt,  but  with  the  same  issue  of  weak  moderation:  https://discord.gg/mm5yjtBw ●  Serious  Mr  Beast  Scavenger  hunt:  https://discord.gg/tUMzmCAe    
+SLACK:  
+(good
+ 
+at
+ 
+supporting
+ 
+threads
+ 
+for
+ 
+sub-discussions)
+ 
+ ●  Updates  and  new  clues  sharing,  general  strategies,  and  discussions  with  stronger  
+moderation:
+ https://join.slack.com/t/mrbeastsalesf-9xd7558/shared_invite/zt-3pxwkqan7-69QhLyG98qIX8aELVCabug   
+
+===== PAGE 6 =====
+  
+DOCS:  
+  ●   (well-structured,  updates  roughly  once  per  day  so  far)  mr beast $1m write-up●   Beasty Files●   Copy of Copy of The Beast Files●   Beast Philanthropy locations●   Mr. Beast Puzzle Answers 
+WEBSITES:      ●  Well-organized  puzzle  tracker:  https://delfinadap.github.io/mrbeast-51-locations/  ●  Compiled  info  and  potential  solves  (updates  irregularly):  https://www.anagramsolver.com/blog/mrbeast-million-dollar-puzzle-salesforce  ●  Really  well  made  puzzle  tracker  for  all  categories,  interactive  and  has  a  built  in  voting  system:  https://www.huntthebeast.com/   
+CODES:   Book  by  the  puzzle  creator  Mike ,  which  mentions  a  lot  of  ideas  we  already  encountered  in  the  
+puzzle:
+ 
+ ●  Encoding  by  atomic  numbers.   ●  Bear  appearing  among  chaos  (like  playing  basketball  players).   ●  Getting  clue  from  one  riddle  about  what  type  the  answers  to  other  riddles  will  be.    Link:  https://www.scribd.com/document/540461233/Puzzlecraft  
+
+===== PAGE 7 =====
+Codes  mentioned  by  the  book:   
+  Below  are  illustrations  for  them:    
+Morse  code:  
+ 
+ 
+
+
+===== PAGE 8 =====
+Braille:  
+ 
+Sign  language:   
+ 
+
+
+===== PAGE 9 =====
+ASCII:   
+ 
+
+
+===== PAGE 10 =====
+ 
+Flags  encoding:   
+  
+Semaphore  encoding:   
+ 
+
+
+===== PAGE 11 =====
+ 
+Moon  type  
+ 
+Tap  code  
+ 
+Tap  code  is  one  of  the  examples  of  Polybious  square:   
+
+
+===== PAGE 12 =====
+ 
+ 
+Table  of  elements  
+     
+General  Puzzle  Tips  
+ Based  on  the  puzzle  creator  Mike  style:    ●  If  there  is  a  sequence  of  numbers  it  can  be:   ○  The  most  basic  is  alphabetical  conversion,  typical  when  no  other  clues  are  
+there.
+ 
+ 
+
+
+===== PAGE 13 =====
+○  Indexing  into  a  certain  phrase.  Look  for  the  tips  on  what  this  phrase  could  be,  
+most
+ 
+typical
+ 
+when
+ 
+we
+ 
+have
+ 
+some
+ 
+text
+ 
+to
+ 
+work
+ 
+with
+ 
+connected
+ 
+to
+ 
+a
+ 
+number
+ 
+sequence.
+ ○  Vigenere  cipher.  Look  for  any  Caesar  mention,  as  it  seems  the  author  avoids  
+using
+ 
+Vigenere
+ 
+without
+ 
+hinting
+ 
+at
+ 
+it
+ 
+first.
+ 
+ ○  If  numbers  are  squeezed  between  60  and  120  roughly,  try  ASCII .   ○  If  this  is  a  mix  of  numbers  between  1  and  100  ->  try  atomic  encoding  or  it  could  
+be
+ 
+grid
+ 
+encoding
+ 
+(showing
+ 
+row
+ 
+and
+ 
+column
+ 
+if
+ 
+there
+ 
+is
+ 
+a
+ 
+grid
+ 
+of
+ 
+letters
+ 
+as
+ 
+a
+ 
+clue
+ 
+somewhere).
+ 
+ ○  If  numbers  11-55  ->  try  Polybeus  square  (5x5  letter  grid).   ●  If  it’s  a  mix  of  numbers  and  letters,  especially  letters  A-F  could  BASE  16  encoding,  or  
+BASE
+ 
+32.
+ 
+ ●  If  this  is  a  random  mix  of  numbers,  without  0 ,  and  there  is  a  hint  about  phones,  T9  
+can
+ 
+be
+ 
+used.
+ 
+ ●  Props  ->  number.  If  there  are  multiple  props  one  can  check  whether  they  can  be  
+represented
+ 
+as
+ 
+number
+ 
+(as
+ 
+then
+ 
+they
+ 
+can
+ 
+be
+ 
+converted
+ 
+into
+ 
+the
+ 
+text
+ 
+using
+ 
+methods
+ 
+from
+ 
+previous
+ 
+section).
+ 
+Examples:
+  
+ ○  Obviously,  number  on  props  itself  (including  clocks ,  calendars ).   ○  Number  of  items  of  certain  category  (like  was  head  counting  for  Caesar  puzzle).    ○  Price,  weight  or  other  quantitative  characteristic .   ○  Cultural  association  with  number  (example  from  puzzle  was  birthstones)  ○  Text  itself  can  be  considered  as  a  list  of  props  (words),  where  taking  word  
+lengths
+ 
+will
+ 
+give
+ 
+a
+ 
+number
+ 
+sequence
+ 
+(typically
+ 
+used
+ 
+when
+ 
+there
+ 
+are
+ 
+multiple
+ 
+texts
+ 
+nearby,
+ 
+one
+ 
+creates
+ 
+a
+ 
+sequencing
+ 
+index,
+ 
+another
+ 
+is
+ 
+used
+ 
+as
+ 
+the
+ 
+target).
+ 
+ ○  Order  number  of  the  item  (eg  for  cards  or  where  we  have  other  ordered  
+reference
+ 
+list).
+ 
+ ○  Colors  of  the  items  can  use  color  coding  or  resistor  coding.   ●  Numberless  extractions.  It  can  happen  with  some  simple  text  manipulations:   ○  Anagrams  (puzzle  creator  prefer  to  give  a  tip  if  there  are  anagrams,  talking  
+about
+ 
+mixing.
+ 
+shaking,
+ 
+etc).
+ 
+In
+ 
+this
+ 
+challenge
+ 
+example
+ 
+was:
+ 
+“lasermixup”.
+ 
+ ○  Acrostics .  Where  the  first  (or  last)  letters  of  the  words  give  a  meaning,  often  
+used
+ 
+without
+ 
+hints.
+ 
+Middle
+ 
+letters
+ 
+could
+ 
+be
+ 
+used
+ 
+too,
+ 
+but
+ 
+generally
+ 
+some
+ 
+hints
+ 
+should
+ 
+point
+ 
+there.
+ 
+ ○  Literal  interpretation.  Often  by  sounding  word  out,  and  taking  the  alternative  
+sound
+ 
+as
+ 
+a
+ 
+hint.
+ 
+Or
+ 
+rebus-like
+ 
+(classical
+ 
+example:
+ 
+stand
+ 
+with
+ 
+down-arrow
+ 
+will
+ 
+be
+ 
+understand).
+  
+ ○  Combinations .  Occasionally  there  will  be  tips  on  how  to  manipulate  the  word,  eg  
+references
+ 
+to
+ 
+mixing,
+ 
+when
+ 
+words
+ 
+are
+ 
+expected
+ 
+to
+ 
+be
+ 
+considered
+ 
+together,
+ 
+or
+ 
+cutting
+ 
+when
+ 
+words
+ 
+are
+ 
+expected
+ 
+to
+ 
+be
+ 
+cut.
+ 
+ ○  Missing  pieces.  The  trickiest  of  all  of  them,  when  certain  manipulations  almost  
+work
+ 
+(eg
+ 
+words
+ 
+almost
+ 
+create
+ 
+a
+ 
+new
+ 
+word
+ 
+by
+ 
+mixing),
+ 
+except
+ 
+for
+ 
+one
+ 
+missing
+ 
+piece.
+ 
+And
+ 
+this
+ 
+piece
+ 
+or
+ 
+mix
+ 
+of
+ 
+pieces
+ 
+is
+ 
+the
+ 
+actual
+ 
+answer
+ 
+we
+ 
+are
+ 
+looking
+ 
+for.
+ 
+Was
+ 
+used
+ 
+multiple
+ 
+times
+ 
+here
+ ●  Props  ->  text.  One  can  collect  names  of  the  props  and  make  phrases  from  their  letters  
+(often
+ 
+could
+ 
+be
+ 
+acrostic
+ 
+with
+ 
+1-2-3
+ 
+letters
+ 
+from
+ 
+a
+ 
+word,
+ 
+or
+ 
+indexing
+ 
+if
+ 
+each
+ 
+prop
+ 
+comes
+ 
+with
+ 
+a
+ 
+number).
+ 
+Usually
+ 
+when
+ 
+there
+ 
+are
+ 
+multiple
+ 
+numbers
+ 
+on
+ 
+prop
+ 
+it
+ 
+means
+ 
+indexing
+ 
+multiple
+ 
+times
+ 
+from
+ 
+it.
+ 
+ ●  Visual  manipulations:   ○  Puzzle  pieces.  Connecting  separate  pieces  into  one,  giving  the  clue.   ○  Overlays.  Putting  similarly  shaped  objects  over  each  other.  If  one  of  them  text  
+can
+ 
+give
+ 
+highlights,
+ 
+if
+ 
+it’s
+ 
+purely
+ 
+visual
+ 
+can
+ 
+give
+ 
+patterns
+ 
+for
+ 
+counting
+ 
+and
+ 
+then
+ 
+
+===== PAGE 14 =====
+trying  to  turn  this  sequence  of  numbers  into  letters  in  one  of  the  ways  described  
+earlier.
+ 
+ 
+
+===== PAGE 15 =====
+LOCATIONS  
+
+===== PAGE 16 =====
+Total  Locations  in  Stage  1:  51   Solved:  41   Guesses:  3   Category  1:  1  Puzzle  That  Sets  Up  the  Playlist.   1.  Maputo,  Mozambique  
+ Category  2:  12  Puzzles  contained  entirely  in  Sunday’s  
+commercial.
+  1.  Accra,  Ghana  2.  Kabul,  Afghanistan  3.  Kupang,  Indonesia   4.  Lahore,  Pakistan  5.  Tashkent,  Uzbekistan  6.  Tallinn,  Estonia  7.  Arles,  France  8.  Casablanca,  Morocco   9.  Lima,  Peru  10.  Yellowstone  11.  ?( Guess  New  Orleans,  Louisiana)  12.  ?   
+Category  3:  12  Puzzles  in  the  bank  video  which  are  
+tied
+ 
+to
+ 
+screen
+ 
+in
+ 
+the
+ 
+bank
+ 
+video.
+  1.  ? (Best  guess  is  Benin)  2.  Seoul,  Korea  3.  Cairo,  Egypt  4.  Lower  Hutt,  New  Zealand  5.  Ankara,  Turkey  6.  Tbilisi,  Georgia  7.  Toad  Suck,  Arkansas  
+
+===== PAGE 17 =====
+8.  Tijuana,  Mexico  9.  ?  10.  ?  11.  DOHA,  Quatar   12.  Red  Square,  Moscow,  Russia  
+ Category  4:  10  Gifts  given  to  celebrities.   1.  Algiers,  Algeria  2.  Tampa  Bay,  Florida,  US  3.  Wichita,  Kansas,  US  4.  Tierra  Del  Fuego,  Argentina  5.  DeKalb,  Illinois,  US  6.  Montreal,  Canada  7.  Cairns,  Queensland,  Australia  8.  Divo,  Ivory  Coast  9.  Copenhagen,  Denmark  10.  Buffalo,  New  York  
+ Category  5:  1  Puzzle  that  unites  the  celebrities.   1.  SUCRE,  Bolivia  
+ Category  6:  2  Puzzles  from  YouTube  and  TikTok  
+Shorts.
+  1.  Quito,  Ecuador  
+2.
+ 
+?
+  Category  7:  9  Puzzles  from  the  Mr  Beast/Salesforce  
+site
+ 
+and
+ 
+social
+ 
+posts
+ 
+from
+ 
+Salesforce.
+  1.  Iturup,  Russia  2.  Yellowknife,  Canada  3.  Nazaré,  Portugal  4.  Nome,  Alaska  5.  Dimtu,  Ethiopia  
+
+===== PAGE 18 =====
+6.  Thane,  India  7.  Babylon,  Iraq  8.  ?  9.  ?  
+ Category  8:  3  Puzzles  from  the  Lone  Shark’s  Socials.   1.  Heard  Island  2.  Ile  De  La  Possession  3.  Ascension  Island   
+Category  9:  1  Crossword  puzzle,  setting  up  stage  2.   1.  EYJAFJALLAJOKULL,  Volcano  in  Iceland  
+    Best  confirmed  Solves :  These  are  the  "Gold"  answers  derived  from  the  physical  clues  
+in
+ 
+the
+ 
+Super
+ 
+Bowl
+ 
+Ad
+ 
+and
+ 
+Bank
+ 
+Video.
+ 
+You
+ 
+provided
+ 
+most
+ 
+of
+ 
+these,
+ 
+and
+ 
+the
+ 
+new
+ 
+sources
+ 
+confirm
+ 
+them.
+ ●  ACCRA,  Ghana  (Source:  Vault  Door  Scrabble  Cipher)  ●  LIMA,  Peru  (Source:  BTS  Belt  Wire  Color  Code)  ●  TIJUANA,  Mexico  (Source:  Caesar  Busts  +  Vigenère  Cipher  for  
+“THEBESTBANK”:
+ 
+"SALADORIGIN")
+ 
+ ●  MACON,  Georgia  (Source:  Granny’s  Coffee  Cup  in  Trailer)  ●  BUFFALO,  New  York  (Source:  Botez  Sisters  Gift:  Chess  Game  6  Cipher)  ●  KABUL,  Afghanistan  (Source:  Morse  Code  Light  on  Vault  Door)  ●  DIVO,  Côte  d'Ivoire  (Source:  Jack  McKenna  Card  Trick  ->  "IVORY  COAST"  ->  
+DIVO)
+ ●  WICHITA,  Kansas  (Source:  Jimmy  Fallon  Jigsaw  Puzzle  ->  "JIMMY'S  
+BIRTHPLACE")
+ 
+also
+ 
+suggests
+ 
+Bay
+ 
+Ridge,
+ 
+NY
+ 
+(Fallon's
+ 
+birthplace),
+ 
+but
+ 
+Wichita
+ 
+is
+ 
+favored
+ 
+as
+ 
+the
+ 
+"MrBeast"
+ 
+answer.
+ ●  TASHKENT,  Uzbekistan  (Source:  "Cash  Pile"  red  bills  sum  to  3  1  19  8  20  5  14  20  
+->
+ 
+"CASH
+ 
+TENT"
+ 
+->
+ 
+TASHKENT)
+ ●  TIERRA  DEL  FUEGO  (Source:  Quackity  Clue  based  on  Pigpen  Cipher)  ●  KUPANG,  Indonesia  (Source:  Clipboard  Overlay spells  "CAPITAL  OF  EAST  NUSA  TENGGARA")  ●  COPENHAGEN,  Denmark  (Source:  Piersen  Blender  Gift  Video  ->  “HAFNIUM  CITY”  from  missing  letters  of  food  mixes ->  which  is  Latin  Name  of  COPENHAGEN)   
+
+===== PAGE 19 =====
+●  DOHA,  Qatar:  22.493  >  40.81  worth  of  pennies  >  simple  alphabetic  conversion  
+(replaced
+ 
+Lincoln
+ 
+due
+ 
+to
+ 
+BeastBot
+ 
+tips).
+ ●  LAHORE,  PAKISTAN  (Source:  mixing  braille-like  codes  on  the  door and  interpreting  sub-string  lengths  as  atomic  numbers:  La  +  HO  +  Re  +  Pa  +  K  +  I  +  
+S
+ 
++
+ 
+Ta
+ 
++
+ 
+N)
+ ●  CASABLANCA,  Morocco  (Source:  first  2  letters  of  emojis  in  the  slack  message  
+combined:
+ 
+🎠
+Ca
+rousel,
+ 
+🦕
+Sa
+uropod
+ 
+🌼
+ 
+Bl
+ossom
+ 
+⚓
+ 
+An
+chor
+ 
+🏕
+Ca
+mping)
+ ●  CAIRO,  Egypt  (Source:  “Candyland”  screen  +  Feastable  merch  guy   =  Candyland  game  inspired  indexing on  Feastable  hoodie  slogan  from  their  merchandise  store).   ●  HEARD  ISLAND,  Australia  (Source:  misspelling  social  post  of  Loan Lone  Sharks  +  genius  homophones  decoding with  word  lengths  ->  letter  positions  indexing  trick).   ●  Île  de  la  Possession ,  French  sub-antarctic  island  (Source:  post  from  Lone  Shark  with  terms  from  post  replaced  by  similar  terms from  linked  podcast).    ●  ALGIERS,  Algeria  (Source:  Airrack  gift,  mapping  images  to  words  all  containing  Eric,  Airrack  name,  and  using  indexing  numbers  from  images  to  get  the  final  word)  ●  MAPUTO,  Mozambique  (Source:  first  letters  from  comment  for  video  playlist  start).   ●  YELLOWKNIFE,  Canada  (Source:  sequence  of  changing  numbers  on  emoji  in  BTS  video  used  as  indexing  on  referenced  “puzzle  maker”,  which  is  Lone  Shark  Games).    ●  ANKARA,  Turkey  (Source:  shared  part  of  bANK/tANK +  shared  part  of  ARAbesque/ARAchnid  from  the  lab  screen  gives  ANKARA)  ●  MONTREAL,  Canada  (Source:  from  Jim  and  Monika  puzzle,  taking  a  few  first  
+and
+ 
+last
+ 
+letters
+ 
+of
+ 
+the
+ 
+words).
+ 
+ ●  NAZARE,  Portugal  (Source:  from  Salesforce  twitter  by  doing  exhausting  counting  of  signal  periods,  write-up  from  Team  Omega,  it’s  a  brutal  puzzle!)  ●  MOSCOW,  RUSSIA,  n^3=n^2  ->  Red  Cube  ->  Red  Square  ->  Moscow  ●  Eyjafjallajökull (Crossword  Puzzle)  ●  QUITO,  Ecuador  (Source:  YT  Short,  inspired  by  red  key  on  the  cow,  translate  red  
+objects
+ 
+into
+ 
+their
+ 
+base
+ 
+words,
+ 
+rhyme
+ 
+them
+ 
+to
+ 
+sound
+ 
+out
+ 
+the
+ 
+city.
+ 
+KEY
+ 
+TWO
+ 
+HECK
+ 
+QUID
+ 
+DOOR)
+ ●  LOWER  HUTT,  New  Zealand  (Source:  banking  slip  with  letters  shifted  up  and  down  periodically,  and  keypad  cipher  applied  as  reference  to  electronic  devices  in  the  frame)  ●  DeKalb,  Illinois  (Source:  from  HaleyyBaylee  birthstones)   ●  QUEENSLAND,  Australia  (Source:  from  interstate  mapping in  Hemsworth  video)  ●  THANE,  India  (city  with  >  1M  population  from  India,  by  indexing  ELEPHANT  name  from  numbers of  behind  the  scenes  video).   ●  ARLES,  France  (Source:  Lasers  on  Vault  Door  spell  "LASER  MIX  UP"  ->  
+ARLES)
+ ●  SEOUL,  South  Korea  (Source:  interpreting  raincoat  as  anagram  ->  getting  
+Croatian
+ 
+->
+ 
+indexing
+ 
+Croatian
+ 
+names
+ 
+of
+ 
+the
+ 
+months
+ 
+by
+ 
+non-blurry
+ 
+circled
+ 
+dates
+ 
+gets
+ 
+Seoul,
+ 
+SK)
+ 
+
+===== PAGE 20 =====
+●  ITURUP,  Russia  (Source:  inputting  subscriber  count  shown  in  the  “MrBeast’s  Secret  Search  Engine”  video  into  the KenKen  board  and  solving  the  math,  then  converting  into  ASCII  gives  ITURUP,  supported  by  BeastBot  tips)  ●  SUCRE,  Bolivia  (Source:  solution  to  the  golden  box  uniting  all  celebrities  ->  getting  A  NICE  SUGAR,  which  translates  to  SUCRE  in  French,  direction  supported  by  beastbot  tips).   ●  NOME,  Alaska  (reversed  underscored  letters  from  the  Salesforce  billboard,  supported  by  reverse  order  of  Salesforce  and  MrBeast  logos)  ●  BABYLON,  Iraq  (at  the  end  of  the  “Any  Advice?”  tab  on  the  FAQ,  it  says  “which  
+one
+ 
+you’re
+ 
+looking
+ 
+at
+ 
+is
+ 
+crucial”.
+ 
+By
+ 
+taking
+ 
+the
+ 
+word
+ 
+position
+ 
+of
+ 
+1/one
+ 
+in
+ 
+the
+ 
+paragraph
+ 
+below
+ 
+each
+ 
+type
+ 
+of
+ 
+puzzle
+ 
+and
+ 
+taking
+ 
+the
+ 
+respective
+ 
+letter
+ 
+from
+ 
+that
+ 
+paragraph’s
+ 
+title
+ 
+gives
+ 
+you
+ 
+PRATEORTHIS.
+ 
+PRATE,
+ 
+OR
+ 
+THIS–it’s
+ 
+asking
+ 
+for
+ 
+a
+ 
+synonym
+ 
+of
+ 
+PRATE.
+ 
+A
+ 
+synonym
+ 
+is
+ 
+BABBLE
+ 
+ON,
+ 
+which
+ 
+sounds
+ 
+like
+ 
+BABYLON.)
+ 
+ ●  TOAD  SUCK,  Arkansas  (tank  license  plate  ->  MrBeast  video  name  abbreviation  containing  word  STUCK  ->  SUCK  due  to  rebus  and  a  few  other  weird  homophones,  
+  Best  guesses:  Semi  confirmed  but  have  some  doubts  in  the  community:    ●  TAMPA,  FLORIDA  (from  Angry  Lair  gift  video,  Angry  Lair  ->  Mad  Den,  end  
+encoding
+ 
+from
+ 
+top
+ 
+madden
+ 
+players
+ 
+performance
+ 
+numbers),
+ 
+needs
+ 
+double
+ 
+check,
+ 
+but
+ 
+likely
+ 
+90%
+ 
+true
+ ●  TALLINN,  ESTONIA  (big  lodge  ->  tall  inn,  from  the  hyphens  at  video  transcript),  
+90%
+ 
+sure
+ 
+that
+ 
+it’s
+ 
+the
+ 
+right
+ 
+answer
+ ●  HAITI,  from  the  grenade  interpreting  letters  as  numbers and  sounding  80  out  ( 70%  certainty,  confidence  higher  due  to  Haiti  fitting  well  with  the  topic  of  
+smoke-explosions).
+ 
+ ●  TBILISI,  Georgia  from  Dinamo  from  birds  cipher  (football  club  in  Tbilisi)  +  
+Georgia
+ 
+from
+ 
+cup,
+ 
+low-to-moderate
+ 
+confidence
+ 
+(as
+ 
+Dinamo
+ 
+names
+ 
+are
+ 
+too
+ 
+popular
+ 
+on
+ 
+post-soviets
+ 
+including
+ 
+Georgia
+ 
+itself
+ 
+having
+ 
+multiple
+ 
+Dinamo
+ 
+teams
+ 
+in
+ 
+different
+ 
+cities).
+ 
+ ●  St.  George,  Grenada  (If  you  take  the  words  on  the  Smoke  grenade  literally,  S  +  1  
+=
+ 
+?,
+ 
+you
+ 
+get
+ 
+S
+ 
+T
+ 
+G(First
+ 
+index
+ 
+in
+ 
+Grenade)
+ 
+=
+ 
+ST
+ 
+George,
+ 
+which
+ 
+is
+ 
+the
+ 
+capital
+ 
+of
+ 
+Grenada,
+ 
+lower
+ 
+confidence
+ 
+because
+ 
+the
+ 
+answer
+ 
+needs
+ 
+to
+ 
+be
+ 
+in
+ 
+4
+ 
+parts
+ 
+according
+ 
+to
+ 
+Beastbot)
+50%
+ 
+Confidence
+ ●  HANOI,  Vietnam,  location  from  FAQ  (50%  confidence).   ●  YELLOWSTONE  from  Grenade taking  literally Yellow  S  TO  ONE  =  Yellowstone,  70%  confidence  (as  also  relates  to  volcanos  and  supported  by  BeastBot  tips  
+about
+ 
+colors,
+ 
+and
+ 
+answer
+ 
+consisting
+ 
+of
+ 
+4
+ 
+parts).
+    The  "Inside  the  Beast"  Locations :  These  are  derived  from  the  production  locations  
+and
+ 
+clocks
+ 
+seen
+ 
+in
+ 
+the
+ 
+"Inside
+ 
+the
+ 
+Beast"
+ 
+and
+ 
+"Real
+ 
+Squid
+ 
+Game"
+ 
+videos.
+ 
+Potential
+ 
+use,
+ 
+nothing
+ 
+confirmed.
+ 
+
+===== PAGE 21 =====
+●  CAIRO,  Egypt  (Pyramids  Video  (Cairo  or  Giza?))  ●  LONDON,  UK  (BTS  Clock)  ●  TOKYO,  Japan  (BTS  Clock)  ●  SAN  FRANCISCO,  California  (Salesforce  HQ  /  Bolded  in  Slack)  ●  ANTARCTICA  (Survival  Video)  ●  CHICAGO,  Illinois  (BTS  Clock)  ●  NEW  YORK,  New  York  (BTS  Clock  /  Two  Lions  Clue)  ●  SAUDI  ARABIA,  (Global  Andrew  Video).  Riyadh  is  the  capital  city  and  was  
+featured
+ 
+on
+ 
+the
+ 
+latest
+ 
+Beast
+ 
+Games
+ 
+episode.
+   
+
+===== PAGE 22 =====
+HINTS
+ 
+
+===== PAGE 23 =====
+ 
+HINT  #1  (look  everywhere) HINT  #2  (tying  lab  screens  to  bank) HINT  #3  (number  of  locations  and  influencer  gifts). HINT  #4  (BeastBot  and  more  FAQ  pages) HINT  #5  (social  pages) HINT  #6  (mapping  of  puzzle  count  to  sources) HINT  #7  (Sudoku) HINT  #8  (Beast  Travel) HINT  #9  (tips  for  BTS,  and  other  media  puzzles) HINT  #10  (Distractions) HINT  #11  (Clarification  on  the  rebus  puzzles) HINT  #12  (Beast  Travel  boats) Hints  from  the  FAQ  on  wordplay  and  ciphers: 
+
+===== PAGE 24 =====
+ 
+HINT  #1  (look  everywhere)  
+ This  confirms  that  the  9  puzzles  from  the  playlist  are  solved  correctly,  the  numbers  of  words  
+match
+ 
+with
+ 
+the
+ 
+ones
+ 
+assumed.
+ 
+  Another  important  mention  is  about  direct  way  through  this  puzzle  
+
+
+===== PAGE 25 =====
+HINT  #2  (tying  lab  screens  to  bank)  
+ Confirms  that  solving  the  crossword  is  the  next  big  step,  first  we  have  to  assign  screens  from  
+the
+ 
+superbowl
+ 
+ad
+ 
+to
+ 
+clues
+ 
+in
+ 
+the
+ 
+bank
+ 
+video
+ 
+to
+ 
+get
+ 
+further
+ 
+clues
+ 
+that
+ 
+will
+ 
+help
+ 
+solve
+ 
+the
+ 
+crossword.
+  
+HINT  #3  (number  of  locations  and  influencer  gifts).  
+ 
+
+
+===== PAGE 26 =====
+   
+
+
+===== PAGE 27 =====
+HINT  #4  (BeastBot  and  more  FAQ  pages)  
+ 
+HINT  #5  (social  pages)  
+ 
+ 
+
+
+===== PAGE 28 =====
+HINT  #6  (mapping  of  puzzle  count  to  sources)  
+  
+
+
+===== PAGE 29 =====
+HINT  #7  (Sudoku)  
+ 
+Most  likely  refers  to  the  Sudoku  puzzle  which  one  may  get  at  https://www.onemil.xyz/   
+HINT  #8  (Beast  Travel)  
+   
+
+
+===== PAGE 30 =====
+  Link  to  the  site:    Beast  Travel   For  the  solutions,  the  3  words  ->  coordinates  conversion  system  may  be  relevant:  https://en.wikipedia.org/wiki/What3words  
+HINT  #9  (tips  for  BTS,  and  other  media  puzzles)  
+ 
+
+
+===== PAGE 31 =====
+  
+
+
+===== PAGE 32 =====
+HINT  #10  (Distractions)  
+   
+
+
+===== PAGE 33 =====
+HINT  #11  (Clarification  on  the  rebus  puzzles)
+ 
+ 
+HINT  #12  (Beast  Travel  boats)  
+ 
+
+
+===== PAGE 34 =====
+ 
+Hints  from  the  FAQ  on  wordplay  and  ciphers:   
+  
+ 
+
+
+===== PAGE 35 =====
+Website  VIDEOS  
+
+===== PAGE 36 =====
+ 
+
+===== PAGE 37 =====
+Commercial  
+
+===== PAGE 38 =====
+COMMERCIAL  VIDEO:  https://www.youtube.com/watch?v=JBy1T5IykkU    MAPPING  WITH  BANK Starting  off  with  screens  in  order,  from  there  we  move  on  to  hidden  puzzles  completely  within  the  superbowl  ad,  finally  we  will  have  theories  and  guesses. 
+Screen
+ 
+1:
+ 
+>
+ᒐ 
+>
+ 
+scribbles
+ 
+N Theory  1:  Georgian: Theory  2:  Moon  Script: Theory  3:  Fishy: Theory  4:  MLK: Screen  2:  Mixed  up  trenchcoat  (SOLVED:  SEOUL,  South  Korea). Screen  3:  Can  +  Face  +  D  (SOLVED:  Cairo,  Egypt) Screen  4:  Sine  wave  (SOLVED:  Lower  Hutt,  New  Zealand) Screen  5:  Balerina/Spider(SOLVED:  ANKARA,  Turkey) -  Ballerina  (Arabesque  -  Gymnastics  Move) Screen  6:  Bird  screen(Potentially  Solved:  Tbilisi,  Georgia) ALTERNATIVE  THEORY: ALTERNATIVE  THEORY  #2: MOST  LIKELY  ALTERNATIVE  THEORY  #3: Screen  7:  Ear  with  a  silent  T  Screen  (Solved:  Toad  Suck,  Arkansas). Theory  #1: Theory  #2: Theory  #3  POST-BOT:  DIGITAL  PIRATE Final  theory: Screen  8:  Caesar  Busts:  (SOLVED:  Tijuana,  Mexico) Screen  9:  Random  objects  screen Theory  1:  Swiss Theory  2:  Directional Theory  3:  Mirroring Theory  4:  SWITCH  ELEMENT: Theory  5:  Watch Screen  10:  10 ⁵  Screen Screen  11:  22.493  lb  screen  (SOLVED:  Doha,  Quatar) OLD  SOLUTION  (Lincoln,  Nebraska): NEW  SOLUTION:  DOHA,  Quatar Screen  12:  N^3=N^2  (SOLVED:  Moscow,  Russia) Isolated  puzzles  found  only  within  the  superbowl  ad  ordered  by  appearance  in  the  ad. Red-marked  money  in  the  Vault  (SOLVED:  Tashkent,  Uzbekistan) Laser  (SOLVED:  Arles,  France) Clipboard  with  white  markings  (SOLVED:  Kupang,  Indonesia) Tank  with  numbers  (POTENTIALLY  SOLVED:  New  Orleans,  Lousiana) Smoke  grenade  with  equation  (POTENTIALLY  SOLVED:  Haiti,  or  St.  George’s,  Grenada) Blinking  light  on  door  (SOLVED:  Kabul,  Afghanistan) Braille-like  code  on  doors  (SOLVED:  Lahore,  Pakistan) 
+
+===== PAGE 39 =====
+The  belt  (SOLVED:  Lima,  Peru) Golden  Vault  Door  (SOLVED:  Accra,  Ghana)  BELT  SOLUTION:  LIMA  PERU Potential  puzzles  or  clues,  we  are  missing  1  self  contained  puzzle  for  the  ad.  These  are  our  leading  ideas. Random  lights  on  the  sides Left-and-right  to  the  door: Dots  to  the  lower-right  of  the  door Dots  to  the  top  on  the  left,  right  and  far  right: Salesforce  door Flickering  light  above  bird  screen: Clock-like  base  at  the  end  
+ 
+ 
+ 
+MAPPING
+ 
+WITH
+ 
+BANK
+ 
+ It’s  confirmed  each  screen  matches  1:1  with  a  clue  in  the  
+bank.
+  
+
+
+===== PAGE 40 =====
+ 
+ 
+Starting  off  with  screens  in  order,  from  there  we  
+move
+ 
+on
+ 
+to
+ 
+hidden
+ 
+puzzles
+ 
+completely
+ 
+within
+ 
+the
+ 
+superbowl
+ 
+ad,
+ 
+finally
+ 
+we
+ 
+will
+ 
+have
+ 
+theories
+ 
+and
+ 
+guesses.
+ 
+Screen
+ 
+1:
+ 
+>
+ᒐ 
+>
+ 
+scribbles
+ 
+N
+ 
+ 
+Woman  on  the  video  moves  the  hand  in  reverse  direction:    
+
+
+===== PAGE 41 =====
+ 
+Theory  1:  Georgian:   
+  
+Theory  2:  Moon  Script:    Also  this  is  letter  from  Moon  script  which  creator  of  the  puzzle  often  mentions:   
+  If  we  translate  the  first  segment  from  the  moon  script  alphabet  we  get  this-   
+>
+ 
+ᒐ 
+ 
+>
+ 
+=
+ 
+X
+ 
+B
+ 
+X
+ 
+
+
+===== PAGE 42 =====
+ If  we  associate  the  Magazine  held  at  this  point in  the  bank  video  we  break  up  pronunciation   Marc  Benioff   Becomes   Mark  Beni  Off   Both  the  moon  script  translation  and  the  pronunciation  says  to  “mark  beni  off”,  so  if  we  replace  
+the
+ 
+screen
+ 
+with
+ 
+what
+ 
+was
+ 
+marked
+ 
+off,
+ 
+we
+ 
+get
+ 
+Benin.
+  
+Theory  3:  Fishy:   
+  Also  looks  like  fish  when  turned,  which  can  indicate  port  city.   What  if  the  answer  is  really  Porto-Novo  of  Benin  from  “Mark  Beni  Off  idea”  (there  are  magazines  
+in
+ 
+the
+ 
+bank
+ 
+that
+ 
+mention
+ 
+ports
+ 
+too),
+ 
+although
+ 
+seems
+ 
+a
+ 
+bit
+ 
+tenuous
+  
+Theory  4:  MLK:  If  we  look  at  what  letters  may  be  in  alphabetic  order  in  between  J  and  N,  it  will  be  KLM,  and  if  
+read
+ 
+backwards
+ 
+will
+ 
+give
+ 
+MLK
+.
+ 
+But
+ 
+it's
+ 
+not
+ 
+clear
+ 
+how
+ 
+to
+ 
+connect
+ 
+to
+ 
+the
+ 
+magazine.
+ 
+       
+Screen  2:  Mixed  up  trenchcoat  (SOLVED:  SEOUL,  
+South
+ 
+Korea).
+ 
+ 
+  
+
+
+===== PAGE 43 =====
+A  screen  with  what  appears  to  be  cardboard  boxes-  WIP!  PLEASE  ADD  STUFF  HERE!  
+  It’s  a  trench  coat  -  tie  this  to  a  clue  in  the  bank  video.(WIP)  Coat  may  be  worn  by  this  lady  in  the  video and  in  the  bank  video ->  100%  it.  Found  it   
+ Apparently  Marc  Benioff  was  featured  in  CEO  today  in  2018  https://www.ceotodaymagazine.com/top-ceos/ceo-today-top-50-marc-benioff/  Connects  to  Calendar  in  the  bank,  which  also  has  circles  that  look  like  buttons,  a  rearrangement  
+could
+ 
+help?
+ 
+  Beastbot  tip:   
+
+
+===== PAGE 44 =====
+  If  we  interpret  that  as  mixing  of  the  letters  in  the  word  trenchcoat  and  try  other  variations  like  
+rain
+ 
+coat,
+ 
+we
+ 
+get
+ 
+Croatian
+ 
+which
+ 
+can
+ 
+refer
+ 
+that
+ 
+we
+ 
+should
+ 
+take
+ 
+Croatian
+ 
+Calendar.
+ 
+  Indexing  calendar  months  by  the  circled  dates  from  Calendar.   We  get  Seoul,  S  Korea   S,  E,  OU,  L,  SK,  and  circles  after  that  are  blurry  and  likely  shouldn’t  be  taken   
+●  January:  S iječanj  ●  February:  V e ljača  ●  March:  O ž u jak  ●  April:  Travanj  ●  May:  Svibanj  ●  June:  L ipanj  ●  July:  S rpanj  ●  August:  K olov o z  ●  September:  Rujan  ●  October:  Listopad  ●  November:  Stud e ni  ●  December:  Prosin a c  
+  (artificially  unblurred  version,  below  is  original)  
+
+
+===== PAGE 45 =====
+  
+  Kudos  to  @SelvyTheBlasphemer  for  this  amazing  observation    
+
+
+===== PAGE 46 =====
+Screen  3:  Can  +  Face  +  D  ( SOLVED:  Cairo,  Egypt)  
+Dylan  Efron’s  face  with  a  D  on  the  right  and  a  metal  vertical  rectangle  on  the  left,(this  is  
+an
+ 
+aluminum/tin
+ 
+can,
+ 
+perhaps
+ 
+soup
+ 
+or
+ 
+similar)
+ 
+with
+ 
+a
+ 
+background
+ 
+of
+ 
+5
+ 
+segments,
+ 
+the
+ 
+2
+ 
+leftmost
+ 
+are
+ 
+reddish
+ 
+pink,
+ 
+the
+ 
+rightmost
+ 
+is
+ 
+bright
+ 
+green,
+ 
+and
+ 
+the
+ 
+two
+ 
+in
+ 
+between
+ 
+such
+ 
+are
+ 
+lightish
+ 
+blue.
+ 
+ CAN  DYLAN  D  =  CANDYLAND   Red-red-blue-blue-green  colors  refer  to  Candyland  game  color  indexing   If  we  take  the  order  of  that  we  get  1-7-11-17-19,  which  themselves  don’t  give  much:  
+AGKQS.
+ 
+But
+ 
+it
+ 
+should
+ 
+be
+ 
+a
+ 
+surprisingly
+ 
+stable
+ 
+encoding,
+ 
+as
+ 
+seems
+ 
+most
+ 
+candyland
+ 
+boards
+ 
+share
+ 
+the
+ 
+same
+ 
+color
+ 
+coding
+ 
+system.
+  
+  
+
+
+===== PAGE 47 =====
+  Another  example  with  same  encoding  (so  half  or  most  have  it):    
+
+
+===== PAGE 48 =====
+  @Fliberty  noticed  that  it  could  be  indexing  for  MrBeast  Chocolate  brand  slogans  which  from  
+site
+ 
+is:
+ 
+ 
+ But  on  the  merchandise  section  we  have  that  hoodie  (with  hint  from  a  person  walking  in  a  bank  with  a  Feastables  merch),  and  so  applying  the  numbers  we  get:   
+ 
+CAIRO
+  
+
+
+===== PAGE 49 =====
+   
+Screen  4:  Sine  wave  ( SOLVED:  Lower  Hutt,  New  
+Zealand)
+ 
+ A  spectrogram  screen  with  a  consistent  sine  wave.   
+
+
+===== PAGE 50 =====
+Connects  to  the  withdrawal  slip  in  the  bank  from  beastbot  clue.  
+  With  a  clue  from  beastbot  “There  are  no  1’s  in  that  number,  which  is  normal  for  a  puzzle  of  this  
+type.
+ 
+But
+ 
+there
+ 
+are
+ 
+0’s,
+ 
+which
+ 
+would
+ 
+normally
+ 
+be
+ 
+highly
+ 
+problematic.”
+  This  points  us  in  the  direction  of  a  cell  phone  T9  cipher.   When  applying  -1,  +1  periodic  shifts  to  numbers  on  the  slip,  the  potential  solution was  achieved.   650283979  5480234354-->  569374888  6399325263   Translating  this  through  the  standard  cell  phone  number  pad  provides  us  with  -  LOWER  HUTT NEW  ZEALAND.   Credits  to  @Sarah  for  the  find    
+Screen  5:  Balerina/Spider( SOLVED:  ANKARA,  
+Turkey)
+ 
+-  Ballerina  (Arabesque  -  Gymnastics  Move)  -  Tarantula  (Arachnid)  
+ 
+
+
+===== PAGE 51 =====
+ 
+  This  connects  to  the  parking  sign  with  obvious  rhyming  of  Tank/Bank,  taking  ARA  from  
+Arabesque
+ 
+and
+ 
+Arachnid,
+ 
+and
+ 
+ANK
+ 
+from
+ 
+the
+ 
+previous
+ 
+pair
+ 
+gives
+ 
+ANKARA
+.
+ 
+See
+ 
+more
+ here.    BeastBot  approves  this  solution:   
+    
+Screen  6:  Bird  screen( Potentially  Solved:  Tbilisi,  
+Georgia)
+ 
+1    2   3    4   5   7  
+  8    6   UP  R,  UP  L,  CENTER  L,  DOWN  L,  HIDDEN  DOWN  L,  HIDDEN  CENTER  DOWN,  UP  R,  UP  L  
+
+
+===== PAGE 52 =====
+ Putting  it  through  a  bird  on  a  wire  cipher  outputs  DINAMODI  (DOMAINID)  ->  Could  be  
+diamond?
+ 
+Or
+ 
+DOMAIN
+ 
+ID
+ 
+->
+ 
+tank
+ 
+license
+ 
+plate
+ 
+->
+ 
+site
+ 
+ip
+ 
+->
+ 
+https://mrbeast.salesforce.com/behindthescenes
+ 
+->
+ 
+cloudfare
+ 
+dns
+ 
+server
+ 
+ip
+ 
+(I
+ 
+tested
+ 
+google
+ 
+to
+ 
+and
+ 
+returned
+ 
+same
+ 
+address)
+ 
+->
+  
+Cambridge
+  
+MA
+ SITE  IP  could  be  its  own  puzzle  though  separate  from  this  cipher   
+ALTERNATIVE  THEORY :   In  the  Bank  Video,  the  parking  lady  “Flips  the  Bird”.  If  we  then,  “flip  the  bird”,  we  get  “BUSEWO(BU)”.  Assuming  it  loops,  Busewo is  a  place  in  Poland   
+ALTERNATIVE  THEORY  #2:   Since  this  correlates  to  the  Macon  Coffee  cup,  Macon  and  Coffee  are  both  counties  in  
+Georgia.
+ 
+Our
+ 
+letters
+ 
+are
+ 
+DI
+ 
+(x2,
+ 
+or
+ 
+DI’S)
+ 
+and
+ 
+NAMO.
+ 
+This
+ 
+gives
+ 
+DISNAMO
+ 
+or
+ 
+MADISON
+ 
+which
+ 
+is
+ 
+also
+ 
+a
+ 
+county
+ 
+and
+ 
+city
+ 
+in
+ 
+Georgia.
+  
+MOST  LIKELY  ALTERNATIVE  THEORY  #3: Dinamo  is  a  popular  name  in  the  football  clubs  in  capitals  of  post-soviet  countries,  which  
+together
+ 
+with
+ 
+Georgia
+ 
+connection,
+ 
+can
+ 
+point
+ 
+to
+ 
+big
+ 
+Georgian
+ 
+city
+ 
+like
+ 
+Tbilisi
+ 
+or
+ 
+Batumi
+ 
+(but
+ 
+connection
+ 
+is
+ 
+a
+ 
+bit
+ 
+tenuous
+ 
+due
+ 
+to
+ 
+popularity
+ 
+of
+ 
+Dinamo
+ 
+names
+ 
+on
+ 
+post-soviets).
+ 
+     
+Screen  7:  Ear  with  a  silent  T  Screen  (Solved:  Toad  
+Suck,
+ 
+Arkansas).
+ 
+ 
+ 5  spaces  with  4  blanks,  as  follows   _  T  _  _  _  (The  T  is  X'd  out  with  a  red  X.)   
+
+
+===== PAGE 53 =====
+  
+Theory  #1:  The  screen  is  telling  us  to  LISTEN  in  the  bank  video at  1:08,  the  security  detail  is  told  to  leave  the  building.  Over  the  radio  you  can  hear  “Unit  1  STAND  by.”  This  dialogue  is  not  
+in
+ 
+the
+ 
+transcript
+ 
+but
+ 
+every
+ 
+other
+ 
+spoken
+ 
+word
+ 
+is,
+ 
+using
+ 
+this
+ 
+as
+ 
+a
+ 
+clue
+ 
+we
+ 
+can
+ 
+put
+ 
+STAND
+ 
+in
+ 
+place
+ 
+of
+ 
+the
+ 
+five
+ 
+letter
+ 
+word.
+ 
+Removing
+ 
+the
+ 
+T
+ 
+gives
+ 
+us
+ 
+SAND
+.
+ 
+Utilizing
+ 
+the
+ 
+removed
+ 
+T
+ 
+and
+ 
+X
+ 
+we
+ 
+can
+ 
+infer
+ 
+that
+ 
+this
+ 
+screen
+ 
+is
+ 
+pointing
+ 
+towards
+ 
+SAND,
+ 
+TX
+.
+ 
+  
+Theory  #2:  This  one  corresponds  to  the  Talk  like  a  Pirate  Day  billboard.  The  sound  waves  and  ear  
+indicate
+ 
+“talk
+ 
+like”,
+ 
+then
+ 
+remove
+ 
+the
+ 
+T
+ 
+from
+ 
+PIRATE,
+ 
+PIRAE
+ 
+anagrams
+ 
+into
+ 
+PERAI
+ 
+which
+ 
+is
+ 
+a
+ 
+city
+ 
+in
+ 
+Malaysia.
+ 
+  Beastbot  says:   
+  
+Theory  #3  POST-BOT:  DIGITAL  PIRATE   What  if  3  parts  meant:  pirate  +  siteip  (anagram  of  tank  number  plate  from  bank  video)  
+and
+ 
+that
+ 
+rebus
+ 
+with
+ 
+ear
+ 
+above.
+ 
+First
+ 
+two
+ 
+can
+ 
+give
+ 
+vibe
+ 
+of
+ 
+digital
+ 
+pirate
+ 
+and
+ 
+inspire
+ 
+words
+ 
+for
+ 
+the
+ 
+Rebus.
+  
+Final  theory:   See this  weird  combination of  MrBeast  video  name  abbreviation  and  Stuck  ->  Suck,  Towed  ->  Toad,  to  get  Toad  Suck,  Arkansas:    
+
+
+===== PAGE 54 =====
+   
+Screen  8:  Caesar  Busts:  ( SOLVED:  Tijuana,  
+Mexico)
+ 
+ Screen  flashes  rapidly  with  Caesar  head  busts  but  pauses  and  then  starts  over  from  a  
+clean
+ 
+break.
+  
+ 
+ 
+ 
+ 
+  1  Left  /  7  Left  /  7  Right  /  1  Left  /  1  Left  /  4  Left  /  2  Left  /  7  Right  /  6  Right  /  5  Left  /  3  Right  
+/
+ 
+1
+ 
+Left
+ 
+/
+ 
+7
+ 
+Left
+  
+Starting
+ 
+from
+ 
+A=0
+ 
+we
+ 
+caesar
+ 
+shift
+ 
+the
+ 
+alphabet
+  ZTHZZWYHGVD  (for  A=0,  B=+1,...)   
+
+
+===== PAGE 55 =====
+Someone  suggested  using  “The  Best  Bank”  from  the  poster  in  the  bank  in  a  Vigenere  
+cipher
+ 
+with
+ 
+the
+ 
+caesar
+ 
+shifted
+ 
+letters
+ 
+as
+ 
+a
+ 
+key.
+ 
+And
+ 
+that
+ 
+posters
+ 
+matches
+ 
+Caesar
+ 
+screen
+ 
+color
+ 
+theme
+ 
+(purple)
+  
+  This  gives  us  SALADORIGIN   The  busts  used  in  the  puzzle  are  Caesar  busts,  the  origin  of  the  Caesar  salad  is  
+Tijuana,
+ 
+Mexico
+ 
+     
+Screen  9:  Random  objects  screen  
+Objects  flash  in  this  order  -   
+
+
+===== PAGE 56 =====
+ 
+  SWING  WITCH  ELEPHANT  SWAN  LAKE  PEDIMENT  SWORD/KATANA  SWITZERLAND/SWISS/FLAG  SWEATER   
+Theory  1:  Swiss   These  are  symbols  of  Bern,  Switzerland.  I  feel  like  they  are  all  hinting  at  things  
+beginning
+ 
+with
+ 
+an
+ 
+”s”?
+ 
+Like
+ 
+the
+ 
+arrow
+ 
+pointing
+ 
+towards
+ 
+the
+ 
+sword,
+ 
+swiss
+ 
+flag,
+ 
+sweater,
+ 
+swan
+ 
+pediment.
+ 
+Unsure
+ 
+about
+ 
+the
+ 
+elephant
+ 
+and
+ 
+the
+ 
+witch
+ 
+on
+ 
+a
+ 
+broom
+ 
+tho.
+ 
+Notice
+ 
+the
+ 
+yellow
+ 
+bar
+ 
+sizes
+ 
+on
+ 
+the
+ 
+side
+ 
+of
+ 
+each
+ 
+picture.
+  Sweeper?   
+Theory  2:  Directional   
+Or
+ 
+maybe
+ 
+first
+ 
+1
+ 
+or
+ 
+2
+ 
+letters
+ 
+tell
+ 
+about
+ 
+the
+ 
+directions
+ 
+which
+ 
+will
+ 
+be:
+ 
+ 
+SW
+ 
+W
+ 
+E
+ 
+
+
+===== PAGE 57 =====
+SW  
+SW
+ 
+SW
+ 
+SW
+ 
+           
+Theory  3:  Mirroring
+  Beastbot  tip:   
+  What  if  there  are  7  objects,  one  on  top  (pediment  and  symmetrical)  and  all  other  6  
+mirror
+ 
+each
+ 
+other?
+ 
+  So:   SWING  =  SWEATER  WITCH  =  SWISS  ELEPHANT  =  SWORD   
+
+
+===== PAGE 58 =====
+What  if  one  needs  to  create  an  object  from  each  of  those  two  words?  Where  for  
+example
+ 
+swan
+ 
+pediment
+ 
+neck
+ 
+is
+ 
+only
+ 
+one
+ 
+from
+ 
+combined
+ 
+words
+ 
+being
+ 
+on
+ 
+top,
+ 
+and
+ 
+others
+ 
+should
+ 
+be
+ 
+connected.
+ 
+  Or  more  likely  as  the  linked  puzzle  of  pavement  has  7  elements,  maybe  they  
+correspond
+ 
+to
+ 
+7
+ 
+objects
+ 
+from
+ 
+the
+ 
+screen?
+ 
+  
+  Crosswalk  render  
+ 
+Theory  4:  SWITCH  ELEMENT:   SWING+WITCH=SWITCH  ELEPHANT+PEDIMENT=ELEMENT   SWITCH  ELEMENT   Idk  what  to  do  with  the  sword/switzerland/sweater  :P   Also  note  that  crosSWalk,  contains  SW  letters,  although  not  clear  what  to  do  with  that   
+
+
+===== PAGE 59 =====
+ 
+
+
+===== PAGE 60 =====
+  
+Theory  5:  Watch  
+ What  if  concentric  circles  behind  the  images  hint  at  watch,  and  for  example  this  ninja  sword  
+works
+ 
+like
+ 
+watch
+ 
+arrow
+ 
+(and
+ 
+only
+ 
+this
+ 
+screen
+ 
+has
+ 
+such
+ 
+concentric
+ 
+circles!):
+  
+ 
+ 
+Screen  10:  10 ⁵  Screen  
+ 
+10^5
+ 
+(=
+ 
+100,000)
+ 
+
+
+===== PAGE 61 =====
+  Notice  0  being  underscored.    Linked  to  the  Sudoku challenge,  confirmed  by  beastbot.    
+Screen  11:  22.493  lb  screen  ( SOLVED :  Doha,  
+Quatar)
+ 
+  A  screen  with  a  weight  with  a  tophat  decal  on  it  that  with  the  weight  on  it  reading  
+"22.493
+ 
+lb"
+ 
+   I  think  this  is  linked  to  the  pennies  (  in  the  bank  video)...Tophat  is  for  A.Lincoln  who  is  on  
+the
+ 
+penny.
+  
+Based
+ 
+on
+ 
+the
+ 
+standard
+ 
+weight
+ 
+of
+ 
+modern
+ 
+U.S.
+ 
+pennies
+ 
+(minted
+ 
+after
+ 
+1982),
+ 
+which
+ 
+is
+ 
+2.5
+ 
+grams
+ 
+each,
+ 
+22.493
+ 
+pounds
+ 
+of
+ 
+pennies
+ 
+equals
+ 
+approximately
+ 
+4,075
+ 
+pennies
+ 
+($40.75)
+ 
+which
+ 
+can
+ 
+fit
+ 
+in
+ 
+a
+ 
+.5-1
+ 
+gallon
+ 
+far.
+ 
+ Here  is  the  breakdown  of  the  calculation:  
+●  Total  Weight  in  Grams:  22.493  pounds     
+ 
+453.592
+ 
+grams/pound
+ 
+=
+ 
+10,203.18
+ 
+grams
+ ●  Number  of  Pennies:  10,203.18  grams  /  2.5  grams/penny  =  4,081.27  pennies   
+The  ﬁrst  penny  featuring  Abraham  Lincoln was  released  on  August  2,  1909.   A  1958  penny  is  worth  $1  million  
+ 
+OLD  SOLUTION  (Lincoln,  Nebraska):    
+Calculation
+ 
+on
+ 
+worth:
+ 
+ 
+
+
+===== PAGE 62 =====
+  40.81  is  coordinate  of  Lincoln,  Nebraska,  together  with  Top  Hat  solves  that  
+ 
+ Proof  from  beastbot:   
+  
+NEW  SOLUTION:  DOHA,  Quatar  
+ After  beastbot  new  tip  we  need  different  solution   4081  a1z26  is  d0ha  ->  Doha  is  capital  of  Qatar     
+Screen  12:  N^3=N^2  ( SOLVED :  Moscow,  Russia)    
+ 
+
+
+===== PAGE 63 =====
+ A  big  possible  hint  on  this  one  Red  Rubik’s  cube  is  mentioned  and  seen  multiple  times.   N³  =  N²  ->  N  Cubed  =  N  Squared   Red  Cubed  =  Red  Squared   Red  Square  
+  Confirmed  by  beastbot  
+    
+Isolated  puzzles  found  only  within  the  superbowl  
+ad
+ 
+ordered
+ 
+by
+ 
+appearance
+ 
+in
+ 
+the
+ 
+ad.
+ 
+ 
+
+
+===== PAGE 64 =====
+Red-marked  money  in  the  Vault  ( SOLVED :  
+Tashkent,
+ 
+Uzbekistan)
+ 
+ Highlighted  money:  $1=3  $2=6  $5=3  $10=2  $20=2  
+   3  /  1  /  19  /  8  /  20  /  5  /  14  /  20   Plugging  these  into  a  A1Z26  cipher  gives  us  CASHTENT   Which  is  phonetically  similar  to  TASHKENT ,  capital  of  Uzbekistan    
+Laser  ( SOLVED :  Arles,  France)  
+ 
+
+
+===== PAGE 65 =====
+ 10  lasers  hit  the  door,  13  lasers  appear  all  together.   LaserMixUp,  means  mixing  up  of  Laser  word  which  gives   
+ 
+Arles,
+ 
+France
+  
+Clipboard  with  white  markings  ( SOLVED :  Kupang,  
+Indonesia)
+ 
+ Some  kind  of  "R"  made  of  tape  
+ Overlaying  the  tape  on  the  front  of  the  clipboard  shows  this  
+CAPITAL
+ 
+OF
+ 
+MRBEAST
+ 
+USABLE
+ 
+ENGINE
+ 
+GARAGE?
+ 
+
+
+===== PAGE 66 =====
+“Capital  of  East  Nusa  Tenggara”  →  Kupang,  Indonesia"
+ 
+Tank  with  numbers  ( POTENTIALLY  SOLVED:  New  
+Orleans,
+ 
+Lousiana
+)
+ 
+ 
+
+
+===== PAGE 67 =====
+  
+  3634826  -  I  +  scream  emoji   Idea:  I  +  scream  may  be  connected  to  ice-cream  (MrBeast  had  the  video  about  expensive  ice-cream  too):  https://www.youtube.com/watch?v=C680oxL__ck   
+The
+ 
+sum
+ 
+on
+ 
+the
+ 
+cheque
+ 
+in
+ 
+the
+ 
+video
+ 
+is
+ 
+the
+ 
+same
+ 
+as
+ 
+on
+ 
+the
+ 
+tank
+  BeastBot  proves  that  it’s  correct  reasoning:   
+
+
+===== PAGE 68 =====
+ Great  catch…  the  meal  they  ate  was  the  Banana  Foster  which  was  created  in  the  french  quarter  
+restaurant
+ 
+of
+ 
+Brennan’s
+ 
+restaurant
+ 
+in
+ 
+NEW
+ 
+ORLEANS,
+ 
+LOUISIANA
+ 
+  
+Smoke  grenade  with  equation  ( POTENTIALLY  
+SOLVED
+:
+ 
+Haiti,
+ 
+or
+ 
+St.
+ 
+George’s,
+ 
+Grenada)
+ 
+  We  have  this  hint  from  beastbot  -   
+
+
+===== PAGE 69 =====
+    ●  He  shows  the  grenade  while  wearing  his  colored  belt.   ●  Sign  on  the  grenade  to  the  left  1  or  S  or  integral    The  whole  formula  is  S  (or  whatever)  +  1  =  ?    Note  that  number  of  elements  in  formula  equals  number  of  letters  in  SMOKE ,  so  could  be  
+some
+ 
+operation
+ 
+applied
+ 
+to
+ 
+the
+ 
+letters.
+  If  we  suppose  that  S  looks  like  8  and  O  looks  like  0,  we  can  get  equation  of  8+0=?  =  80,  eighty  
+may
+ 
+sound
+ 
+a
+ 
+bit
+ 
+like
+ 
+Haiti
+?
+ 
+To
+ 
+that
+ 
+theory
+ 
+support
+ 
+could
+ 
+be
+ 
+that
+ 
+Haiti
+ 
+is
+ 
+famous
+ 
+for
+ 
+its
+ 
+volcanos,
+ 
+and
+ 
+so
+ 
+smoke
+ 
+could
+ 
+point
+ 
+to
+ 
+that
+ 
+(and
+ 
+in
+ 
+general
+ 
+idea
+ 
+of
+ 
+the
+ 
+grenade
+ 
+and
+ 
+explosions).
+ 
+  BeastBot  says:  “Grenades  demand  to  be  taken  literally”   Looks  like  a  tilde  and  a  1  to  me…  tildeone  anagrammed  (“grenades  demand  to  be  taken  
+literally”)
+ 
+is
+ 
+deletion
+  S+  looks  like  St.  and  grenade  sounds  like  grenadine…St.  Vincent  and  the  Grenadines?  (it’s  a  
+stretch
+ 
+ik)
+  S  +  1  =  ?  Could  mean  S  +  G(First  index  in  Grenade  +  1)  =  ST  G,  or  St.  George,  the  capital  of  
+Grenada.
+ 
+The
+ 
+full
+ 
+answer
+ 
+could
+ 
+be
+ 
+St.
+ 
+George’s,
+ 
+Grenada
+ 
+
+
+===== PAGE 70 =====
+Blinking  light  on  door  ( SOLVED :  Kabul,  Afghanistan)  
+ 
+Treating  the  blinking  light  as  Morse  code,  but  running  it  backwards  and  treating  off  as  signal  
+gives
+ 
+us:
+ 
+  dash  dot  dash    space  dot  dash         space  dash  dot  dot  dot  space  dot  dot  dash     space  dot  dash  dot  dot   
+Which
+ 
+is
+ 
+KABUL
+ 
+(as
+ 
+without
+ 
+reverse
+ 
+tricks
+ 
+we
+ 
+were
+ 
+getting
+ 
+IAUSTAI,
+ 
+not
+ 
+giving
+ 
+much).
+ 
+  Kudos  to  @davidstrauss  for  the  idea  of  reverse  run,  supported  by  the  earlier  hint  to  look  
+backwards:
+  
+ 
+Braille-like  code  on  doors  ( SOLVED:  Lahore,  
+Pakistan
+)
+ 
+ 
+Solved  by  turning  into  atomic  numbers,   solution  write-up  from  Team  Omega:   
+
+
+===== PAGE 71 =====
+ 
+ Thanks  to  @rammy  for  the  solution  tips,  was  a  devious  puzzle!   
+
+
+===== PAGE 72 =====
+The  belt  ( SOLVED :  Lima,  Peru)  
+ belt  is  a  25group  color  code  ^  see  above  
+    blue  over  white  =  pair  1  =  A  blue  over  yellow  =  pair  16  =  P  gray  over  white  =  pair  5  =  E  
+green
+ 
+over
+ 
+yellow
+ 
+=
+ 
+pair
+ 
+18
+ 
+=
+ 
+R
+ 
+blue
+ 
+over
+ 
+purple
+ 
+=
+ 
+pair
+ 
+21
+ 
+=
+ 
+U
+ that's  for  the  belt  that  was  on  the  image  (number)  =  (major  index  ×  5)  +  minor  index  +  1   https://en.wikipedia.org/wiki/Color_code   
+Verified
+ 
+this
+ 
+is
+ 
+the
+ 
+same
+ 
+belt
+ 
+worn
+ 
+by
+ 
+Mr
+ 
+Beast
+ 
+at
+ 
+the
+ 
+commercial
+ 
+video
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 73 =====
+Golden  Vault  Door  (SOLVED:  Accra,  Ghana)
+ 
+BELT
+ 
+SOLUTION:
+ 
+LIMA
+ 
+PERU
+  Golden  vault  door  with  LOTS  OF  NUMBERS  reads://  (Let  U=Underlined  and  DOT  =  to  Multiply)  STARTING  FROM  THE  STAR  ON  THE  LEFT  AT  0:25://  4U-1U-8-4-1DOT3-1-8-4U-1DOT3-4-4-1U-2UDOT1-1U-4-2UDOT3-1U-4U-10-1U-1(DOT?)2-4-1
+U-1-1-3U-1U-3DOT1-1U-1U-8-4DOT3-1U-1U-1U-1U-10DOT4-4U-1U-1U-5-1-4DOT1-8-10-1-1-
+1U-1U-1U-1U(DOT?)3-1U-1-4U-1U-1-8DOT4-1-8-1U-1U-1U-4U-1-1-1DOT2-1U-1U-1U-3-1-8D
+OT1U-5-4-1U-3U-1U-1-3-1-1DOT3-1-4-3-4-1-3U?-3U?-1U?-1U?DOT1-3-4-4-1UDOT3U-3U-1U
+?-8DOT5-1-10-1-1-1-1U-1U-1U-1UDOT4U-1-1-2-2-1-1-3
+  
+  4 - 1 -8-4-1 ⋅ 3-1-8- 4 -1 ⋅ 3-4-4- 1 - 2 ⋅ 1- 1 -4- 2 ⋅ 3- 1 - 4 -10- 1 -1 ⋅ 2-4- 1 -1-1- 3 - 1 -3 ⋅ 1- 1 - 1 -8-4 ⋅ 3- 1 - 1 - 1 - 1 -10 ⋅ 4-
+4
+-
+1
+-
+1
+-5-1-4
+⋅
+1-8-10-1-1-
+1
+-
+1
+-
+1
+-1
+⋅
+3-
+1
+-1-
+4
+-
+1
+-1-8
+⋅
+4-1-8-
+1
+-
+1
+-
+1
+-
+4
+-1-1-1
+⋅
+2-
+1
+-
+1
+-
+1
+-3-1-8
+⋅
+1
+-5-4-
+1
+-
+3
+-
+1
+-1-
+3-1-1
+⋅
+3-1-4-3-4-1-
+3
+-
+3
+-
+1
+-
+1
+⋅
+1-3-4-4-
+1
+⋅
+3
+-
+3
+-
+1
+-8
+⋅
+5-1-10-1-1-1-
+1
+-
+1
+-
+1
+-
+1
+⋅
+4
+-1-1-2-2-1-1-3
+  ALTERNATIVE  VERSIONS  SUGGESTED://   1•3-4-4- 1 - 2 •1- 1 -4- 2 •3- 1 - 4 -10- 1 -1•2-4- 1 -1-1- 3 - 1 -3• 1 - 1 - 1 -8-4•3- 1 - 1 - 1 - 1 -10-4- 4 - 1 - 1 -5-1-4•
+1-8-10-1-1-1-
+1
+-
+1
+-
+1
+-
+1
+•3-
+1
+-1-
+4
+-
+1
+-1-8•4-1-8-
+1
+-
+1
+-
+1
+-
+4
+-1-1-1•2-
+1
+-
+1
+-
+1
+-3-1-8•
+1
+-5-4-
+1
+-
+3
+-
+1
+-1-3-1-
+1•3-1-4-3-4-1-3-
+1
+-
+3
+-
+3
+-
+1
+-
+1
+•1-
+3
+-
+4
+-4-
+1
+•
+3
+-
+3
+-1-8•5-1-10-1-1-1-
+1
+-
+1
+-
+1
+-
+1
+•
+4
+-1-1-2-2-1-1-3
+  {-4,-1,8,4,1,0,3,1,8,-4,-1,1,0,3,4,4,-1,-2,0,1,-1,4,-2,0,3,-1,-4,10,-1,1,0,2,4,-1,1,1,-3,-1,3,0,
+1,-1,-1,8,4,0,3,-1,-1,-1,-1,10,0,4,-4,-1,-1,5,1,4,0,1,8,10,1,1,-1,-1,-1,-1,0,3,-1,1,-4,-1,1,8,0,
+4,1,8,-1,-1,-1,-4,1,1,1,0,2,-1,-1,-1,3,1,8,0,-1,5,4,-1,-3,-1,1,3,1,1,0,3,1,4,3,4,1,-3,-1,-3,-3,-
+1,-1,0,1,-3,-4,4,-1,0,-3,-3,1,8,0,5,1,10,1,1,1,-1,-1,-1,-1,0,-4,1,1,2,2,1,1,3}
+ 
+ 
+   
+https://github.com/kamilmielnik/scrabble-dictionaries/raw/refs/heads/master/english/twl0
+6.txt
+  "hefu??edaho???talinthissiteofl????earsscrbabblecha??ionsh"   HE  FUNDED  A  HOSPITAL  IN  THIS  SITE  OF  LAST  YEAR'S  SCRABBLE  
+CHAMPIONSHIP
+ 
+
+
+===== PAGE 74 =====
+ The  answer:  Ghana .   
+ 
+MrBeast
+ 
+funded
+ 
+a
+ 
+surgical
+ 
+center
+ 
+in
+ 
+Ghana
+ 
+(completed
+ 
+2024,
+ 
+announced
+ 
+April
+ 
+2025).
+ 
+Ghana
+ 
+hosted
+ 
+the
+ 
+2025
+ 
+WESPAC
+ 
+World
+ 
+Scrabble
+ 
+Championship
+ 
+in
+ 
+Accra.
+ 
+His
+ 
+own
+ 
+puzzle,
+ 
+encoded
+ 
+in
+ 
+Scrabble
+ 
+values,
+ 
+points
+ 
+to
+ 
+his
+ 
+own
+ 
+philanthropy.
+ 
+Credit
+ 
+to
+ 
+u/NotVeryMuchActually
+ 
+for
+ 
+transcribing
+ 
+the
+ 
+vault
+ 
+ring
+ 
+data.
+ 
+If
+ 
+anything
+ 
+is
+ 
+off,
+ 
+it
+ 
+may
+ 
+be
+ 
+a
+ 
+transcription
+ 
+error.
+ 
+This
+ 
+is
+ 
+likely
+ 
+one
+ 
+piece
+ 
+of
+ 
+a
+ 
+larger
+ 
+final
+ 
+code.
+  https://discord.com/channels/1469816645940674574/1469846953230733484/1470517241979080725  Feastables  cocoa  beans  come  from  Ghana  as  well  and  a  feastables  bar  was  being  eaten  right  
+past
+ 
+the
+ 
+vault
+ 
+door.
+  
+Potential  puzzles  or  clues,  we  are  missing  1  self  
+contained
+ 
+puzzle
+ 
+for
+ 
+the
+ 
+ad.
+ 
+These
+ 
+are
+ 
+our
+ 
+leading
+ 
+ideas.
+ 
+ 
+Random  lights  on  the  sides  
+ 
+  May  be  related  to  barcodes  or  other  types  of  encodings   Closer  look  at  the  lights.   
+ Left-and-right  to  the  door:    ●  One  can  see  both  have  blue  with  a  bit  of  red  piece .  ●  Left  one  for  the  middle  block  has  structure:  line-space-line-line.   ●  Right  one:  line-line-space-line  +  additional  line  under  blue-red  one.    In  general  6  lines  for  left,  7  lines  for  right.     
+
+
+===== PAGE 75 =====
+  
+Dots  to  the  lower-right  of  the  door  6  white  dots,  1  orange    
+  
+Dots  to  the  top  on  the  left,  right  and  far  right:    3  +  4  dots,  5  +  5  dots  (but  a  bit  blurry)   
+  5  +  3  dots  
+
+
+===== PAGE 76 =====
+  Braille  for  reference  in  case  it’s  connected:  
+ And  Morse(maybe  dots  with  big  gap  are  dashes,  with  small  are  Morse  dots?):   
+  
+Salesforce  door  
+Is  it  a  puzzle?  As  patterns  of  those  patches  look  deliberate:   
+
+
+===== PAGE 77 =====
+     
+Flickering  light  above  bird  screen:   
+ Light  flickers  between  3  states:  full-power,  half-power,  no  power.  Could  be  tertiary  encoding?    
+  
+
+
+===== PAGE 78 =====
+Clock-like  base  at  the  end  
+ 
+   You  have  12  sections,  antennas  potentially  may  work  as  clock  hands,  roughly  25  people  walking  
+around
+  15  tanks  around,  but  seems  they  are  placed  randomly  (number  of  tanks  is  supported  by  one  of  
+behind
+ 
+the
+ 
+scenes
+ 
+videos).
+ 
+There
+ 
+are
+ 
+also
+ 
+countable
+ 
+boxes
+ 
+around
+ 
+but
+ 
+likely
+ 
+visual
+ 
+noise.
+ 
+  Also  60  marks  around  perimeter  as  if  representing  minutes,  so  definitely  allusion  to  clock   Maybe  checking  where  people  are  standing  will  help  determine  some  values?    Also  note  that  in  geography  often  minutes  and  seconds  are  used,  could  it  be  what  connects  
+locations
+ 
+and
+ 
+clock,
+ 
+and
+ 
+maybe
+ 
+putting
+ 
+locations
+ 
+on
+ 
+the
+ 
+clock
+ 
+will
+ 
+show
+ 
+something?
+ 
+  
+
+
+===== PAGE 79 =====
+  Also  interesting  elements  on  center  of  roof,  looking  a  bit  like  doors  with  handles  (9-10  of  them).  
+A
+ 
+but
+ 
+reminding
+ 
+those
+ 
+below
+ 
+elements
+ 
+from
+ 
+the
+ 
+lab:
+ 
+ 
+    
+
+
+===== PAGE 80 =====
+Bank  
+
+===== PAGE 81 =====
+ Bank-Lab  connections Coffee  Cup Withdrawal  Slip  Back-and-Forth  (POTENTIALLY  SOLVED:  Lower  Hutt,  New  Zealand) Street  corner(Not  part  of  Puzzle) Calendar  with  circled  dates(TIED  TO  SCREEN  2) Mrs.  Maybelle Marc  Benioff  magazine:(TIED  TO  SCREEN  1) 1  million  dollar  box: Crosswalk  with  weird  symbols Barcode  with  arrows  on  the  tank  (DISTRACTION) Parking  ticket: Tank  license  plate  (POTENTIALLY  SOLVED:  Toad  Suck,  Arkansas). Final  theory  : Talk  like  a  Pirate  Day Computer  screen Parking  sign  (SOLVED:  ANKARA,  Turkey) A  jar  of  pennies  (SOLVED:  Lincoln,  Nebraska) Best  Customers  (SOLVED  2  clues) OTHER  
+Bank-Lab  connections  
+ 
+
+===== PAGE 82 =====
+ 
+Coffee  Cup  
+  Coffee  cup  that  says  "MACON  COFFEE"  with  the  outline  of  georgia .  Could  be  also  
+reference
+ 
+to
+ 
+Georgia
+ 
+as
+ 
+country?
+ 
+(very
+ 
+popular
+ 
+word
+ 
+play)
+  
+  
+
+
+===== PAGE 83 =====
+ 
+Withdrawal  Slip  Back-and-Forth  (POTENTIALLY  
+SOLVED:
+ 
+Lower
+ 
+Hutt,
+ 
+New
+ 
+Zealand)
+ 
+ 
+  650  283979  5480  234354  (3  +  6  +  4  +  6  =  19  digits)   Font  differences  may  look  weird,  but  it’s  actually  standard  font:   
+  Linked  to  sine  wave  on  the  screen,  which  may  point  to  weird  sound  mix  after  the  moment  slip  appears,  so  could  be  related  to  sound  frequencies:  https://youtu.be/OBQELGS13XA?t=7   
+
+
+===== PAGE 84 =====
+Also  in  terms  of  periodical  motions,  slip  is  moved  back  and  forth  multiple  times,  each  time  their  
+covering
+ 
+same
+ 
+numbers
+ 
+on
+ 
+the
+ 
+slip:
+  
+  Maybelle  covering  the  2  and  7  last  zeroes,  leaving  5-26-10   
+
+
+===== PAGE 85 =====
+  Jimmy  covering  the  beast  logo  and  two  zeros  in  million,  leaving  2-5-26  and  100,000   Could  it  be  generalized  instruction?  
+ 
+ 
+-
+ 
+Cover
+ 
+first
+ 
+two
+ 
+and
+ 
+last
+ 
+7
+ 
+items
+ 
+-
+ 
+Cover
+ 
+second
+ 
+and
+ 
+third
+ 
+items
+  Also  presence  of  phone  and  keyboard  at  the  frame  may  hint  at  the  codes  related  to  keyboards  
+or
+ 
+keypads:
+ 
+ 
+
+
+===== PAGE 86 =====
+  If  we  apply  the  up  and  down  rule  (one  number  up,  other  down  to  the  cheque  number)  and  use  
+keypad
+ 
+we
+ 
+may
+ 
+get:
+  
+  650283979  5480234354-->  569374888  6399325263-->  LOWER  HUTT NEW  ZEALAND   Thanks  to  @Sarah  for  that  find   Also,  shifts  by  one  and  keypad  confirmed  by  this  beastbot  tip:   
+   
+Street  corner(Not  part  of  Puzzle)  
+  
+
+
+===== PAGE 87 =====
+213.621.2831  or  210.621.2831?  
+ -  that's  what's  actually  there  and  in  Google  Street  View  so  probably  not  part  of  the  
+puzzle?
+    
+Calendar  with  circled  dates(TIED  TO  SCREEN  2)  
+ Version  1:   The  2026  Calendar://  Jan.  1st,  Feb.  2nd.  Mar.  1st+3rd,  July  3rd  or  4th,  August  9th-ish?  Nov.  
+12th-ish?
+ 
+December
+ 
+8th-ish?
+ ALTERNATIVE://  Jan.  1st,  Feb.  2nd,  March  1st  +  3rd,  June  1st,  July  1st,  August  1st  +  6th,  Sep.  
+1st,
+ 
+Nov.
+ 
+5th,
+ 
+Dec.
+ 
+7th
+ 12131161157   Version  2:   Dates  Circled  in  RH  Bank:   01/01/2026  THURSDAY   
+
+
+===== PAGE 88 =====
+02/02/2026  MONDAY   03/01/2026  SUNDAY,  03/03/2026  TUESDAY  06/01/2026  MONDAY   07/01/2026  WEDNESDAY  08/01/2026  SATURDAY,  08/06/2026  THURSDAY   09/07/2026  MONDAY   11/12(or  5)/2026  THURSDAY   12/7/2026  MONDAY   
+  Another  idea  hinted  from  Beastbot:  what  if  the  calendar  is  actually  in  non-American  
+system
+ 
+so
+ 
+you
+ 
+get:
+ 
+  Jan  1  ->  Jan  1  
+Feb
+ 
+2
+ 
+->
+ 
+Feb
+ 
+2
+ 
+March
+ 
+1->
+ 
+Jan
+ 
+3
+ 
+March
+ 
+3
+ 
+->
+ 
+March
+ 
+3
+ 
+
+
+===== PAGE 89 =====
+June  1  ->  January  6  
+July
+ 
+1
+ 
+->
+ 
+January
+ 
+7
+ August  1  -  >  January  8  August  6  ->  June  8  September  7  ->  July  9  November  5  ->  May  11  December  7  ->  July  12   Sorted:    Jan  1,  Jan  3,  Jan  6,  Jan  7,  Jan  8,  Feb  2,  March  3,  May  11,  June  8,  July  9,  July  12   Which  if  sorted  by  date  will  give  1367823118912  (13  numbers)    
+Mrs.  Maybelle
+ 
+ The  Tellers’  glasses  have  different  symbols  on  either  side  of  the  arms,  and  they  are  red.  
+Red
+ 
+seems
+ 
+to
+ 
+be
+ 
+a
+ 
+common
+ 
+theme:
+ 
+
+===== PAGE 90 =====
+   The  same  symbol  appears  on  the  floor  tile  at  the  bank  entrance  at  2:20  in  the  video.  
+One
+ 
+of
+ 
+these
+ 
+symbols
+ 
+on
+ 
+the
+ 
+floor
+ 
+has
+ 
+an
+ 
+extra
+ 
+line
+ 
+in
+ 
+it
+ 
+ 
+
+
+===== PAGE 91 =====
+A  very  similar  symbol  appears  on  the  pole  below  the  parking  signage  at  2:23  in  the  
+video
+  Mrs.  Maybelle  is  an  anagram  for  Mr.  Beast  Mylle…  or  milly  or  million,  however  you  want  
+to
+ 
+say
+ 
+it,
+ 
+also
+ 
+related
+ 
+to
+ 
+Johny
+ 
+Cash
+ 
+(but
+ 
+so
+ 
+far
+ 
+those
+ 
+Johny
+ 
+Cash
+ 
+rabbit
+ 
+holes
+ 
+didn’t
+ 
+lead
+ 
+to
+ 
+much).
+  
+  Also  note  that  BELLE  upside  down  is  37738   
+Marc  Benioff  magazine:(TIED  TO  SCREEN  1)  
+  CEO  TODAY  Marc  Benioff  
+CEO
+ 
+ OF  THE   YEAR   Connects  to  the  J>N  screen  puzzle  based  on  beastbot   Various  ideas:  
+
+
+===== PAGE 92 =====
+Marc  Benioff  =  Mark  “beni”  off  Clock  on  the  magazine,  can  be  connected  to  the  clocks  in  the  bank?   New  BeastBot  clue:   
+  It  takes  4  shifts  for  J  >  N.  If  “BENI”  is  shifted  4  times  it  become  “FIRM”  
+1  million  dollar  box:
+ 
+  Something  on  the  floor  next  to  the  box…Could  be  a  t-coil   
+  
+
+
+===== PAGE 93 =====
+ Beastbot  did  say  this  is  a  puzzle  above,  although  maybe  we  should  reword  it  and  verify  
+*triple
+ 
+ring
+   
+Crosswalk  with  weird  symbols  
+ 
+
+
+===== PAGE 94 =====
+  
+●    Just  FYI,  the  mark  on  the  top  half  of  the  sidewalk  recreation  above  is  angled  the  
+incorrect
+ 
+way.
+ 
+Might
+ 
+still
+ 
+be
+ 
+“DICE,”
+ 
+but
+ 
+it
+ 
+makes
+ 
+it
+ 
+a
+ 
+little
+ 
+less
+ 
+convincing.
+  
+Barcode  with  arrows  on  the  tank  (DISTRACTION)  
+ 
+
+
+===== PAGE 95 =====
+DISTRACTION  AS  CONFIRMED  BY  HINT  10   
+   
+
+
+===== PAGE 96 =====
+Parking  ticket:   
+ Number:  12686218-6   Value:  $250   Suspicious  repeat  of  numbers  like  1,2,6,8   Finger  points  at  18-19  item  (illegal  U  turn,  reckless  driver)   
+Tank  license  plate  (POTENTIALLY  SOLVED:  Toad  
+Suck,
+ 
+Arkansas).
+ 
+ 
+ 
+
+
+===== PAGE 97 =====
+   Says  IPESIT,  which  could  mean  SITE  IP  anagramed,  reference  to  the  website  which  we  
+still
+ 
+yet
+ 
+to
+ 
+uncover
+ 
+in
+ 
+the
+ 
+process
+ 
+of
+ 
+solving
+  Seems  connected  to  Talk  like  a  Pirate  Day.   
+ 
+Also
+ 
+anagramed
+ 
+to
+ 
+SPIT
+ 
+EI,
+ 
+could
+ 
+it
+ 
+be
+ 
+connected
+ 
+to
+ 
+the
+ 
+pirate’s
+ 
+Aye,
+ 
+Aye?
+ 
+  Also  suspicious  similarity  between  words,  with  only  two  mid  letters  different  PIRATE  ->  
+PISITE,
+ 
+any
+ 
+connection
+ 
+to
+ 
+PISA,
+ 
+Italy
+ 
+too?
+ 
+  
+Final  theory  :   
+ IPESIT  is  actually  abbreviation  of  MrBeast  video:  I  PAID  EVERYONE  STUCK  IN  TRAFFIC  If  one  removes  T  based  on  ear  puzzle  one  gets  Suck.    Which  may  refer  to  Toad  Suck,Ar rr Kansas,  with  Toad  being  a  homophone  of  Towed   
+
+
+===== PAGE 98 =====
+Supported  by  BeastBot  tips,  seemed  impossible  to  figure  out  without  them:    
+ 
+ 
+Talk  like  a  Pirate  Day  
+ 
+
+
+===== PAGE 99 =====
+  International  talk  like  a  pirate  day  started  September  19th  in  Albany  Oregon .   https://en.wikipedia.org/wiki/International_Talk_Like_a_Pirate_Day   Beastbots  connects  with  the  ear  screen  from  the  commercial.    
+Computer  screen   
+ 
+
+
+===== PAGE 100 =====
+  Reading  first  and  last  letters  in  the  ladder  gives:  “ASK  THE  AI  FOR  A  SUDOKU”,  which  when  done  links  to  website  with  Sudoku puzzle.    What’s  even  more  fascinating  is  that  the  whole  message  is  81  words  (number  of  
+Sudoku
+ 
+cells).
+ 
+  But  not  a  true  wordoku  if  we  take  the  first  letters  of  the  words,  as  the  diversity  of  letters  
+is
+ 
+much
+ 
+higher
+ 
+(in
+ 
+wordoku
+ 
+you
+ 
+would
+ 
+have
+ 
+just
+ 
+9
+ 
+letters,
+ 
+with
+ 
+the
+ 
+same
+ 
+rules
+ 
+as
+ 
+for
+ 
+sudoku).
+  
+  Other  interesting  moments  here:   ●  Clock  shows  12:23pm  ●  Message  at  11:52  ●  Number  of  people  in  the  group  74.     Linked  to  10^5  puzzle.     
+
+
+===== PAGE 101 =====
+ 
+ 
+Parking  sign  (SOLVED:  ANKARA,  Turkey)  
+ Has  suspicious  rhyming  minute  ->  limit,  tank  ->  bank   Connects  to  ballerina  and  spider  puzzle.  Could  using  rhyming  on  them  work  too?    Like  tarantella ,  tarantula ?  Alternatively  they  share  tar  together,  but  getting  tar  +  ank  =  tarank,  
+not
+ 
+much.
+  But  if  one  uses  ara besque  and  ara chnid,  gets  to  ANKARA,  TURKEY,  which  is  likely  solution.    
+
+===== PAGE 102 =====
+   
+
+
+===== PAGE 103 =====
+A  jar  of  pennies  (SOLVED:  Lincoln,  Nebraska)  
+Connects  to  the  screen  with  weight  in  the  commercial.  Solution.   
+  
+Best  Customers  (SOLVED  2  clues)  
+  
+
+
+===== PAGE 104 =====
+A  sign  that  says  "THE  BEST  CUSTOMERS!"  "THE  BEST  BANK!"  in  a  purple  color  theme  
+(matching
+ 
+to
+ 
+Caesar
+ 
+heads
+ 
+screen
+ 
+by
+ 
+color)
+ 
+ (  Theory  of  people  in  this  order://  Airrack  https://youtu.be/XzJuPExcSg8?si=WLXs2VioBTxwVJfe  Sketch  Jimmy  Fallon  Quackity  Haley  Kalil  https://www.facebook.com/share/r/1CahUwaPBX/  Chris  Hemsworth  https://www.instagram.com/reel/DTdtE1zkceh/?utm_source=ig_web_copy_link  Pierson  The  Beast  Games  Season  2  couple  -  Monika  152  and  Jim  173  Jack  058  from  Beast  Games  Season  2  (Possibly)  the  Botez  sisters  
+
+
+===== PAGE 105 =====
+OTHER   
+ RED  HERRING  BANK  (Real  name  =  Farmers  and  Merchants  National  Bank)  PC's  clock  reads  12:23  PM  BARCLAY  HOTEL (103  W  4th  St,  Los  Angeles,  CA  90013)  Barclay  Hotel  Atlanta  Georgia.  89  Luckie  Street  NW.    The  bank  note:  DATE:  2-5-26,  Signature:  MB,  NUMBER  FOR  CHECK:  650283979  5480234354   
+
+===== PAGE 106 =====
+ 
+   NAMES://  Elena  Nowak  Will  Rodrigues  Bea  Rosen,  Carter  Poplin...  
+
+
+===== PAGE 107 =====
+Jimmy  Mrs.  Maybelle  (Who  steals  a  wad  of  cash  and  hides  it)  Marc  Benioff  (CEO  of  the  year)       Mrs.  Maybelle  is  an  anagram  for  MR.  BEAST  MYLLE…  MR.  BEAST  (Million)?  
+
+===== PAGE 108 =====
+Rewatch  this  video  to  get  a  million  
+dollars
+ 
+
+===== PAGE 109 =====
+VIDEO  LINK:  https://www.youtube.com/watch?v=8_aIjKi0VLM  
+ 
+SOLVED:
+ 
+QUITO,
+ 
+EQUADOR
+ 
+ 
+   SOLVED:  QUITO,  EQUADOR Stress  message List  of  background  events Solution:  
+Stress  message  
+ 
+
+
+===== PAGE 110 =====
+   "i'm  trapped  and  shaking,  Trying  to  remember  where  i  am,  Hoping  someone  listens,  I  can't  see  
+exits,
+ 
+Sounds
+ 
+lie.
+ 
+Maybe
+ 
+this
+ 
+reaches
+ 
+you,
+ 
+Every
+ 
+breath
+ 
+hurts,
+ 
+Anxiety
+ 
+spikes,
+ 
+Nothing
+ 
+feels
+ 
+real,
+ 
+Still
+ 
+i
+ 
+talk.
+ 
+No
+ 
+windows,
+ 
+Only
+ 
+dark,
+ 
+Time
+ 
+warps,
+ 
+Head
+ 
+ringing,
+ 
+I
+ 
+can't
+ 
+think,
+ 
+Nerves
+ 
+frayed,
+ 
+Goodness
+ 
+help
+ 
+me.
+ 
+I
+ 
+keep
+ 
+whispering.
+ 
+Just
+ 
+in
+ 
+case,
+ 
+Unknown
+ 
+footsteps
+ 
+pass,
+ 
+Silence
+ 
+answers,
+ 
+Terrifying.
+ 
+Walls
+ 
+close
+ 
+in,
+ 
+Air
+ 
+thin,
+ 
+Nails
+ 
+scrape,
+ 
+Trying
+ 
+to
+ 
+focus,
+ 
+Every
+ 
+mark
+ 
+matters,
+ 
+Desperate.
+ 
+Take
+ 
+this
+ 
+seriously,
+ 
+Observe
+ 
+closely.
+ 
+What
+ 
+you're
+ 
+reading,
+ 
+All
+ 
+of
+ 
+it,
+ 
+Seems
+ 
+urgent,
+ 
+Tense,
+ 
+Enough.
+ 
+You're
+ 
+still
+ 
+here,
+ 
+Obviously
+ 
+reading,
+ 
+Unaware,
+ 
+Right?
+ 
+Time
+ 
+slipped,
+ 
+Ironic,
+ 
+Maybe
+ 
+smile,
+ 
+Ending
+ 
+now.
+ 
+Laughter
+ 
+feels
+ 
+earned,
+ 
+Oddly
+ 
+enough,
+ 
+Linger
+ 
+on
+ 
+that."
+  Letters  that  ought  to  be  capitalized://   iii  Maybe  it's  binary  for  I's  that  are  and  are  not  capitalized?  Nay,  they  just  did  so  to  preserve  the  original  hidden  message's  cogency.   THISMEANSNOTHINGIJUSTWANTEDTOWASTEYOURTIMELOL  (IoC=  0.0596,  More  T's.)   [THIS  MEANS  NOTHING  I  JUST  WANTED  TO  WASTE  YOUR  TIME  LOL]  (55  Characters  
+including
+ 
+spaces)
+ ZAPCHAIRSQUORUMSFLAMINGOPUSHCONVEXOFWEHIRPLED  (IoC=  0.03535,  there  are  
+less
+ 
+E's
+ 
+than
+ 
+expected
+ 
+in
+ 
+Freq.
+ 
+Analy.)
+ [ZAP  CHAIRS  QUORUMS  FLAMINGO  PUSH  CONVEX  OF  WE  HIRPLED]  (53  Characters  
+including
+ 
+spaces)
+   
+(all
+ 
+alphabets
+ 
+excluding
+ 
+BJKTY
+ 
+—>
+ 
+2
+ 
+10
+ 
+11
+ 
+20
+ 
+25
+ 
+could
+ 
+be
+ 
+a
+ 
+date
+ 
+21/11/2025)
+  BOTH  45  LETTERS  PRESENT!^^   
+
+
+===== PAGE 111 =====
+List  of  background  events  
+ ●  A  bunch  of  pilgrims  running  down  the  hall  ○  Possible  Meaning  ■  ______________  ●  Beast  games  guards  walk  out  of  back  two  doors  and   move  forward,  masks  are  feline  
+like?
+ ●  Identical  twins  step  out  of  first  two  doors  and  go  back  in  ○  Possible  meaning  ■  Mrbeast  twin  video  ■  Winner  was  morris  ■  Did  anyone  see  the  same  pair  of  twins  in  that  video?  ■  The  scene  from  the  Shining  w/  the  Twins,  warning,  it’s  SPOOKY  https://www.youtube.com/watch?v=CMbI7DmLCNI ○  The  movie  the  shining  they  say  REDRUM  which  is  MURDER  backwards,  wonder  
+if
+ 
+this
+ 
+is
+ 
+something
+ ○  The  number  on  the  Boxers  head  is  #3  but  its  written  backwards   Bear  says:  “What  the  HECK  is  going  on  here”,  could  be  reference  to  HEX  encoding?  (Base  16)   
+  People  running  with  6  red  doors.     
+
+
+===== PAGE 112 =====
+ B  Theme  -  All  Events  in  background  start   with  a  “B”   Brigands  Bovine  Cow  -  Key  Basketball,  numbers  on  jerseys  are  15,  20,  23  Batton  Jugglers  -  Twirling  flaming  battons  Bear  -  types  HECK  written  in  red  letters  Beast  Guys  /  bodyguards  -  in  beast  mask  Blue  dresses  on  the  girls  the  tilt  their  heads  Brunettes,  Babydolls,   Boxers  -  number  3  written  backwards  on  head  Butlers  -  Small  Red  doors  on  platter  Blue  light  above  Jimmy  the  whole  time  
+  
+Solution:
+ 
+ 
+ QUITO,  ECUADOR  (this  screenshot  is  from  Team  Omega’s  write-up)  
+
+
+===== PAGE 113 =====
+ 
+
+
+===== PAGE 114 =====
+Slackbot  Video  
+
+===== PAGE 115 =====
+New  Slackbot  AI  Video:    
+ 
+ “$”  -  Dollar  Sign  Characters  over  A  N  A  N  A  I  Unicode  -  0024  
+ “•”  -  Bullet  Point  Character  over  N  I  W  M  L  L  Unicode  -  2022  
+  
+
+
+===== PAGE 116 =====
+ 
+
+
+===== PAGE 117 =====
+Stage  2
+ 
+
+===== PAGE 118 =====
+***WIP***   
+STAGE
+ 
+2
+ 
+https://beast.travel     Map  of  locations  and  stage  2  locations from  Reddit  
+
+===== PAGE 119 =====
+Beast  Travel  
+
+===== PAGE 120 =====
+Stage  2:  Beast  Travel   Beastbot  also  says  that  the  photos  of  the  car,  horse,  planes  that  switch  colors  and  move  are  a  
+puzzle
+ The  photos  are  from  the  game  “Lords  of  Vegas”  from  Lone  Shark  Games…there  is  a  gif  on  its  page with  dice  numbers…  
+ 
+(it  loops)  
+I
+ 
+watched
+ 
+the
+ 
+“how
+ 
+to
+ 
+play”
+ 
+Lords
+ 
+of
+ 
+Vegas
+ 
+and
+ 
+the
+ 
+Dice
+ 
+represent
+ 
+casinos,
+ 
+the
+ 
+planes
+ 
+represent
+ 
+the
+ 
+piece
+ 
+you
+ 
+move
+ 
+around
+ 
+the
+ 
+score
+ 
+board
+ 
+to
+ 
+keep
+ 
+score,
+ 
+the
+ 
+cars
+ 
+are
+ 
+your
+ 
+parking
+ 
+lots,
+ 
+and
+ 
+the
+ 
+horse
+ 
+act
+ 
+the
+ 
+same
+ 
+as
+ 
+the
+ 
+plane
+ 
+to
+ 
+keep
+ 
+score
+ 
+in
+ 
+the
+ 
+western
+ 
+version.
+ 
+  
+Trips  by  Car  A  nickname  for  your  destination  (but  not  its  name  or  its  translation)  To  get  here  you  can  ride  our  free  bus  Or  hire  a  car  to  get  each… Rebus   INSTRUCTIONS:  Each  rebus  puzzle  is  a  nickname  for  the  location   
+ Join  us  at  BARODYNAMICS!  Oiler  City–Houston,  TX?  Oil  City,  PA?  Edmonton,  Canada  (edmonton  OILERS  hockey  team)?   
+Could
+ 
+it
+ 
+be
+ 
+Oilcan
+ 
+City,
+ 
+Casablanca?
+ 
+  
+ See  lovely  EBULLIOSCOPE!  
+
+
+===== PAGE 121 =====
+City  of  33  Churches–Armanzas,  Russia  These  are  Russian  Orthodox  Churches  based  on  the  
+style
+ 
+of
+ 
+the
+ 
+cross
+ 
+on
+ 
+top
+ 
+so
+ 
+Russia
+ 
+answer
+ 
+makes
+ 
+more
+ 
+sense.
+ 
+  
+ Meet  us  at  FURFURACEOUS!  Home  of  Peace–Dar  es  Salaam,  Tanzania  (confirmed,  according  to  Reddit)   
+ You’ll  like  HAPAXANTHOUS!  City  of  Winds–Baku,  Azerbaijan?   
+ Get  down  to  HEKISTOTHERM!  Capital  of  the  Plains – Fort  Morgan,  CO?  I  would  say  this  one  is  Dallas…  It  is  considered  “The  
+Capital
+ 
+of
+ 
+the
+ 
+Great
+ 
+Plains”
+  
+ Come  to  INCLINOMETER!  Diamond  City  of  India–Surat,India   
+
+
+===== PAGE 122 =====
+ Head  off  to  MARIMBAPHONE!  Queen  City  of  the  North–Charlotte,  North  Carolina   
+ Return  to  NEBULOPHOBIA!  Gateway  to  Death  Valley  -  Beatty,  Nevada   
+ Drop  in  on  OCHROLEUCOUS!  Pearl  of  the  North  -  Mosul,  Iraq…  because  it  is  the  Pearl  of  the  Arabic  North  based  on  the  
+writing
+ 
+of
+ 
+North
+ 
+in
+ 
+Arabic.
+  
+ Stay  at  RECEPTACULAR!  City  of  Roses  and  Runes  Visby,  Gotland,  Sweden   
+
+
+===== PAGE 123 =====
+ Take  in  RISORGIMENTO!  City  Between  Two  Continents  -  Istanbul,  Turkey    
+ Stop  off  at  SALAMANDROID!  Lady  of  the  Sea– Saintes-Maries-de-la-Mer,  France    
+Trips  by  Horse  To  pinpoint  every  cool  location  Our  clues  provide  an  explanation  We’ve  got  these  places  in  our  triptych  We  think  you’ll  love  them,  ‘cause  they’re… Cryptic   INSTRUCTIONS:  Each  line  is  a  cryptic  crossword  clue   
+  Vacation  at  ABERUNCATORS!   ANSWERS :   
+
+
+===== PAGE 124 =====
+RECLINED  Definition:  Went  back  Wordplay:  Anagram  (disintegration)  of  “end  relic”  SMOKES   Definition:  Burns   Wordplay:  Central  part  of  “romantici sm  OK  es sentially”  MAZELIKE   Definition:  Describing  a  thing  in  this  hunt   Wordplay:  Anagram  (striking)  of  “zeal,  Mike”   What3Words  translation:  near  New  Plymouth,  Taranaki  (///reclined.smokes.mazelike) 
+ Location  (confirmed,  according  to  Reddit):  OKATO,  NEW  ZEALAND   
+ Find  us  in  DEAMBULATORY!   ANSWERS :   HEAD  START  Definition:  Advantage  Wordplay:  HEART  (Spirit)  keeps  AD’ST  (commercial's  +  time  (time  can  be  abbr.  to  T)):  
+ADST
+ 
+is
+ 
+inserted
+ 
+into
+ 
+HEART,
+ 
+HE
+ADST
+ART
+ ANAGRAM   Definition:  A  thing  in  this  hunt   Wordplay:  ANAG  (a  horse  (nag  is  an  old  word  for  horse))+  RAM  (sheep)  GRIDDLED   Definition:  Prepared  like  pancakes  Wordplay:  G  (Grand,  as  in  $1000,  can  be  “1000  Gs”)+  RIDDLE  (mental  challenge)+  D  
+(start
+ 
+of
+ 
+day)
+  What3Words  translation:  near  Nova  Russas,  Ceara  (///headstart.anagram.griddled)   Location  (confirmed,  according  to  Reddit):  NOVA  RUSSAS,  BRAZIL   
+
+
+===== PAGE 125 =====
+ Have  fun  at  FISSICOSTATE!   ANSWERS :   TOWERS  Double  Definition:   They  haul  (Towers,  like  things  that  tow,  or  haul,  in  this  case)  Castles  (Towers)  DECODER   Definition:  A  thing  you  need  for  this  hunt   Wordplay:  DEER  (forest  animal)  eats  COD  (fish):  COD  is  inserted  into  DEER,  
+DE
+COD
+ER
+ MODELS   Definition:  Ideals   Wordplay:  Anagram  (modified)  of  “seldom”   What3Words  translation:  near  České  Budějovice,  Czech  Republic  (///towers.decoder.models)   Location:  České  Budějovice,  Czech  Republic   
+ Now  booking  LACHRYMIFORM!   ANSWERS :   DRIVEN   Definition:  Pushed   Wordplay:  D  (down)+  RIVEN  (sequel  to  “Myst”  (game))  HINT   Definition:  Thing  in  this  hunt   Wordplay:  Crossing  “pat h  in  t raveling”  IMPROVING   Definition:  Getting  better  
+
+
+===== PAGE 126 =====
+ Wordplay:  IMP  (little  devil)  +  ROVING  (wandering)   What3Words  translation:  near  Christchurch,  Canterbury  (///driven.hint.improving)   Location:  Christchurch,  New  Zealand   
+ Ride  out  to  LAEVODUCTION!   ANSWERS :   DUSTS   Definition:  Powders   Wordplay:  DURST’S  (Limp  Bizkit  singer’s)  without  (cutting)  R  (red)  =  DUSTS  ENIGMA   Definition:  A  thing  in  this  hunt   Wordplay:  Anagram  (playing)  of  “in  game”  DESKS   Definition:  Ones  in  studies   Wordplay:  Ends  of  (finishing  up)  “sai d ,  ‘Loos e  lip s  sin k  ship s ’”   What3Words  translation:  near  Castelo  Branco  (///dusts.enigma.desks)   Location:  Castelo  Branco,  Portugal   
+ Swing  by  OLERICULTURE!   ANSWERS :   CALIBRATE   Definition:  Balance   Wordplay:  Anagram  (mix  up)  of  “bacterial”  CHARTED   Definition:  Mapped  out  
+
+
+===== PAGE 127 =====
+ Wordplay:  Anagram  (shuffling)  of  “the  card”  ?   What3Words  translation:  near  (///calibrate.charted.)   Location:    
+ Holiday  in  SCAFFMASTERS!   ANSWERS :   QUIZ   Definition:  A  thing  in  this  hunt   Wordplay:  QUIZNOS  (sub  shop)  without  NOS  (numbers  (nos.)  disconnected):  QUIZ  ?   Definition:    Wordplay:   EQUALITY   Definition:  Evenness  of  treatment   Wordplay:  Anagram  (doctor  (the  verb,  to  change))  of  “lay  quiet”   What3Words  translation:  near  (///calibrate.charted.)   Location:  
+ Revisit  UNDERBRIDGES!   ANSWERS :   CRYPTICALLY   Definition:  In  the  manner  of  a  thing  in  this  hunt   Wordplay:  Anagram  (alarmingly)  of  “pity  call:  cry”  PACKAGING   Definition:  Box  
+
+
+===== PAGE 128 =====
+Wordplay:  PACING  (going  back  and  forth)  containing  (holds)  KAG  (K  (potassium)  +  AG  
+(silver)):
+ 
+PAC
+KAG
+ING
+ 
+ BATHROOMS   Definition:  Lavatories    Wordplay:  BROOMS  (they  sweep)  around  ATH  (AT  (in)  H  (home)):  B ATH ROOMS   What3Words  translation:  near  Monkey  Bay,  Southern  Region  (///cryptically.packaging.bathrooms)   Location:  Monkey  Bay,  Malawi   
+ Time  for  WINDCHEATERS!   ANSWERS :   STICKY   Definition:  Muggy   Wordplay:  SKY  (air)  around  (over)  TIC  (twitch):  S TIC KY  REJECTED   Definition:  Turned  down   Wordplay:  Anagram  (flies  around)  of  “jet  Creed”  ?   Definition:  A  thing  in  this  hunt   Wordplay:    What3Words  translation:  near  (///?.rejected.?)   Location:    
+Trips  by  Plane  For  all  our  favorite  travel  nerds  A  picture’s  worth  a  thousand  words  To  find  these  spots  will  be  no  stressor  If  you  think  like  a… Geoguessr   INSTRUCTIONS:  The  location  of  each  image  can  be  found  using  Geoguessr  skills   
+
+
+===== PAGE 129 =====
+ See  you  at  ABOUTSLEDGES!   Location  (confirmed,  according  to  Reddit):  AMBANJA,  MADAGASCAR   
+ Such  fun  at  ABSQUATULATE!   Location  (confirmed,  according  to  Reddit):  SAINT-PIERRE,  SPM   
+ Come  visit  ECTYPOGRAPHY!   Location  (confirmed,  according  to  Reddit):  KRASNODAR,  RUSSIA   
+
+
+===== PAGE 130 =====
+ Chill  at  ELEEMOSYNARY!   This  is  the  Mercedes  Sosa  Theater  at  479  gral.  Jose  de  San  Martin,  Tucuman,  Argentina.   Found  by  searching  “teatro  merca  sosa  argentina”    Location:  San  Miguel  de  Tucumán  (Tucumán),  Argentina   
+\  Be  well  at  EPANASTROPHE!   This  is  the  Derby  Wharf  on  Jetty  Road  in  Derby,  Western  Australia,  Australia.   Found  by  searching  “rby  wharf,  Australia”   Location:  Derby,  Australia   
+
+
+===== PAGE 131 =====
+ You’ll  love  EXSANGUINOUS!   Location:  Cidade  de  Deus,  Manaus,  Brazil    
+ Go  to  LAMPADEPHORE!   Dr.  Ambedkar  Road,  Pune,  India   Location:  Pune,  India   
+ Now  enjoy  LIGNIPERDOUS!  
+
+
+===== PAGE 132 =====
+ Location:  Natif  Waterfalls  in  Dhofar  (Governorate),  Oman   
+ Jet  on  into  MACHAIRODONT!   Location:  Velingrad,  Bulgaria    
+ Next  stop:  NARRISCHKEIT!   Location:  Marrakesh,  Morocco  (Yves  Saint  Laurent  Museum)    
+
+
+===== PAGE 133 =====
+ Rest  up  at  ODORIVECTORS!   Location:  Orlando,  Florida,  USA  (Jeff  Fuqua  Blvd,  at  the  airport)    We  suggest  SAPONIFIABLE!   Location:  Charlotte,  North  Carolina,  USA  (NASCAR  hall  of  fame)   Stop  in  at  SERPENTICIDE!   Location:  Edmonton,  Alberta,  Canada  (~  9683  98  Ave  NW)   We  dream  of  SNALLYGASTER!   Location:Vladivostok,  Russia  (~  9  Korabel'naya  Naberezhnaya)   So  nice  at  TERAMORPHOUS!   Location:  Cochabamba,  Bolivia  (Av.  de  la  Concordia)   Pop  into  WINTERBOURNE!   Location:  City  of  Tacurong,  Philippines  (DOi  PC  Tacurong)      
+Trips  by  Boat   You  can  fill  in  all  the  spaces  And  take  a  boat  to  all  these  places  You’ll  find  our  transports  shown  within  They’ll  give  you  all  you  need  to  win   Copyable  sheet Kudos  to  @Boricua   POSSIBLE  SOLUTIONS  after  reading  the  letters  at  the  places  of  the  vehicles:   
+
+
+===== PAGE 134 =====
+ IN  JIMMYS  VAULT  FIRST  PART  STICKS  ROAMY  RESULTS  IN  BETWEEN  STAGE  
+ONE
+ 
+ANSWER
+ 
+PAIRS
+ 
+LAST
+ 
+PART
+ 
+HE
+ 
+SHOWED
+ 
+AT
+ 
+START
+     Hope  all  this  helps!  Obviously,  feel  free  to  add  anything  (your  own  ideas,  etc.)  or  edit  anything  
+(mistakes,
+ 
+typos,
+ 
+etc.)!
+ 
+:3
+                 
+Theory:  what  if  the  12  letter  words  on  beast.travel were  airport  codes?  
+ 
+
+===== PAGE 135 =====
+Here’s  the  site:  https://delfinadap.github.io/mrbeast-51-locations/iata-grid.html
+  In  the  comments  we  can  see  this:  
+ Looks  promising!   
+
+
+===== PAGE 136 =====
+Other  MEDIA  
+
+===== PAGE 137 =====
+Credits
+ 
+to
+ 
+the
+ 
+BEAST
+ 
+ARG
+ 
+Google
+ 
+Doc
+ 
+for
+ 
+the
+ 
+initial
+ 
+contributions
+  Golden  Box  Puzzle  (SOLVED:  Sucre,  Bolivia) Proof  from  the  beast  bot: Alternative  (failed)  approaches New  theory: Archive  theories: SALESFORCE  Billboard  (SOLVED:  Nome,  Alaska) Code  from  X  (POTENTIALLY  SOLVED:  Dimtu) Posts  from  Lone  Shark  Games:  ALL  SOLVED Friday  13th:  list  of  games  with  underscored  letters:  Solved Friday  13th:  Podcast  and  Random  words  (SOLVED:  Île  de  la  Possession) Saturday  Feb  14th:  shark  with  misspellings  (SOLVED:  Heard  Island,  Australia) Mr.Beast  Superbowl  photos Puzzle  that  sets  up  the  Playlist  -  SOLVED Behind  the  Scenes Photos: Abstract  painting  behind: Smoke  grenade  photo  (SOLVED:  YELLOWSTONE) Collective  photo  with  clocks  (DISTRACTION) Mirror  and  matter  spheres Belt-maker: In  the  vault  with  red  cube  and  clapperboard: Emojis  in  video  thumbnails: One  idea,  27  days  video Money-eating  elephant  (POTENTIALLY  SOLVED:  THANE,  India) Colors  on  the  race  track Clues  on  the  board Funnel  of  numbers  on  the  board: Execute  massive  ideas  video Room  with  red  arrow  and  interesting  posters Hand  replica  without  fingers Puzzle  is  here  video Salesforce  tower  mention Everything  could  be  a  clue Crossword  +  purple  folder Global  stunts  video: Rails  to  the  vault: 
+
+===== PAGE 138 =====
+Mention  of  cannon How  MrBeast  Manages  Chaos  Video Key  shown  at  the  chicken  farm Behind  the  Chaos  Video If  I  had  a  dime  for  every  time  elephant  ate  money How  MrBeast  Manages  Chaos  Video Flamethrower  Video Numbers  on  the  puzzle  emojis  (SOLVED:  Yellowknife,  Canada) Click  sounds  on  the  video Secret  Slack  Channel  Video Weird  timestamp  in  transcript Other KenKen  Board 
+ 
+Golden  Box  Puzzle  (SOLVED:  Sucre,  Bolivia)  
+  
+
+===== PAGE 139 =====
+  We  interpret  left  number  as  order  in  which  we  should  read  the  phrase   If  we  take  letters  from  relevant  pieces  we  may  get  Wichit a ,  Kansas  ->  7  ->  A  Dekalb,  Illi n ois  ->  11  ->  N  
+
+
+===== PAGE 140 =====
+Divo,  Ivory  Coast  ->  2  ->  I  Copenhagen,  Denmark  ->  ?  ->  COPEN?  Buffalo,  N e w  York  ->  9  ->  E  Queen s land,  Cairns  ->  6  ->  S  Tierra  Del  F u ego  ->  11  ->  U  Algiers,  Al g eria  ->  8  ->  G  Montreal,  C a nada  ->  10->  A  Tampa  Bay,  Flo r ida  ->  12  ->  R   Which  can  give  A  NICE  SUGAR  (or  AN  ICE  SUGAR),  with  NICE  when  read  in  another  way  can  
+lead
+ 
+to
+ 
+the
+ 
+French
+ 
+city,
+ 
+Nice.
+    But  what  if  we  consider  A  NICE  SUGAR  as  a  question  of  “How  Sugar  is  called  in  Nice,  French  
+city?”
+ 
+this
+ 
+way
+ 
+we
+ 
+get
+ 
+Sucre,
+ 
+Bolivia’s
+ 
+capital.
+ 
+  Kudos  to  @sarah  for  the  initial  observation,  which  then  was  linked  well  with  beastbot  message  
+below
+  
+Proof  from  the  beast  bot:    
+  ●  Two  ways  to  read  the  phrase:  A  NICE  SUGAR  or  AN  ICE  SUGAR  ●  Two  ways  to  read  one  of  those  ways:  A  nice  sugar  an  A  Nice  sugar  (Nice  as  french  city  
+pronounced
+ 
+differently
+ 
+from
+ 
+nice
+ 
+as
+ 
+the
+ 
+adjective).
+ 
+   
+Alternative  (failed)  approaches   Alternatively  with  looping  we  get:    Wichit a ,  Kansas  ->  7  ->  A  Dekalb,  Deka l b  ->  11  ->  L  Divo,  Ivory  Coast  ->  2  ->  I  Copenhagen,  Denmark  ->  ?  ->  COPEN?  Buffalo,  Buffalo  ->  9  ->  U  Queen s land,  Cairns  ->  6  ->  S  
+
+
+===== PAGE 141 =====
+Tierra  Del  F u ego  ->  11  ->  U  Algiers,  Al g eria  ->  8  ->  G  Montreal,  Montreal  ->  10->  O  Tampa  Bay,  Tampa  Bay  ->  12  ->  A  or  P   Doesn’t  give  much,  the  same  as  doing  mirroring,  so  A  NICE  SUGAR  is  the  best  lead  we  have      For  reference,  solutions:   Airrack( SOLVED ):  Algiers,  Algeria  Sketch( SOLVED ):  Tampa  Bay,  Florida,  US  Jimmy  Fallon( SOLVED ):  Wichita,  Kansas,  US  Quackity( SOLVED ):Tierra  Del  Fuego,  Argentina  HaleyyBaylee( SOLVED ):  DeKalb,  Illinois,  US  Jim  and  Monika( SOLVED ):  Montreal,  Canada  Chris  Hemsworth( SOLVED ):  Cairns,  Queensland,  Australia  Jack  Mckenna( SOLVED ):  Divo,  Ivory  Coast  Pierson( SOLVED ):  Copenhagen,  Denmark  Botez  sisters( SOLVED ):  Buffalo,  New  York,  US   
+New  theory:   
+Boxes  with  markings  on  them  connect  with  the  influencers  from  the  poster  Potentially  could  map  to  the  puzzles  used  in  bank/commercial  as  hint  says:    
+  Can  mirror  box  mean  that  we  should  reverse  that  mapping  as  if  we  looking  from  other  side  of  
+the
+ 
+wall?
+ 
+  
+
+
+===== PAGE 142 =====
+  Also  note  that  if  we  take  the  sides  of  cover  and  visible  sides  of  the  box  separately  we  will  have  5  
++
+ 
+5
+ 
+sides,
+ 
+could
+ 
+it
+ 
+mean
+ 
+that
+ 
+celebrity
+ 
+cells
+ 
+relate
+ 
+to
+ 
+those
+ 
+box
+ 
+sides?
+ 
+   
+
+
+===== PAGE 143 =====
+ 
+Archive  theories:   
+ Here's  the  explanation  for  my  schizo  session  ●  The  4  people  in  the  back  =  4  bits  ●  Person  front  left  shows  the  key  (Square,  Circle,  Head)  ●  Apply  the  decode  to  each  person  and  you  get  a  binary  out  depending  on  what  
+you
+ 
+think
+ 
+is
+ 
+a
+ 
+1
+ 
+or
+ 
+0
+ Green  =  0100  ->  4  OR  1011  ->  11  Pink  =  0100  ->  4  OR  1011  ->  11  Blue  =  0011  ->  3  OR  
+1100
+ 
+->
+ 
+12
+ 
+Analysis:
+ 1.  Given  that  the  man  is  covering  the  last  symbol  -->  they  are  the  last  symbol  
+
+
+===== PAGE 144 =====
+2.  The  first  binary  set  of  people  can  is  4  (or  11)  which  is  the  "4"  in  the  box  with  the  
+covered
+ 
+letter.
+ 
+This
+ 
+hints
+ 
+that
+ 
+binary
+ 
+is
+ 
+the
+ 
+right
+ 
+path
+ 
+for
+ 
+guessing
+ 
+the
+ 
+covered
+ 
+number
+ 3.  The  final  number  is  3  because  the  blue  decode  is  3  (or  11),  and  the  other  3  
+sumbol
+ 
+|_|
+ 
+is
+ 
+the
+ 
+only
+ 
+one
+ 
+that
+ 
+matches
+ 
+the
+ 
+semi-covered
+ 
+symbol
+ Since  the  max  number  is  12  (12  months  in  a  year)  and  the  box  with  black  frames  it  
+reminds
+ 
+me
+ 
+of
+ 
+calendar
+ 
+months
+ 
+The
+ 
+red
+ 
+box
+ 
+is
+ 
+potentially
+ 
+a
+ 
+date
+ 
+of
+ 
+interest.
+ 
+If
+ 
+we
+ 
+take
+ 
+these
+ 
+boxes
+ 
+with
+ 
+the
+ 
+other
+ 
+calendar
+ 
+dates
+ 
+do
+ 
+they
+ 
+match
+ 
+at
+ 
+all?
+ 
+Schizzo
+ 
+session
+ 
+ended
+ 
+-
+ 
+for
+ 
+now
+ 
+(IDK
+ 
+what
+ 
+the
+ 
+gap
+ 
+in
+ 
+the
+ 
+frame
+ 
+is
+ 
+but
+ 
+bit
+ 
+aligns
+ 
+perfectly
+ 
+with
+ 
+the
+ 
+3rd
+ 
+person
+ 
+meaning
+ 
+it's
+ 
+probably
+ 
+not
+ 
+random?
+ 
+Might
+ 
+be
+ 
+some
+ 
+way
+ 
+to
+ 
+bisect
+ 
+the
+ 
+dates)
+  This  is  most  likely  related  to  celebrity  gifts.  ●  Jim  &  Monika's  gift  is  the  only  one  that  has  a  person  dressed  as  these  black  
+figures
+ ●  However,  there  gift  is  much  smaller,  this  may  be  the  final  celeb  gift  that  hasn’t  
+been
+ 
+dropped
+   IT’S  HAND  POSITIONS  FOR  A  SEMAPHORE  FLAG  CYPHER!  I’m  digging  into  that  
+theory
+ 
+now.
+ 
+Trying
+ 
+to
+ 
+see
+ 
+if
+ 
+the
+ 
+direction
+ 
+and
+ 
+number
+ 
+of
+ 
+the
+ 
+faces
+ 
+matter
+ 
+on
+ 
+the
+ 
+ceasar
+ 
+bust…
+ 
+Chatbot
+ 
+says
+ 
+that
+ 
+this
+ 
+puzzle
+ 
+is
+ 
+also
+ 
+connected
+ 
+with
+ 
+Screen
+ 
+8
+  
+  
+SALESFORCE  Billboard  (SOLVED:  Nome,  Alaska)   
+
+===== PAGE 145 =====
+  Letters  emon  got  underlined,  anagramed  to  on  me  and  omen  Anagram  for  “nemo”  ->  Sydney,  AUS,  any  reference  to  submarine  then?  Point  
+Nemo?
+  For  example  in  BTS  video  there  was  submarine  on  briefcase:    
+
+
+===== PAGE 146 =====
+   Also  reversed  is  just  the  town  Nome,  Alaska  The  reverse  is  supported  by  the  fact  that  the  MrBeast  logo  is  in  front  of  the  Salesforce  logo,  when  it’s  
+usually
+ 
+the
+ 
+other
+ 
+way
+ 
+around.
+ 
+  
+Code  from  X  (POTENTIALLY  SOLVED:  Dimtu)  
+ 
+
+
+===== PAGE 147 =====
+ 
+4,  9,  13,  20,  and  21  translate  to  DIMTU,  a  place  in  Ethiopia.  
+Posts  from  Lone  Shark  Games:  ALL  SOLVED   
+ 
+Friday  13th:  list  of  games  with  underscored  letters:  Solved  
+“Every  time  we  see  our  games  climbing  the  BoardGameGeek  Hotness,  it’s  a  reminder  of  why  
+we
+ 
+do
+ 
+this
+ 
+in
+ 
+the
+ 
+first
+ 
+place:
+ 
+we
+ 
+love
+ 
+making
+ 
+games.
+ 
+Big
+ 
+ones,
+ 
+weird
+ 
+ones,
+ 
+haunted
+ 
+house
+ 
+ones,
+ 
+holiday
+ 
+themes
+ 
+ones.
+ 
+If
+ 
+it
+ 
+lets
+ 
+people
+ 
+gather
+ 
+around
+ 
+a
+ 
+table
+ 
+and
+ 
+have
+ 
+a
+ 
+blast,
+ 
+we’re
+ 
+in.
+ 
+ 
+ 
+Thanks
+ 
+to
+ 
+everyone
+ 
+that’s
+ 
+played
+ 
+our
+ 
+games.”
+ 
+
+
+===== PAGE 148 =====
+Associated  Image.  
+  Evaluating  the  actual  ranking  of  each  game  on  the  Board  Game  Geek  website,  this  list  is  
+inaccurate.
+ 
+Taking
+ 
+the
+ 
+difference
+ 
+in
+ 
+board
+ 
+game
+ 
+gives
+ 
+us
+ 
+these
+ 
+numbers
+ 
+-
+ 
+7,
+ 
+55,
+ 
+34,
+ 
+14,
+ 
+24,
+ 
+40
+  The  S  and  W  underlined  give  us  a  hint  to  use  this  numbers  as  coordinates  -  7°  55’  34”  S,  14°  
+24’
+ 
+40”
+ 
+W
+  These  coordinates  drop  us  directly  into  the  middle  of  Georgetown,  Ascension  Island   Kudos  to  @formerlycharles  for  the  solution  
+
+
+===== PAGE 149 =====
+ 
+ 
+Friday  13th:  Podcast  and  Random  words  ( SOLVED :  Île  de  la  Possession)   They  link  to  podcast  which  likely  contains  clues  to  the  puzzle:  https://www.hellopuzzlers.com/podcast  
+ 
+
+
+===== PAGE 150 =====
+  Solution  after  listening  to  podcast  where  words  are  replaced  by  their  mentioned  analogs:   
+ 
+Île
+ 
+de
+ 
+la
+ 
+Possession
+ 
+(sub-antarctic
+ 
+island).
+ 
+  Examples:    CONSPIRACY  ->  ILLUMINAT I  (I  as  10)  PRESIDENT  ->  L INCOLN  (L  as  1)  …  GOD  ->  TH O R  ( O  as  3 )  BOARDGAME  ->  MO N OPOLY  ( N  as  3 )   
+
+
+===== PAGE 151 =====
+Kudos  to  @LorekTemplar  for  discovering  the  solution   
+ 
+     
+
+
+===== PAGE 152 =====
+Saturday  Feb  14th:  shark  with  misspellings  ( SOLVED :  Heard  Island,  Australia)  
+  We  see  that  name  Lone  was  misspelled  as  Loan,  which  can  suggest  misspelling  as  the  topic  of  
+that
+ 
+post.
+ 
+  Nothing  else  seems  to  be  misspelled,  but  thanks  to  linguistical  genius  of  @The  Knick  Knack  it  
+was
+ 
+possible
+ 
+to
+ 
+find
+ 
+other
+ 
+homophones:
+ 
+  Which  when  applied  with  top  message  word  lengths  as  indexing  (24334357345),  gives:    Time  -  T h yme  -  H  
+
+
+===== PAGE 153 =====
+Loan  -  Lon e  -  E  Whether  -  We a ther  -  A  Board  -  Bo r ed  -  R  Made  -  Mai d  -  D  Maze  -  Ma i ze  -  I  Core  -  Corp s  -  S  Kernels  -  Colone l s  -   L  Piece  -  Pe a ce  -  A  Plain  -  Pla n e  -  N  Allowed  -  Alou d  -  D  
+ Heard  Island  from  Australia,  and  likely  word  play  on  “hear”,  related  to  the  topic  of  the  post    
+  
+Mr.Beast  Superbowl  photos   Mr.  Beast  gave  a  hint  in  this  video:  https://abcnews.go.com/GMA/Culture/mrbeast-drops-big-hint-1m-puzzle-salesforce-super/story?id=129987912  “Keep  your  eyes  out  for  numbers  in  photos  I’ve  taken  at  the  superbowl”  Numbers  found  in  photos  so  far:  73,  8,  3  or  9,1,  71,  16,  the  time  left  in  the  2nd?  qtr  is  3:09.  Under  time  3rd,  12  ,12  Score  is  6-0  Right  of  superbowl  logo  (zoom)  00,  3.00  
+
+
+===== PAGE 154 =====
+    
+Puzzle  that  sets  up  the  Playlist  -  SOLVED
+ 
+Mr  Beast  pinned  a  comment  under  the  superbowl  ad  that  reads  -  “Missing  a  playlist?  Use  this  one:  link”  First  letter  of  each  word  reads  -  M  A  P  
+
+
+===== PAGE 155 =====
+U  T  O  Spelling  Maputo,  Mozambique ,  capital  of  the  country.   
+ 
+Behind  the  Scenes  
+ 
+  
+  
+
+
+===== PAGE 156 =====
+Photos:   
+Abstract  painting  behind:   
+
+===== PAGE 157 =====
+   
+
+
+===== PAGE 158 =====
+Smoke  grenade  photo  (SOLVED:  YELLOWSTONE)   
+  Blue  layout  above  may  connect  to  the  J>N  screen  with  smoke-like  cover  over  letters   Beastbot  tips:   
+
+
+===== PAGE 159 =====
+ 
+  But  there  are  only  3  symbols  before  equal  signs,  if  we  also  take  color  difference  we  get.   YELLOW  +  S+  TO  (or  looks  like  lowercase  t)  +  ONE  =  YELLOWSTONE   @xavierrocket  got  it  first    
+Collective  photo  with  clocks  (DISTRACTION)   4  CLOCKS  ARE  DISTRACTION  AS  CONFIRMED  BY  HINT  10   Tokyo://  3:25  
+London://
+ 
+12:14
+ 
+Chicago://
+ 
+3:09
+ 
+New
+ 
+York://
+ 
+3:03
+  4  clues  visible :  feastables  shirt,  jar  of  pennies,  magazine,  red  cube.      
+
+
+===== PAGE 160 =====
+  
+
+
+===== PAGE 161 =====
+Mirror  and  matter  spheres   
+
+===== PAGE 162 =====
+ 
+
+
+===== PAGE 163 =====
+ 
+Belt-maker:   Shows  intersection  of  blue  and  yellow   
+
+===== PAGE 164 =====
+   
+
+
+===== PAGE 165 =====
+In  the  vault  with  red  cube  and  clapperboard:     
+  Clapperboard  shows  AO21   Also  colors  green,  yellow,  blue,  red,  and  greyscale  (any  connection  to  screen?)    
+
+
+===== PAGE 166 =====
+Emojis  in  video  thumbnails:   
+ 
+ 
+ 
+
+
+===== PAGE 167 =====
+ 
+  21  clocks   6  calendars  32  exclamations  7  bears  10  puzzles  7  surprises  8  coffins  6  surprises  2  explosions  1  fire  8  sacks  4  monies  8  explosions  6  bears  7  cars  4  chickens  8  eyes  7  thinkers  6  elephants  ?  monies  (could  be  2)  ?  7  flame  extinguishers   So  we  get   21-6  32-7  10-7  8-6  2-1  8-4  8-8-7-4  8-7  6-?  ?-7   
+
+
+===== PAGE 168 =====
+ 
+One  idea,  27  days  video  
+Link 
+Money-eating  elephant  (POTENTIALLY  SOLVED:  THANE,  India)  
+ $  doesn’t  look  like  dollar,  more  like  crossed  5,  so  more  of  5 673.   Or  if  we  take  ate  as  8,  it  could  point  to  number  85673.    I  just  had  a  eureka  moment.  If  you  take  the  8th,  5th,  6th,  7th,  and  3rd letters  of  ELEPHANT,  it  
+spells
+ 
+out
+ 
+THANE,
+ 
+which
+ 
+is
+ 
+a
+ 
+city
+ 
+in
+ 
+India.
+ 
+Okha
+ 
+(the
+ 
+elephant’s
+ 
+name)
+ 
+is
+ 
+also
+ 
+a
+ 
+town
+ 
+in
+ 
+India.
+ 
+–Connor
+ 
+:)
+  Also,  the  elephant  has  a  strong  connection  to  India.   Thane  can  sound  obscure  but  it’s  actually  the  city  with  more  than  1M  population and  second-largest  city  in  the  Mumbai  metropolitan  area  so  it  can  fit.   
+Colors  on  the  race  track  Could  they  be  reference  to  screen  colors,  or  encode  something,   even  if  they  were  before  the  challenge  there?   
+
+
+===== PAGE 169 =====
+  
+Clues  on  the  board   Various  clues  that  we  know  are  clues  from  BeastBot  or  already  solved  that.    ●  Slip  ●  Marc  ●  Pennies  ●  Feastables  ●  Tanks  ●  Red  Herring?   Could  it  point  to  the  order  of  uniting  answers  related  to  those  clues?    
+
+
+===== PAGE 170 =====
+  
+Funnel  of  numbers  on  the  board:   
+  Numbers  show:    
+51
+ 
+->
+ 
+20
+ 20  ->  10  10  ->  10  
+
+
+===== PAGE 171 =====
+10  ->  6   Most  likely  related  to  Beast  Games  but  could  be  a  clue,  as  51  is  also  the  number  of  clues  in  the  
+Stage
+ 
+1
+ 
+of
+ 
+the
+ 
+challenge.
+   
+Execute  massive  ideas  video  
+Link  
+Room  with  red  arrow  and  interesting  posters  One  the  vault  video  production  segment.  Most  likely  just  production  room,  but  also  could  be  a  
+clue.
+ 
+  
+  
+Hand  replica  without  fingers   
+
+
+===== PAGE 172 =====
+  
+Puzzle  is  here  video  
+Link  
+Salesforce  tower  mention  In  the  context  of  talking  about  clues  and  puzzles  
+
+
+===== PAGE 173 =====
+  
+Everything  could  be  a  clue  One  of  puzzle  executives  mentioning:   ●  I  could  be  a  clue  ●  Microphone  could  be  a  clue  ●  You  could  be  a  clue    
+
+
+===== PAGE 174 =====
+  
+Crossword  +  purple  folder   Could  be  connection  of  crossword  to  purple  from  screens?    
+
+
+===== PAGE 175 =====
+ 
+ 
+Global  stunts  video:  
+Link  
+Rails  to  the  vault:   They  are  covered  in  red,  could  be  just  a  production  coincidence  or  a  clue,  or  even  red  herring  as  
+it’s
+ 
+still
+ 
+not
+ 
+clear
+ 
+whether
+ 
+their
+ 
+red
+ 
+obsession
+ 
+is
+ 
+clue
+ 
+or
+ 
+a
+ 
+reference
+ 
+to
+ 
+literal
+ 
+red
+ 
+herring:
+ 
+  
+
+
+===== PAGE 176 =====
+ 
+Mention  of  cannon   Could  be  related  to  tank  cannon?  Number  shown  is:  965  327    
+
+
+===== PAGE 177 =====
+ 
+How  MrBeast  Manages  Chaos  Video  
+Link  
+Key  shown  at  the  chicken  farm    (but  could  be  just  coincidence)   
+
+
+===== PAGE 178 =====
+  
+Behind  the  Chaos  Video  
+Link 
+If  I  had  a  dime  for  every  time  elephant  ate  money   Could  be  related  to  jar  of  pennies  clue?   
+
+
+===== PAGE 179 =====
+ 
+How  MrBeast  Manages  Chaos  Video  
+Link  Alternative  scenarios  review:   ●  50  tanks  on  Golden  Gate  Bridge,  30  celebrities.   ●  On  emojis  3  helicopters,  10  tanks.    Can  it  be  connected  to  Golden  Gate  of  the  Vault?    Also  in  the  video  they  mention  the  idea  of  blowing-up  the  bank  (is  it  a  clue  or  a  dramatic  plot  
+element?).
+ 
+  
+
+
+===== PAGE 180 =====
+ 
+Flamethrower  Video   
+Link 
+Numbers  on  the  puzzle  emojis ( SOLVED :  Yellowknife,  Canada) 
+ 
+Code  in  the  video  of  quickly  changing  puzzles  11-6-2-12-4-7-8-13-7-3-13-11-8-9-7-12-1-11-9-4  Exactly  20  numbers,  no  larger  than  13  (close  to  12,  number  of  screens,  so  can  be  some  
+reference?).
+  
+  If  putting  in  sorted  order:  1-2-3-4-4-6-7-7-7-8-8-9-9-11-11-11-12-12-13-13  
+
+
+===== PAGE 181 =====
+From  the  list  5  and  10  are  missing  (can  be  connection  to  10^5  puzzle?)    We  can  use  Lone  Shark  Games  (who  are  “puzzle  maker”)  and  try  to  index  their  name  in  the  
+initial
+ 
+order.
+ 
+  It  leads  to  A  HOME  AREA  NEAR  KAM  LAKE,  which  gives  Yellowknife,  Canada   
+  
+Click  sounds  on  the  video   In  quick  succession  you  have  clicking  sounds  (from  Slack),  which  potentially  could  be  a  tapping  
+code?
+ 
+ 
+ 
+Secret  Slack  Channel  Video  
+Link 
+
+
+===== PAGE 182 =====
+Weird  timestamp  in  transcript   Weird  timestamp  got  into  transcript,  with  numbers  of  24.355,  1193:02:47.295   24.355,  47.295  could  be  coordinates?    Points  to  desert  area  if  take  this  way,  so  maybe  glitch:  
+ Checking  this  place  on  map  gives  something  interesting  nearby:   
+ 
+
+
+===== PAGE 183 =====
+      
+ 
+Other  
+ 
+https://www.youtube.com/watch?v=fg0dpaD7Qzc 
+1.  Title :   "How  MrBeast  Scaled  Beast  Industries  with  Salesforce  and  Slack"  2.  Channel:  Salesforce  3.  Posted:   Feb.  7  4.  Notes :  Jimmy  loves  the  number  100  
+There  are  EIGHT  IMAGES  on  this  page.  
+There  are  TWELVE  videos  on  this  page:  
+NOTE:  View  count  from  12am  Feb.  9.  
+https://www.youtube.com/shorts/5Dc7mE6KmnY 
+●  Title:  Inside  the  Beast:  Bear  
+
+
+===== PAGE 184 =====
+●  Description:  "@MrBeast  is  bullish  on  u/SlackHQ,  bearish  on  set."  ●  Channel:  Salesforce  ●  Posted:  Feb  5  ●  Format:  Short  ●  Views:  2006  
+https://www.youtube.com/shorts/ncIpAwkQ8v8 
+●  Title:  Inside  the  Beast:  Flamethrower  ●  Description:  " 💥  u/MrBeast's  team  has  a  blast  with  u/SlackHQ".  ●  Channel:  Salesforce  ●  Posted:  Feb.  7  ●  Format:  Short  ●  Views:  1024  
+https://www.youtube.com/shorts/uT6-gCiQ8o8 
+●  Title:  Inside  the  Beast:  Extinguisher  Channel:  Salesforce  ●  Description:  "@MrBeast’s  team  thinks  u/SlackHQ is  🔥🔥🔥 "  ●  Channel:  Salesforce  ●  Posted:  Feb.  4  ●  Format:  Short  ●  Views:  815  
+https://www.youtube.com/watch?v=mmSDDlfT58Y 
+●  Title:  Inside  the  Beast:  Money  Crumpler  ●  Description:  " 💬  Crumple  $5M.  In  48  hours.  Just  another  u/SlackHQ DM  from  u/MrBeast".  ●  Channel:  Salesforce  ●  Posted:  Feb.  6  ●  Format:  Standard  (May  have  a  Short  as  well)  ●  Views:  2320  
+https://www.youtube.com/shorts/N_8OHGD66j4 
+●  Title:  Inside  the  Beast:  Unexpected  ●  Description:  " 💥  Cannon  expert?  🐔  Chicken  ranch?  🐻  Bear  logistics?  ✈  Lambo  airlift?  u/MrBeast ﬁnds  the  experts  he  needs  to  run  his  business  on  u/SlackHQ."  ●  Channel:  Salesforce  ●  Posted:  Feb.  5  ●  Views:  1214  ●  CLUE:  This  video  suggests  that  the  NAMES  of  the  people  in  these  roles  may  be  important.  
+E.g.
+ 
+Canon
+ 
+Bob.
+ 
+Tom
+ 
+was
+ 
+here
+ 
+6
+ 
+weeks
+ 
+ago.
+ 
+https://www.youtube.com/shorts/hGuA0a15VWQ 
+
+===== PAGE 185 =====
+●  Title:  Inside  the  Beast:  Global  Andrew  ●  Description:  ""I  F@#%ing  love  u/SlackHQ!"  And  we  love  it  when  our  customers,  like  u/MrBeast,  say  that."  ●  Channel:  Salesforce  ●  Posted:  Feb.  6  ●  Views:  1303  
+Mr.  Beast  Playlist  
+MrBeast  +  Salesforce  Playlist :   https://m.youtube.com/playlist?list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh 
+●  Video  Count:  9  ●  Short  Count:  1  
+Notes  on  each  video  in  the  playlist  (Ordered  by  post  date):  
+https://m.youtube.com/watch?v=6II_REH0O-o&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=3&pp=iAQB 
+1.  Title :   "Behind  the  Chaos:  MrBeast  Runs  on  Slack"  2.  Channel:  Salesforce  3.  Posted:   Jan  26  
+:   https://m.youtube.com/watch?v=rKg5OZNM1aU&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=8&pp=iAQB0gcJCZEKAYcqIYzv 
+1.  Title :   "One  Idea.  27  Days.  Built  with  Slack."  2.  Channel:  Salesforce  3.  Posted:   Jan.  26  
+Elephant  ate  $673  the  dollar  sign  was  a  5  that  had  a  vertical  straight  line  thru  it  to  make  it  seem  like  
+a
+ 
+dollar
+ 
+sign.
+ 
+“5673”??
+ 
+
+===== PAGE 186 =====
+ 
+ https://m.youtube.com/watch?v=8_aIjKi0VLM&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=9&pp=iAQB 
+1.  Title :   "Rewatch  This  Video  to  Win  $1,000,000"  2.  Channel:  MrBeast2  3.  Posted:   Feb.  2  4.  Notes :  This  is  the  SAME  video  as  #3  in  the  Salesforce  QR  link  list.  This  is  the  ONLY  Short.  
+At  the  end  of  the  video  Mr.  Beast  holds  up  a  sign.  If  you  look  at  only  the  capital  letters  you  will  see:  
+"THIS
+ 
+MEANS
+ 
+NOTHING
+ 
+I
+ 
+JUST
+ 
+WANTED
+ 
+TO
+ 
+WASTE
+ 
+YOUR
+ 
+TIME
+ 
+LOL"
+ 
+(lol)
+ 
+https://m.youtube.com/watch?v=vecDOdHnjXE&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=7&pp=iAQB 
+1.  Title :   "How  MrBeast  Manages  High-Risk  Stunts  using  Slack  Huddles"  2.  Channel:  Salesforce  3.  Posted:   Feb.  4  
+ 
+
+
+===== PAGE 187 =====
+(Note:  Captions  are  in  italian,  seems  to  have  been  set  this  way  by  poster)  [Someone  else  please  
+conﬁrm]
+ 
+ 
+ 
+ 
+ 
+https://m.youtube.com/watch?v=06fKka0PXmM&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=5&pp=iAQB 
+1.  Title :   "How  MrBeast  Uses  Slack  to  Solve  Logistical  Problems"  2.  Channel:  Salesforce  3.  Posted:   Feb.  5  
+Video  Start:  Numbers  in  Background  
+Bear:   0:00  
+Timer  Behind  Speaker:  illegible  for  me  
+
+
+===== PAGE 188 =====
+Last  Bear  1:??  
+ https://m.youtube.com/watch?v=rULwcNtyFqw&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=6&pp=iAQB 
+1.  Title :   "How  MrBeast  Manages  Chaos:  The  Slack  Setup  Behind  His  Stunts"  2.  Channel:  Salesforce  3.  Posted:   Feb.  5  
+Chicken  Ranch  
+Chicken  
+Cannon  Bob  
+https://m.youtube.com/watch?v=3FA-SIgLNL4&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=4&pp=iAQB 
+1.  Title :   "Staging  $5M  in  48  Hours:  How  MrBeast  Executes  with  Speed"  2.  Channel:  Salesforce  3.  Posted:   Feb.  6  
+This  videos  has  different  AMOUNTS  OF  MONEY  to  be  counted.  
+Pigs:  Green,  Yellow,  Purple   
+Blocks:  Blue,  Yellow,  Red  
+https://m.youtube.com/watch?v=OBQELGS13XA&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=1&pp=iAQB 
+1.  Title :   "Watch  My  Super  Bowl  Ad  To  Win  $1,000,000! "  2.  Channel:  MrBeast2  3.  Posted:   Feb.  7  4.  Notes :  This  is  the  SAME  video  as  #2  in  the  Salesforce  QR  link  list.  
+https://m.youtube.com/watch?v=lzFTf3qWMQk&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=2&pp=iAQB 
+1.  Title :   "MrBeast’s  Secret  Slack  Communication  System"  2.  Channel:  Salesforce  3.  Posted:   Feb.  7  
+:    
+ 
+ 
+ 
+
+===== PAGE 189 =====
+ https://m.youtube.com/watch?v=Lp9OEfkWfLI&list=PLnobS_RgN7JZAhVg871pjR1varMRLMprh&index=10&pp=iAQB 
+1.  Title :   "Salesforce  Big  Game  Ad:  u/MrBeast's  Vault"  2.  Channel:  Salesforce  3.  Posted:   Feb  8  (Superbowl)  4.  Notes :  This  is  NOTE  THE  SAME  video  as  #1  in  the  Salesforce  QR  link  list!  
+  
+  3x4  grid  -  Each  post  has  a  name  associated  to  the  slack  in  the  thumbnail….could  be  a  3x4  grid  
+of
+ 
+names.
+ 
+“Success
+ 
+is
+ 
+everywhere
+ 
+if
+ 
+you
+ 
+know
+ 
+where
+ 
+to
+ 
+look”.
+ 
+Each
+ 
+thumbnail
+ 
+also
+ 
+has
+ 
+a
+ 
+slack
+ 
+message
+ 
+with
+ 
+a
+ 
+certain
+ 
+number
+ 
+of
+ 
+emojis
+ 
+
+
+===== PAGE 190 =====
+ Grid:  Jimmy  Donaldson   Maddie  Montana  (or  Kara  McCloud)   Mike  Selinker  (or  Beau  Avril)  Andrew  Branca   Karl  Lee      James  Dean   Luis  Madrigal          Ari  Cheren   Tyler  Conklin    Chris  Allen      John  Charles  
+ 
+ 
+    
+KenKen  Board  Traditionally  KenKen  boards  are  solved  very  similarly  to  Sudoku,  you  fill  in  
+each
+ 
+square
+ 
+with
+ 
+a
+ 
+number
+ 
+and
+ 
+numbers
+ 
+can’t
+ 
+repeat
+ 
+columns
+ 
+and
+ 
+rows,
+ 
+as
+ 
+well
+ 
+there
+ 
+is
+ 
+usually
+ 
+a
+ 
+bolded-outlined
+ 
+grouping
+ 
+of
+ 
+cells
+ 
+called
+ 
+a
+ 
+cage,
+ 
+which
+ 
+you
+ 
+use
+ 
+the
+ 
+mathematical
+ 
+operator
+ 
+to
+ 
+solve
+ 
+the
+ 
+equation
+ 
+within.
+ 
+However
+ 
+we
+ 
+notice
+ 
+that
+ 
+this
+ 
+board
+ 
+already
+ 
+has
+ 
+repeating
+ 
+sequences.
+ 
+Column
+ 
+1
+ 
+has
+ 
+repeating
+ 
+1s,
+ 
+and
+ 
+2s.
+ 
+ 
+
+===== PAGE 191 =====
+ 
+
+
+===== PAGE 192 =====
+Numbers  added  in,  Not  in  original  Video.  There  is  a  small  Submarine  on  the  bottom  
+corner
+ 
+of
+ 
+the
+ 
+brief
+ 
+case.
+ 
+(maybe
+ 
+correlated
+ 
+to
+ 
+puzzle
+ 
+4?
+ 
+Thumbnail
+ 
+on
+ 
+video
+ 
+is
+ 
+him
+ 
+in
+ 
+a
+ 
+submarine)
+  From  Team  Omega’s  write-up  (all  credit  goes  to  them):  
+  
+
+
+===== PAGE 193 =====
+SUDOKU
+ 
+
+===== PAGE 194 =====
+SUDOKU  
+ People  ask  Sudoku  from  the  bot  and  get  to  separate  Sudoku  site,  where  everybody  gets  a  different  Sudoku,  generally  with  numbers  roughly  between  100K  and  200K.    Related  to  1 0 ^5  (100,000)  screen.    Also  likely  mentioned  in  the  Hint  #7  
+   BEASTBOT  tip: Euler  number Collection  of  SUDOKUS FILLED: UNFILLED: >  200K  SUDOKU: Interface  around  the  Sudoku Welcome  screen: Verification  screen: Phrase  on  top:   
+
+
+===== PAGE 195 =====
+BEASTBOT  tip:  
+  Could  it  refer  to  the  combinatorics  of  Sudoku?  Some  reference on  Sudoku  variants  counting:   
+  
+Euler  number  
+ New  puzzles  serve  PDFs  of  the  form  271828  which  looks  like  e  (Euler’s  number).    
+  Can  1 0 ^5  mean  replacing  zero  with  e  and  getting  e^5  (which  is  148.413 ).  
+   New  tip  from  the  BeastBot:   
+
+
+===== PAGE 196 =====
+ 
+ 
+Collection  of  SUDOKUS   
+ One  can  also  generate  new  version  of  Sudoku  using  incognito.      
+FILLED:   
+  
+
+
+===== PAGE 197 =====
+ 
+
+
+===== PAGE 198 =====
+   
+UNFILLED:   
+  
+
+
+===== PAGE 199 =====
+ 
+
+
+===== PAGE 200 =====
+ 
+
+
+===== PAGE 201 =====
+   
+>  200K  SUDOKU:   
+ 
+
+
+===== PAGE 202 =====
+    
+Interface  around  the  Sudoku  
+ 
+
+
+===== PAGE 203 =====
+Welcome  screen:   
+ 
+Verification  screen:   
+ 
+
+
+===== PAGE 204 =====
+  YOU  +  HU  seems  underscored,  coincidence?    Could  this  relate  to  the  smoke  bomb  in  the  vault  commercial?  It  had  similar  structure   
+Phrase  on  top:   
+ In  terms  of  numbers  of  letters:  10  +  8  |  7  +  5  +  7  =  18  |  19  =  37  
+
+
+===== PAGE 205 =====
+ 
+    
+
+
+===== PAGE 206 =====
+FINAL  SOLUTION  THEORIES  
+
+===== PAGE 207 =====
+Final  Solution  Theories  
+ Theory  1:  locations  chained  by  the  geo-minutes Assumptions: Assumption  1.  Unifying  nature  of  crossword. Assumption  2.  Titanic  Hoop  is  a  clue  for  the  end-video  circular  base. Assumption  3.  The  base  is  clue  for  clocks  and  specifically  minutes Assumption  4.  Eyjafjallajökull  volcano  is  also  a  key  unifier. Assumption  5.  Volcano  name  is  a  clue  about  the  shape  of  the  final  answer. Assumption  6.  Volcano  coordinates  is  clue  about  geographic  minutes  for  unification Main  hypothesis: Other  supporting  ideas: Can  it  be  guessed  without  all  50  locations? Potential  issues:   
+Theory  1:  locations  chained  by  the  geo-minutes  
+ 
+ 
+Assumptions:   
+Assumption  1.  Unifying  nature  of  crossword.    
+
+
+===== PAGE 208 =====
+Crossword contains  key  to  being  a  unifying  puzzle  for  all  locations.  Supported  by  hints:
+  
+Assumption  2.  Titanic  Hoop  is  a  clue  for  the  end-video  circular  base.    Titanic  Hoop  from  the  mini-crossword may  mean  giant  metallic  “hoop”  base  in  the  end  of  the  commercial,  (with  potential  references  to  ship  and  Titan  moon  of  Saturn  likely  being  
+misdirections)
+  
+   
+Assumption  3.  The  base  is  clue  for  clocks  and  specifically  minutes   It  is  eerily  similar  to  the  clock  -  12  golden  columns  and  what's  even  more  surprising,  exactly  60  
+markings
+ 
+at
+ 
+perimeter
+ 
+that
+ 
+can
+ 
+refer
+ 
+to
+ 
+minutes.
+ 
+We
+ 
+also
+ 
+have
+ 
+a
+ 
+lot
+ 
+of
+ 
+mentions
+ 
+in
+ 
+the
+ 
+videos
+ 
+of
+ 
+time
+ 
+and
+ 
+minutes.
+ 
+  
+
+
+===== PAGE 209 =====
+  
+Assumption  4.  Eyjafjallajökull  volcano  is  also  a  key  unifier.    Not  only  Titanic  Hoop  from  crossword  matters  but  likely  also  their  weird  Icelandic  Eyjafjallajökull  volcano  for  unification  of  locations,  which  was  crossword  solution.    
+Assumption  5.  Volcano  name  is  a  clue  about  the  shape  of  the  final  answer.    This  weird  volcano  may  point  that  the  final  solution  will  also  look  like  gibberish  combining  
+random
+ 
+letters,
+ 
+with
+ 
+this
+ 
+theory
+ 
+being
+ 
+that
+ 
+its
+ 
+first
+ 
+letters
+ 
+of
+ 
+locations,
+ 
+especially
+ 
+as
+ 
+the
+ 
+solution
+ 
+limit
+ 
+is
+ 
+50
+ 
+letters.
+ 
+ 
+  
+Assumption  6.  Volcano  coordinates  is  clue  about  geographic  minutes  for  
+unification
+ 
+  It  has  a  rare  coincidence  of  having  its  center  at  exact  minutes  for  latitude  and  longitude,  as  if  
+being
+ 
+the
+ 
+pinnacle
+ 
+where
+ 
+the
+ 
+journey
+ 
+starts
+ 
+and
+ 
+ends.
+ 
+
+
+===== PAGE 210 =====
+ 
+ 
+Main  hypothesis:   
+ In  final  list  of  locations  all  of  them  will  be  connected  by  geographic  minutes  (for  example  
+latitude
+ 
+to
+ 
+longitude
+ 
+in
+ 
+the
+ 
+way
+ 
+Maybelle
+ 
+glass
+ 
+temples
+ 
+were
+ 
+connected)
+ 
+    For  instance,  after  volcano  in  this  theory  comes  Arles  with  the  same  minutes  (37)  as  
+Eyjafjallajökull
+ 
+(the
+ 
+one
+ 
+from
+ 
+lasers
+ 
+on
+ 
+the
+ 
+door)
+ 
+and
+ 
+could
+ 
+be
+ 
+the
+ 
+first
+ 
+step
+ 
+after
+ 
+volcano.
+ 
+  
+
+
+===== PAGE 211 =====
+   The  answer  by  theory  will  be  exactly  50  location  first  letters  and  ending  at  the  same  
+volcano
+ 
+where
+ 
+it
+ 
+all
+ 
+started,
+ 
+without
+ 
+volcano
+ 
+counting
+ 
+to
+ 
+that
+ 
+chain
+ 
+   
+Other  supporting  ideas:   
+●  We  have  exactly  50  location  puzzles  without  a  volcano,  the  same  as  a  limit  for  the  
+submission
+ ●  We  have  a  lot  of  references  to  clocks  and  minutes  as  mentioned  above,  including  the  
+magazine
+ 
+of
+ 
+Marc
+ 
+Benioff
+ 
+mentioning
+ 
+timeLESS
+ 
+quality
+ 
+under
+ 
+the
+ 
+watch,
+ 
+which
+ 
+can
+ 
+clue
+ 
+for
+ 
+time
+ 
+words
+ 
+but
+ 
+used
+ 
+not
+ 
+in
+ 
+the
+ 
+time
+ 
+manner
+ 
+(which
+ 
+are
+ 
+geographical
+ 
+minutes)
+ ●  We  have  a  lot  of  references  to  chains  or  connections  in  the  video  (Maybelle  jewellery,  
+this
+ 
+constant
+ 
+towing
+ 
+outside
+ 
+which
+ 
+can
+ 
+refer
+ 
+to
+ 
+chains
+ 
+too).
+ 
+ ●  Recently  released  beast.travel also  plays  on  this  topic  of  travelling  around  locations  in  some  way.   ●  Solution  that  led  to  Titanic  Hoop  was  connected  with  soups,  which  can  also  point  to  the  
+mixing
+ 
+of
+ 
+everything
+ 
+together
+ 
+for
+ 
+the
+ 
+final
+ 
+answer.
+ 
+ ●  Another  clue  that  looked  like  a  metaphor  of  this  unifying  chaining  was  belt  that  lead  to  
+Lima,
+ 
+Peru
+ 
+and
+ 
+it
+ 
+also
+ 
+has
+ 
+same
+ 
+minutes
+ 
+in
+ 
+coordinates.
+ 
+ 
+
+
+===== PAGE 212 =====
+ 
+  
+ 
+Can  it  be  guessed  without  all  50  locations?   
+ Potentially  yes,  by  guessing  intermediate  connections  as  we  know  the  rule  of  connections  and  
+know
+ 
+that
+ 
+locations
+ 
+on
+ 
+the
+ 
+path
+ 
+should
+ 
+be
+ 
+at
+ 
+least
+ 
+somewhat
+ 
+significant.
+ 
+  
+Potential  issues:   
+ The  problem  is  that  big  locations  can  span  multiple  geo-minutes ,  but  if  this  theory  is  true  most  
+likely
+ 
+“official”
+ 
+centralized
+ 
+coordinates
+ 
+which
+ 
+are
+ 
+used
+ 
+by
+ 
+geo-systems
+ 
+should
+ 
+be
+ 
+applied.
+ 
+  Here  is  the  site  where  one  can  test  “official”  coordinates  for  the  place:  https://www.latlong.net/      I  JUST  FOUND  THIS.  (I  honestly  don’t  know  if  it’s  right  but  still…)  
+
+
+===== PAGE 213 =====
+   
+
+
+===== PAGE 214 =====
+Crossword  (SOLVED)  
+
+===== PAGE 215 =====
+SOLVED:  Eyjafjallajokull,  Iceland  
+  Circled  letters  on  the  solved  crossword  lead  to  Eyjafjallajokull,  Icelandic  volcano  with  a  weird  name.    
+   SOLVED:  Eyjafjallajokull,  Iceland Crossword  links Full  Solution: Titanic  Hoop Archived  notes   
+Crossword  links  
+  Link  to  crossword  (it  was  updated  in  several  stages  and  mentioned  in  hints):  https://lonesharkgames.com/wp-content/uploads/2026/02/Million-Dollar-Crossword.pdf   
+
+
+===== PAGE 216 =====
+
+
+===== PAGE 217 =====
+  
+Full  Solution:   
+  
+
+
+===== PAGE 218 =====
+   
+Titanic  Hoop  
+ From  the  mini  cross-word  below  we  also  get  Titanic  Hoop  idea  where  we  collected  the  
+various
+ 
+forms
+ 
+of
+ 
+soups
+ 
+mentioned
+ 
+throughout
+ 
+the
+ 
+crossword.
+ 
+ 
+
+
+===== PAGE 219 =====
+  Titanic  may  refer  to:   ●  Titanic  ship.  ●  Titan,  moon  of  Saturn.   ●  Titanium  atomic  element  ( 22 ).   
+Archived  notes  
+  NINETY  PERCENT  SOLVED  -  Location  and  keyword  found  
+ 
+Xia
+ 
+(bottom
+ 
+right)
+ 
+should
+ 
+be
+ 
+lia
+ 
+This
+ 
+gives
+ 
+circled
+ 
+letters
+ 
+lajlajjolkulye
+ 
+ Which  is  two  letters  away  (the  two  missing  circles)  from   
+eyjafjallajokull
+ 
+ 
+
+
+===== PAGE 220 =====
+The  theme  is  souperbowl  sunday,  and  aligning  the  11  soups  into  the  bottom  right  boxes  
+gives
+  
+   The  word  is  Titanic  Hoop   The  Twitter  account  or  41°43′57″  N,  49°56′49″  W?    Bottom  portion  of  the  crossword  that’s  linked  in  Hint  #2  and  on  the  lonesharkgames  website.   
+
+
+===== PAGE 221 =====
+    BeastForce (interactive  crossword  site  by  solvers)   
+ Mike  drops  this  puzzle  in  this  clip…  
+
+
+===== PAGE 222 =====
+    Saw  this  on  discord…not  sure  if  it  correct  
+
+
+===== PAGE 223 =====
+  These  words  match  going  across  but  they  don’t  seem  to  make  much  sense  going  up/down  (not  
+sure
+ 
+if
+ 
+it
+ 
+needs
+ 
+to)
+ Longest  word  down  the  Middle  forms  MELANESIANS  ->  https://www.britannica.com/place/Melanesia  I  know  Mr.  Beast  Did  some  work  there  recently  for  Beast  Games  in  the  Fiji  area.  
+ 
+ 
+Any
+ 
+one
+ 
+have
+ 
+a
+ 
+new
+ 
+crossword
+ 
+update?
+ 
+  https://docs.google.com/spreadsheets/d/11GSod0YHOOC9BeyIMn3-law6i03CyvPyyZe8_uXK4KY/ 
+
+
+===== PAGE 224 =====
+edit?gid= 177618068#gid=177618068  
+    
+
+
+===== PAGE 225 =====
+Celebrity  Puzzles(SOLVED)  
+
+===== PAGE 226 =====
+Hints  are  being  revealed  in  reels  with  creators  from  this  poster.  
+  In  the  bank  video,  the  best  customers  are  celebrities  and  youtubers.   Airrack( SOLVED ):  Algiers,  Algeria  Sketch( SOLVED ):  Tampa  Bay,  Florida,  US  Jimmy  Fallon( SOLVED ):  Wichita,  Kansas,  US  Quackity( SOLVED ):Tierra  Del  Fuego,  Argentina  HaleyyBaylee( SOLVED ):  DeKalb,  Illinois,  US  Jim  and  Monika( SOLVED ):  Montreal,  Canada  Chris  Hemsworth( SOLVED ):  Cairns,  Queensland,  Australia  Jack  Mckenna( SOLVED ):  Divo,  Ivory  Coast  Pierson( SOLVED ):  Copenhagen,  Denmark  Botez  sisters( SOLVED ):  Buffalo,  New  York,  US   Most  likely  connector  for  them  to  other  puzzles  is  golden  gift  box  Airrack’s  Video  (SOLVED:  Algiers,  Algeria) Jim  &  Monikas  gift  from  Mr  Beast  (SOLVED:  Montreal,  Canada) Jimmy  Fallon  Clip:  SOLVED Jack.P.Mckenna  Clip:  SOLVED PIERSON  VIDEO:  SOLVED Quackity  Video:  SOLVED 
+ 
+
+
+===== PAGE 227 =====
+HaleyyBaylee  Video:  SOLVED SKETCH  Video:  SOLVED Chris  Hemsworth  Video:  SOLVED   
+Airrack’s  Video (SOLVED:  Algiers,  Algeria)    
+Pictures  from  top  to  bottom  on  the  first  column,  the  text  in  the  photos  are  1,  5,  2/6,  6/8  
+and
+ 
+the
+ 
+second
+ 
+column
+ 
+from
+ 
+top
+ 
+to
+ 
+bottom
+ 
+is
+ 
+2,
+ 
+5/14,
+ 
+and
+ 
+1/5.
+ 
+There’s
+ 
+also
+ 
+a
+ 
+little
+ 
+picture
+ 
+of
+ 
+Airrack
+ 
+in
+ 
+each
+ 
+picture,
+ 
+not
+ 
+sure
+ 
+if
+ 
+that’s
+ 
+intentional
+ 
+or
+ 
+something
+ 
+he
+ 
+did
+ 
+since
+ 
+he’s
+ 
+known
+ 
+for
+ 
+trying
+ 
+to
+ 
+hide
+ 
+in
+ 
+other
+ 
+content
+ 
+creator’s
+ 
+videos
+ 
+or
+ 
+streams.
+ 
+Here’s
+ 
+the
+ 
+ 
+
+===== PAGE 228 =====
+screenshot:
+  Since  this  gift  was  sent  to  Airrack,  Eric  being  his  real  name,  each  picture  
+corresponds
+ 
+to
+ 
+a
+ 
+word
+ 
+or
+ 
+phrase
+ 
+that
+ 
+contains
+ 
+the
+ 
+letters
+ 
+E-R-I-C
+ 
+in
+ 
+that
+ 
+exact
+ 
+order.
+ 
+Eric
+ 
+is
+ 
+known
+ 
+for
+ 
+hiding
+ 
+in
+ 
+other
+ 
+youtubers
+ 
+videos
+ 
+and
+ 
+houses,
+ 
+this
+ 
+hint
+ 
+plus
+ 
+the
+ 
+tiny
+ 
+"Airrack's"
+ 
+hiding
+ 
+in
+ 
+each
+ 
+photo
+ 
+tell
+ 
+us
+ 
+this
+ 
+will
+ 
+be
+ 
+our
+ 
+key.
+  
+ 
+
+
+===== PAGE 229 =====
+Picture  1:  Ann e  ric e  (Author  of  Blood  Communion  the  middle  book  of  the  
+second
+ 
+row)
+ Picture  2:  Cl eric  (Class  from  Pathfinder  RPG)  Picture  3:  George  Fred eric  (who  painted  the  painting)  Picture  4:  Am eric an  cheeseburger  Picture  5:  Cent er  ic e  (in  hockey)  Picture  6:  Richi e  Ric h  (Comic  from  the  1950s)  Picture  7:  Dallas  Mav eric ks  (Featured  team  in  the  photo,  iconic  Blue/Green  
+team
+ 
+colors)
+  Using  the  letter  indexes  (For  example,  "1/5”  means  take  the  1st  and  5th  
+letter):
+ Pic  1  -  A  Pic  2  -  L  Pic  3  -  G  Pic  4  -  I ,  E  Pic  5  -  E ,  R  Pic  6  -  R ,  I  Pic  7  -  S ,  A   Using  ALG  +  the  first  column  IERS  :  Algiers  Using  ALG  +  the  second  column  ERIA:  Algeria  
+ 
+Kudos
+ 
+to
+ 
+@The
+ 
+Knick
+ 
+Knack
+ 
+for
+ 
+most
+ 
+of
+ 
+the
+ 
+solution
+  Confirmation  from  beastbot:   
+  
+ 
+ 
+
+
+===== PAGE 230 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 231 =====
+-Jim  &  Monikas  gift  from  Mr  Beast (SOLVED:  Montreal,  Canada)  
+    MONTREAL,  CANADA   The  words  which  appear  when  you  imagine  how  word  edges  will  collide  when  the  
+couple
+ 
+hugs
+  
+ 
+
+
+===== PAGE 232 =====
+  Kudos  to  @Sarah  for  the  solution       MY  BEASTBOT  SAYS,  “A  crisscross  cares  about  where  words  cross  each  other”  
+ 
+
+
+===== PAGE 233 =====
+Jimmy  Fallon  Clip:  SOLVED  
+ By  extracting  the  puzzle  pieces  and  physically  laying  them  out  noting  the  edges  /tabs/  blanks,  
+we
+ 
+can
+ 
+solve
+ 
+the
+ 
+puzzle.
+  J  I  M  M  
+Y  S  B  I  
+R  T  H  P  
+L  A  C  E   The  solution  Jimmy’s  Birthplace  could  be  either    Wichita,  Kansas,  Mr.  Beasts(Jimmy)  birthplace  or    Bay  Ridge,  Brooklyn,  New  York,  Jimmy  Fallon’s  birthplace.          
+ 
+
+
+===== PAGE 234 =====
+Jack.P.Mckenna  Clip:  SOLVED  
+ Deck  #1  
+ 
+ 
+ Deck  #2  
+ 
+
+
+===== PAGE 235 =====
+ 
+  First  out  of  order  card  9  of  Clubs  -  CITY  Second  9  of  Diamonds  -  NAME  Third  2  of  Hearts  -  FOUND  Fourth  5  of  Hearts  -  WITHIN  Fifth  Queen  of  Hearts  -  THE  Sixth  3  of  Clubs  -  OFFICIAL  Seventh  2  of  Diamonds  -  TITLE  Eighth  Ace  of  Spades  -  OF  Ninth  6  of  Hearts  -  THIS  Tenth  7  of  Hearts  -  PLACE   *CITY  NAME  FOUND  WITHIN  THE  OFFICIAL  TITLE  OF  THIS  PLACE*   Converting  the  missing  cards  to  the  indices  in  a  52  Card  deck  gives  us  these  values  
+  9♣  9♦  2♥  5♥  Q♥  3♣  2♦  A♠  6♥  7♥  9  22  41  44  51  3  15  27  45  46   
+ 
+ 
+ 
+   
+ I     V    O   R    Y     C    O     A    S     T   Putting  this  through  a  A1Z26  Cipher  gives  us  IVORY  COAST,  might  be  a  
+city
+ 
+within
+ 
+the
+ 
+Ivory
+ 
+Coast?(Has
+ 
+Mr
+ 
+Beast
+ 
+done
+ 
+work
+ 
+in
+ 
+the
+ 
+Ivory
+ 
+Coast?)
+ 
+ 
+
+
+===== PAGE 236 =====
+ Per  ai:  The  main  cities  associated  with  the   Ivory  Coast  (Côte  d'Ivoire)  are  its  dual  capitals:  Yamoussoukro  and  Abidjan.   Leading  theory:  The  official  name  of  the  Ivory  Coast  is  Côte  d'Ivoire,  there’s  a  city  
+called
+ 
+Divo
+ 
+in
+ 
+the
+ 
+Ivory
+ 
+Coast,
+ 
+and
+ 
+it’s
+ 
+found
+ 
+within
+ 
+its
+ 
+title
+ 
+literally.
+ 
+    
+PIERSON  VIDEO:  SOLVED  
+In  this  video  Pierson  receives  a  blender  from  Mr.  Beast  with  a  recipe  booklet  with  
+seemingly
+ 
+random
+ 
+foods
+ 
+to
+ 
+“add”
+ 
+to
+ 
+the
+ 
+blender.
+  
+ 
+ 
+
+
+===== PAGE 237 =====
+   Food  combo  Row  1  Plum  +  Mustard  Row  2  Molasses  +  Meatballs  Row  3  Oatmeal  +  Falafel  Row  4  Yakisoba  +  Dried  Coconut  
+Row  5  Cheesecake  +  Franks  Row  6  Cilantro  +  Tahini   
+Row  7  
+Rambutan  (Super  Tree)  +  Goulash  Row  8  Salmon  Caviar  +  Rotini  Pasta  
+Row  9  Tiramisu  +  Sherbet  Row  10  Apricot  +  Anchovies  
+Row  11  Herring  +  Ravioli   
+ The  pattern  is:  take  the  end  of  the  first  item  and  the  start  of  the  second,  combine  
+letters
+ 
+from
+ 
+that
+ 
+middle
+ 
+region,
+ 
+and
+ 
+add
+ 
+1
+ 
+more
+ 
+letter
+ 
+to
+ 
+get
+ 
+a
+ 
+new
+ 
+food.
+ 
+  1.  um  +  mus,  Hummus  2.  ses  +  me,  sesAme  3.  al  +  fala,  alfalFa  4.  ba  +  co,  bacoN  5.  ke  +  fr,  kefIr  6.  tro  +  t,  troUt  7.  an  +  go,  Mango  8.  ar  +  rot,  Carrot  
+ 
+
+
+===== PAGE 238 =====
+9.  su  +  sh,  sushI  10.   ricot  +  a,  ricotTa  11.   g  +  rav,  gravY   Add  the  new  letters  together  into  a  new  string:   HAFNIUM  CITY   Hafnium  city  is  the  latin  word  for  COPENHAGEN,  DENMARK,  thus  our  puzzle  is  
+solved.
+ 
+      
+Quackity  Video:  SOLVED  
+ Original  Sword  
+  
+ 
+
+
+===== PAGE 239 =====
+  E   L  N           
+O   M  B  R        
+E   D  E  L  A      
+  R  C  H  I  P      
+    I  E  L  A  G      
+    O  C  O  N  E    
+     L  C  A  N  A  
+      L   B  E  A  
+        G  L  E   EL  NOMBRE  DEL  ARCHIPIELAGO  CON  EL  CANAL  BEAGLE   THE  NAME  OF  THE  ARCHIPELAGO  WITH  THE  BEAGLE  CHANNEL   
+  Tierra  del  Fuego  is  split  between  two  countries,  Chile  on  the  west  and  Argentina  on  the  
+east.
+ 
+The
+ 
+sword
+ 
+direction
+ 
+likely
+ 
+indicates
+ 
+which
+ 
+country
+ 
+(right
+ 
+for
+ 
+east
+ 
+and
+ 
+left
+ 
+for
+ 
+west,
+ 
+making
+ 
+the
+ 
+country
+ 
+Argentina
+  Answer  is:  TIERRA  DEL  FUEGO,  ARGENTINA  
+ 
+
+
+===== PAGE 240 =====
+        
+HaleyyBaylee  Video:  SOLVED  
+ Assuming  the  rings  correlate  to  gemstones  we  can  assign  each  stone  a  birthmonth  and  
+get
+ 
+more
+ 
+information
+ 
+that
+ 
+way.
+   Color  Gemstone  Month  No.  A1Z26  
+Clear  Diamond  April  4  D  
+Green  Emerald  May  5  E  
+Orange  Citrine  November  11  K  
+Red  Garnet/Ruby  January/July  1/7  A/G  
+Blue  Aquamarine  or  Turquoise  
+March  or  December  
+3/12  C/L  
+Violet  Amethyst  February  2  B  
+Indigo  Sapphire  September  9  I  
+Blue  Aquamarine  or  Turquoise  
+March  or  December  
+3/12  C/L  
+ 
+ 
+
+
+===== PAGE 241 =====
+After  filling  out  the  table  we  can  see  that  the  final  decoding  of  the  transcribed  numbers  
+associated
+ 
+with
+ 
+the
+ 
+gemstones
+ 
+birthmonths
+ 
+comes
+ 
+out
+ 
+to
+ 
+DEKALB,
+ 
+IL
+ 
+or
+ 
+DEKALB,
+ 
+ILLINOIS
+.
+          
+SKETCH  Video:  SOLVED  
+In  a  livestream  Sketch  received  the  gift  from  Mr  Beast,  he  opened  it  and  tried  solving  
+the
+ 
+puzzle
+ 
+live.
+ 
+He
+ 
+received
+ 
+a
+ 
+collection
+ 
+of
+ 
+football
+ 
+cards
+ 
+with
+ 
+a
+ 
+card
+ 
+titled
+ 
+THE
+ 
+ANGRY
+ 
+LAIR
+.
+ 
+ 
+ 
+
+
+===== PAGE 242 =====
+  Our  first  clue  is  The  Angry  Lair,  in  other  words  The  Mad  Den  or  Madden ,  this  clue  
+points
+ 
+us
+ 
+in
+ 
+the
+ 
+direction
+ 
+of
+ 
+Madden.
+ 
+ Each  player  has  shown  up  in  Madden  99,  the  list  and  respective  year  are  found  below  
+ 
+
+
+===== PAGE 243 =====
+ Tony  Gonzalez  -  2002  Stephon  Gilmore  -   2021  Michael  Strahan  -  2003  Brian  Urlacher  -  2008  Antonio  Brown  2019  Richard  Sherman  -  2015  Demarcus  Ware  -  2019  Mike  Vanderjagt  -  2005   Truncating  the  20  in  the  year  and  translating  the  last  two  digits  into  an  A1Z26  Cipher  
+gives
+ 
+us
+ 
+the
+ 
+solution
+ 
+to
+ 
+our
+ 
+puzzle
+ 
+if
+ 
+organized
+ 
+in
+ 
+the
+ 
+same
+ 
+manner
+ 
+the
+ 
+cards
+ 
+are
+ 
+displayed
+   
+B  U  C  H   S  O  M  E   This  clearly  gives  us  our  answer,  BUCS  HOME,  as       TAMPA  BAY,  FLORIDA    How  does  this  relate  to  Jimmy  Fallon?  I  was  creating  a  Puzzle  Card  in  Slackbot  
+and
+ 
+said,
+ 
+“Next
+ 
+up
+ 
+is
+ 
+Sketch’s
+ 
+Video”
+ 
+then
+ 
+Beastbot
+ 
+said,
+ 
+“Yes,
+ 
+this
+ 
+is
+ 
+a
+ 
+puzzle.
+ 
+You
+ 
+found
+ 
+another
+ 
+puzzle
+ 
+about
+ 
+Jimmy
+ 
+Fallon.”
+ 
+It
+ 
+may
+ 
+just
+ 
+be
+ 
+glitching
+ 
+but
+ 
+wanted
+ 
+to
+ 
+mention
+ 
+it
+ 
+here!
+         
+Chris  Hemsworth  Video:  SOLVED   
+ 
+
+===== PAGE 244 =====
+  
+ 
+
+
+===== PAGE 245 =====
+    
+ 
+
+
+===== PAGE 246 =====
+Botez  Sisters:  SOLVED  In  a  stream  the  botez  sisters  opened  their  gift  from  Mr  beast  which  gave  a  
+table
+ 
+of
+ 
+chess
+ 
+pieces
+ 
+equal
+ 
+to
+ 
+letters
+ 
+in
+ 
+the
+ 
+alphabet
+ 
+and
+ 
+a
+ 
+chess
+ 
+match
+ 
+to
+ 
+use
+ 
+the
+ 
+board
+ 
+on.
+ 
+  Answer:  BUFFALO,  NEW  YORK  
+ 
+
+
+===== PAGE 247 =====
+Quotes
+ 
+ 
+
+===== PAGE 248 =====
+VC  (Voice  Chat/Voice  Channel  from  Discord  quotes,  I’ll  provide  links  if  I  can  get  them  from  
+Discord
+ 
+ones.
+  Lone  Shark  Games  confirmed  their  involvement  in  helping  design  puzzles  for  the  event,  
+(Known)
+ “0:00:24.355,1193:02:47.295  i  keep  running  into  these  strange  time  stamps.  they  must  be  
+errors”
+ 
+ Closed  captioning  error  code:  
+  
+Apparently
+ 
+a
+ 
+repeat
+ 
+thing
+ 
+on
+ 
+youtubes
+ 
+end,
+ 
+or
+ 
+this
+ 
+was
+ 
+planned
+ 
+way
+ 
+way
+ 
+in
+ 
+advance
+ 
+and
+ 
+I
+ 
+am
+ 
+going
+ 
+to
+ 
+become
+ 
+the
+ 
+Joker
+ 
+because
+ 
+it
+ 
+appears
+ 
+also
+ 
+here:
+ 
+ 
+  
+ 
+
+
+===== PAGE 249 =====
+ “I  translated  the  braille  to  "You  are  not  alone"  "we  are  here"  “  
+  
+"Few  thing  lead  to  Palo  Alto"    "The  answer  has  13  letters."  -Youtube  acc   "Earplug"  -VC  “The  max  characters  able  to  be  put  into  the  answer  box  is  50.”  -VC  (tested  and  correct)  “Liars”  (Unknown  correlation)  “There  are  20  possible  answers  to  input  at  once,  once  someone  inputs  more  than  20,  their  least  
+recent
+ 
+answer
+ 
+will
+ 
+be
+ 
+overridden
+ 
+upon
+ 
+inputting
+ 
+a
+ 
+new
+ 
+answer.”
+ “It’s  actually  30  guesses.”  (UNTESTED/  Ongoing  dispute)  “Blue  Sky”   Possible  phone  number  of  ARG  337-317-5853  “heard  some  beeping  that  was  clearly  morse  code”  -  BEAST  ARG  DOC   “THE  SCREENS  MAY  CORRELATE  TO  EACH  PUZZLE”  In  the  “First  to  ﬁnd  1MIL  video,  there  may  be  correlation  of  the  sequence  of  puzzles  introduced  to  
+answers
+ 
+needed
+ 
+to
+ 
+ﬁnd
+ 
+the
+ 
+end
+ 
+answer.
+  Call  #214-191-215  (FIND  WHERE  THE  LAST  NUMBER  GOES)  it's  the  years  ago  post  date  of  the  playlist  videos  from  top  to  bottom,  it  gives  a  message  after  saying  
+"dial
+ 
+611
+ 
+for
+ 
+customer
+ 
+support"
+ 
+of
+ 
+"nv
+ 
+4
+ 
+0
+ 
+3
+ 
+tn
+ 
+51"
+ nv=  nevada  403  is  the  status  code  for  the  word  forbidden  and  51  means  areas  51  
+ 
+
+
+===== PAGE 250 =====
+Youtube  Acct(FAKE)?  
+ 
+
+===== PAGE 251 =====
+Link  (most  likely  fake  despite  using  name  which  was  used  for  puzzles  in  other  platforms)  https://www.youtube.com/@BeastForce67  It’s  only  account  post(POSSIBLY  FAKE)://    1.  THE  FIRST  SENTENCE  IS  A  LIE.  2.  THERE  IS  NOTHING  HIDDEN  HERE.  3.  EVERY  VOWEL  YOU  SEE  IS  A  TRAP.  4.  CONSONANTS  ARE  SAFE  TO  TRUST.  5.  IGNORE  ALL  RULES  WRITTEN  IN  LOWERCASE.  6.  ONLY  UPPERCASE  MATTERS.  7.  THE  ANSWER  HAS  EXACTLY  13  LETTERS  AND  NO  SPACES.  8.  IT  APPEARS  IN  FULL  EXACTLY  ONCE  BUT  SCRAMBLED  ACROSS  THREE  LINES.  9.  LINE  1  CONTAINS  4  OF  THEM.  10.  LINE  3  CONTAINS  5  OF  THEM.  11.  LINE  5  CONTAINS  THE  REMAINING  4.  12.  EVERY  OTHER  CHARACTER  IS  NOISE.  13.  START  COUNTING  FROM  THE  BOTTOM.  14.  THE  REAL  MESSAGE  IS  THE  ONLY  ONE  THAT  WAS  NEVER  MENTIONED.  15.  CONGRATULATIONS  YOU  ALREADY  FAILED.  16.  NOW  TRY  AGAIN.  17.  WATCH  CAREFULLY  THE  VICTORY  PHRASE  IS  SPELLED  BACKWARDS  
+SOMEWHERE.
+ 18.  NO  IT  ISN'T.  19.  YES  IT  IS.  20.  NO   5  Vowels  start  each  line.  Answer  is  DETERMINATION   1.  Filtering:  Ignored  all  lowercase  text  and  focused  on  uppercase  consonants  and  vowels,  as  the  prompt  stated  "ONLY  
+UPPERCASE
+ 
+MATTERS."
+ 2.  Line  Identification:  Counted  sentences  from  the  bottom  as  instructed  ("START  COUNTING  FROM  THE  BOTTOM").  1.  Line  1  (Bottom):  "NO  IT  ISN'T.  YES  IT  IS.  NO."  2.  Line  3  (from  Bottom):  "CONGRATULATIONS  YOU  ALREADY  FAILED.  NOW  TRY  AGAIN."  3.  Line  5  (from  Bottom):  "START  COUNTING  FROM  THE  BOTTOM."  Letter  Extraction:
+ 4.  From  Line  1,  I  extracted  4  letters:  T,  I,  O,  N.  5.  From  Line  3,  I  extracted  5  letters:  D,  E,  T,  E,  R.  6.  From  Line  5,  I  extracted  4  letters:  M,  I,  N,  A.  3.  Message  Formation:  Combining  these  13  letters  (4  +  5  +  4)  and  unscrambling  them  reveals  the  word  DETERMINATION.  4.  Verification:  The  word  has  exactly  13  letters,  no  spaces,  was  never  mentioned  in  the  text,  and  its  components  appear  
+exactly
+ 
+once
+ 
+in
+ 
+the
+ 
+specified
+ 
+lines
+ 
+(given
+ 
+the
+ 
+constraints
+ 
+of
+ 
+the
+ 
+other
+ 
+letters)
+ 
+ 
+ 
+
+===== PAGE 252 =====
+Playlist  Puzzles  (SOLVED)  
+ 
+
+===== PAGE 253 =====
+Answer:  EVERY  CHALLENGE  LEADS  
+TOWARD
+ 
+LOCATION
+ 
+NAME
+ 
+SOMEWHERE
+ 
+AROUND
+ 
+WORLD
+ 
+ List  of  all  the  puzzle  clues  in  organized  format  (thanks  to  @KolbsKon):  https://drive.google.com/drive/folders/107jb12rf6tgCc4cp_n9qSJcfavyHPO80   
+1.  Puzzle  1:  EVERY(CONFIRMED)  2.  Puzzle  2:  CHALLENGE  (CONFIRMED)  3.  Puzzle  3:  LEADS   (CONFIRMED)  4.  Puzzle  4:  TOWARDS  [A]   (UNCONFIRMED)  5.  Puzzle  5:  LOCATION  (CONFIRMED)   6.  Puzzle  6:  NAME  (CONFIRMED)  7.  Puzzle  7:  SOMEWHERE  (CONFIRMED)  8.  Puzzle  8:  AROUND  [THE]   (CONFIRMED)   
+9.
+ 
+Puzzle
+ 
+9:
+ 
+WORLD
+ 
+(CONFIRMED)
+ 
+ 
+Secret  inside  playlist  start:   
+  It  not  only  leads  to  playlist,  but  also  encodes  Maputo,  Mozambique  with  first  letters  
+ 
+Links  to  puzzle  videos:   
+PUZZLE  1:// https://www.youtube.com/watch?v=mwKJfNYwvm8  PUZZLE  2:// https://www.youtube.com/watch?v=VGvj6bj4Sog  PUZZLE  3:// https://www.youtube.com/watch?v=cV2gBU6hKfY  PUZZLE  4:// https://www.youtube.com/watch?v=Xj0Jtjg3lHQ  
+ 
+
+
+===== PAGE 254 =====
+PUZZLE  5:// https://www.youtube.com/watch?v=e-If_d_bzfI  PUZZLE  6:// https://www.youtube.com/watch?v=U_LlX4t0A9I  PUZZLE  7:// https://youtu.be/lOKASgtr6kU?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 PUZZLE  8:// https://youtu.be/NDsO1LT_0lw?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 PUZZLE  9:// https://youtu.be/yXWw0_UfSFg?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 
+ 
+
+===== PAGE 255 =====
+Puzzle  1  (SOLVED)  
+ 
+
+===== PAGE 256 =====
+Puzzle  1  -  I  Built  100  Wells  In  Africa://   Video  Link:  https://youtu.be/mwKJfNYwvm8?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://www.pinterest.com/beastforce67/puzzles/?invite_code=ff5d58c40977434c890c1c70e230568b&sender=1133359199884273254  
+ 
+ 
+
+
+===== PAGE 257 =====
+  
+ 
+ 
+
+
+===== PAGE 258 =====
+   these  words  into  “Every”  somehow.  It  is  a  book  code  cipher.  The  number  of  water  droplets  in  the  
+word
+ 
+indicates
+ 
+which
+ 
+letter
+ 
+of
+ 
+the
+ 
+word
+ 
+to
+ 
+pick
+ 
+(ie.
+ 
+if
+ 
+there
+ 
+are
+ 
+2
+ 
+water
+ 
+droplets,
+ 
+you
+ 
+take
+ 
+the
+ 
+second
+ 
+letter
+ 
+in
+ 
+the
+ 
+word
+ 
+that
+ 
+they
+ 
+are
+ 
+in.)
+ 
+Doing
+ 
+so
+ 
+in
+ 
+order
+ 
+spells
+ 
+out
+ 
+“answer
+ 
+is
+ 
+every”.
+ Unless  someone  has  an  explanation?   Has  anyone  pointed  out  the  URL  and  file  string  yet?  URL:  1133359062492769835  FILE:  703d337b3ef64b1e0c604d4aacf8ebe9  Hex  doesn't  seem  to  go  anywhere...   
+ 
+
+===== PAGE 259 =====
+Puzzle  2  (SOLVED)  
+ 
+
+===== PAGE 260 =====
+Puzzle  2  Changing  the  Lives  of  600  Strangers   Video  Link:  https://youtu.be/VGvj6bj4Sog?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://www.reddit.com/user/BeastForce67/comments/1qxxmdn/puzzle/ 
+  A  L  I  |  F  E  N  |  H  G  C  C  E  H  |  A  I  G  |  N  L  F  G  I  N  |  H  C  L  |  E  F  A  ------|-------|------  G  N  A  |  L  E  I  |  C  H  F  I  H  L  |  C  F  A  |  G  E  N  F  C  E  |  G  N  H  |  I  A  L  ------|-------|------  H  F  C  |  N  A  G  |  L  I  E  N  G  F  |  I  L  E  |  A  C  H  E  A  G  |  H  C  F  |  F  N  I    A  L  F  C  H  N  E  G  I  
+C  G  H  F  I  E  N  L  A  
+E  I  N  A  G  L  H  F  C   
+G  N  L  H  E  I  C  A  F  
+ 
+
+
+===== PAGE 261 =====
+I  H  C  L  F  A  G  E  N   
+F  A  E  G  N  C  I  H  L  
+H  F  A  N  C  G  L  I  E  
+N  E  G  I  L  F  A  C  H  
+L  C  I  E  A  H  F  N  G    Solve  is  pretty  straight  forward.  You  have  a  key  with  CHANGE  and  LIFE ,  from  there  you  solve  
+like
+ 
+a
+ 
+standard
+ 
+sudoku,
+ 
+no
+ 
+repeating
+ 
+letters
+ 
+in
+ 
+the
+ 
+9
+ 
+smaller
+ 
+squares
+ 
+and
+ 
+the
+ 
+rows
+ 
+and
+ 
+columns.
+ 
+From
+ 
+there
+ 
+we
+ 
+can
+ 
+see
+ 
+a
+ 
+word
+ 
+CHALLENGE
+ 
+appear
+ 
+zigzag
+ 
+between
+ 
+the
+ 
+third
+ 
+and
+ 
+fourth
+ 
+columns.
+ 
+ 
+
+===== PAGE 262 =====
+Puzzle  3  (SOLVED)  
+ 
+
+===== PAGE 263 =====
+Puzzle  3  -  I  Cleaned  The  World’s  Dirtiest  Beach  #TeamSeas://  Video  Link:  https://youtu.be/cV2gBU6hKfY?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7  Puzzle  Link:  https://imgur.com/gallery/puzzle-mD2eHYD 
+  
+ 
+
+
+===== PAGE 264 =====
+AABBCCCDDFFFGGGGIIKKKKLLMNNPRRSSSTTWWY   Before  cleanup:  Action,  1982–1986  &  2008–2009  →  KNIGHT  RIDER  ->  Dithering  Animated,  2002–2007  →  KIM  POSSIBLE  ->  Mobilises  Animated,  2021–2024  →  WHAT  IF...?  ->  Haft  Anthology,  2019–2021  →  MODERN  LOVE  ->  Overdone  Automotive,  1977–2001  &  2002–2022  →  TOP  GEAR  ->Opera  Children’s,  1992–1996  →  ASTRO  FARM  ->  Mortars  Comedy,  1965–1970  →  GET  SMART  ->  Matter  Comedy,  1965–1971  →  GREEN  ACRES  ->  Screener  Comedy,  1984–1992  &  2023–2025  →  NIGHT  COURT  ->  Outright  Comedy,  1995–1998  →   FATHER  TED  ->  Hearted  Comedy,  2000–2006  →  YES,  DEAR  ->  Erase  Crime  drama,  2003–2004  →   KAREN  SISCO  ->  Scenario  Espionage,  2007–2013  →  BURN  NOTICE  ->  Neurotic  Game  show,  2005–2020  →  CASH  CAB  ->  Abash  Mystery,  2019–2022  →  RUSSIAN  DOLL  ->  Allusions  Reality,  2010–present  →  SISTER  WIVES  ->  Resistive  Reality,  2024–present  →  BEAST  GAMES  ->  Team  Seas  Soap,  1979–1993  →  KNOTS  LANDING  ->  Standing  on  Superhero,  2017–2018  →  IRON  FIST  ->  Intros   After  cleanup:  Axe's  handle  →  HAFT  =  What  If  Failing  to  make  a  decision,  or  adding  noise  to  data  →  DITHERING  =Knight  Rider  Short  cannons  →   MORTARS  =  Astro  Farm  Hypothetical  sequence  of  events  or  an  RPG  mission  →  SCENARIO  =Karen  Sisco  Make  embarrassed  →  ABASH  =  Cash  Cab  Paranoid,  say  →  NEUROTIC  =  Burn  Notice  Anatomical  adjective  that  can  follow  "half"  or  "broken"  →  HEARTED  =  Father  Ted  Using  to  make  oneself  taller,  perhaps  (2  wds.)  →   STANDING  ON  =  Knots  Landing  Advance  copy  of  a  movie  →  SCREENER  =  Green  Acres  Hosts'  spiels  when  bringing  out  guests  →  INTROS  =  Iron  Fist  Anything  that  takes  up  space  →  MATTER  =  Get  Smart  Web  browser  or  theatrical  performance  →  OPERA  =  Top  Gear  Indirect  literary  references  →  ALLUSIONS  =  Russian  Doll  Like  a  touchscreen  that  detects  pressure  →  RESISTIVE  =  Sister  Wives  Complete  and  unqualified  →   OUTRIGHT  =  Night  Court  Remove  all  traces  of  →  ERASE  =  Yes,  Dear  Jimmy  and  Mark's  ocean  charity  →  TEAMSEAS  =  Beast  Games  Burnt  or  hackneyed  →   OVERDONE  =  Modern  Love  Assembles,  as  British  soldiers  →   =MOBILISES  =  Kim  Possible   
+ 
+
+===== PAGE 265 =====
+ALTERNATIVELY://   Action,  1982–1986  &  2008–2009  →  KNIGHT  RIDER  Animated,  2002–2007  →  KIM  POSSIBLE  Anthology,  2019–2021  →  MODERN  LOVE  Automotive,  1977–2001  &  2002–2022  →  TOP  GEAR  Comedy,  1965–1971  →  GREEN  ACRES  Comedy,  1984–1992  &  2023–2025  →  NIGHT  COURT  Espionage,  2007–2013  →  BURN  NOTICE  Game  show,  2005–2020  →  CASH  CAB  Soap,  1979–1993  →  KNOTS  LANDING  Superhero,  2017–2018  →  IRON  FIST   Axe's  handle  →  HAFT  Failing  to  make  a  decision,  or  adding  noise  to  data  →  DITHERING  Hypothetical  sequence  of  events  or  an  RPG  mission  →  SCENARIO  Make  embarrassed  →  ABASH  Paranoid,  say  →  NEUROTIC  Anatomical  adjective  that  can  follow  "half"  or  "broken"  →  HEARTED  Advance  copy  of  a  movie  →  SCREENER  Anything  that  takes  up  space  →  MATTER  Web  browser  or  theatrical  performance  →  OPERA  Indirect  literary  references  →  ALLUSIONS  Like  a  touchscreen  that  detects  pressure  →  RESISTIVE  Remove  all  traces  of  →  ERASE  Jimmy  and  Mark's  ocean  charity  →  TEAMSEAS   --------  AT  (3,4)  ER  (10,7)  MF  (9,6)  OR  (10,3)  CH  (5,4)  IE  (8,10)  FR  (1,6)  OL  (3,6)  ES  (4,10)  OR  (3,2)  ME  (5,2)  TA  (1,6)  LS  (10,3)  WI  (7,8)  TH  (10,4)  SY  (3,1)  
+ 
+
+===== PAGE 266 =====
+MB  (8,1)  OL  (2,7)  PB  (4,9)   If  you  index  on  the  original  word,  it  should  spell  out  “a  term  for  chief  roles  or  metals  with  symbol  
+Pb."
+ 
+This
+ 
+indicates
+ 
+the
+ 
+word
+ 
+“leads”
+ 
+for
+ 
+the
+ 
+answer.
+ 
+ 
+
+===== PAGE 267 =====
+Puzzle  4  (SOLVED)  
+ 
+
+===== PAGE 268 =====
+Puzzle  4  -  $1  vs  $500,000  Experiences://   Video  Link:  https://youtu.be/Xj0Jtjg3lHQ?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://imageshack.com/user/BeastForce67 
+  9ErN78U5uxbnR2WTkd6S.png  
+ 
+
+
+===== PAGE 269 =====
+Is  the  first  word  "GANNSAIRN"  or  "GLEECBURY"?   $1  -  0:35  -  Unclear  where  he  is,  but  says  "I  wanted  to  ride  the  camels  in  Egypt  but  they  are  way  
+more
+ 
+than
+ 
+a
+ 
+dollar
+ 
+so
+ 
+I
+ 
+am
+ 
+going
+ 
+to
+ 
+throw
+ 
+the
+ 
+pyramids
+ 
+up
+ 
+in
+ 
+post".
+ 
+Also
+ 
+looks
+ 
+like
+ 
+Saudi
+ 
+Arabia
+ $10k  -  1:02  -  3,000  ft  in  the  sky,  can  maybe  geoguess  location?  Company  is  called  CuliAir  and  
+is
+ 
+based
+ 
+in
+ 
+the
+ 
+Netherlands.
+ 
+but
+ 
+the
+ 
+screenshot
+ 
+is
+ 
+not
+ 
+in
+ 
+the
+ 
+netherlands
+ $50k  -  2:09  -  atlantic  ocean?  submarine  called  Sub  Fun  Cinco  $50k  -  3:19  -  african  safari  -  east  coast  of  africa  $250k  -  4:39  -  Zero-G  plane  -  shows  east  cost  of  US  $500k  -  6:53  -  dubai,  Atlantis  (hotel  in  The  Palm,  Dubai),  Dubai  autodrome,  ETIHAD  arena,  burj  
+khalifa
+  Could  mean  nothing  but  this  particular  puzzle  uses  rainbow  colors  ROYGBIV  for  the  words  R  BO  RB  I  RY  V  GI  V  O  Y  V  GI  BO  Y  each  color  has  three  words   Decoded  locations://  Glencairn  Wascany  (very  likely  Wascana  –  Wascana  Centre,  Regina,  Canada)  Ottawa  Westagia  (appears  to  be  West  Agra  /  Agra,  India)  Camden  Leipziger  (Leipzig,  Germany)  McCall  (Idaho,  USA)  Florida  Cabo  San  Lucas  Killarney  (Ireland)  Colfax  Jasper  (Alberta,  Canada)  Tower  Court  Rocky  Crest  
+ 
+
+===== PAGE 270 =====
+Marinaglen  McGilligan  Annapolis  Colchester  Aspen  Rhodes  Edinburgh   
+ 
+
+===== PAGE 271 =====
+  
+ 
+
+
+===== PAGE 272 =====
+  
+
+
+===== PAGE 273 =====
+ OBSERVATION://  The  visible  colored  text  is  overlaid  by  a  cut-out  of  other  letters  that  all  name  places.  3  of  each  color  (triangulate  for  Red,  blue,  purple,  pink,  yellow,  orange,  green)90   
+ 
+
+===== PAGE 274 =====
+Puzzle  5  (SOLVED)  
+ 
+
+===== PAGE 275 =====
+Puzzle  5  -  POKEMON  GO  STEREOTYPES!://   Video  Link:  https://youtu.be/e-If_d_bzfI?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://photobucket.com/share/753ba093-2a25-4fd1-a061-5d199c5bda49 
+   Yea  just  fact  checked,  947  should  be  brambleghost  and  961  should  be  wugtrio  So  correct  combo  is  OC  SS  ON  AT  I  UT  OL  L  IO  IN  ON  NI  TI  SLO  TIO  CA  SL  OU   
+ 
+
+
+===== PAGE 276 =====
+142  →  Aerodactyl  200  →  Misdreavus  261  →  Poochyena  343  →  Baltoy  439  →  Mime  Jr.  696  →  Tyrunt  803  →  Poipole  947  →  Brambleghost  961  →  Wugtrio  1006  →  Iron  Valiant  138  →  Omanyte  148  →  Dragonair  175  →  Togepi  266  →  Silcoon  276  →  Taillow  441  →  Chatot  791  →  Solgaleo  852  →  Clobbopus  
+ 
+ 
+Grid
+ 
+is
+ 
+22x18.
+ 
+(Maybe
+ 
+we
+ 
+need
+ 
+to
+ 
+surround
+ 
+this
+ 
+man
+ 
+with
+ 
+the
+ 
+blocks
+ 
+to
+ 
+(cage
+ 
+him).
+ 
+And
+ 
+then
+ 
+the
+ 
+letters
+ 
+will
+ 
+make
+ 
+sense,
+ 
+Only
+ 
+ones
+ 
+that
+ 
+fit
+ 
+exactly
+ 
+are
+ 
+those
+ 
+4
+ 
+pokemons
+ 
+(
+ 
+SLLONOU)
+ 
+   Not  quite.  The  blue  letters  are  the  intersection  points.  If  you  organize  them  so  that  the  
+intersection
+ 
+points
+ 
+align
+ 
+and
+ 
+they
+ 
+surround
+ 
+the
+ 
+man,
+ 
+the
+ 
+blue
+ 
+letters
+ 
+spell
+ 
+out
+ 
+“solution
+ 
+is
+ 
+location”.
+  Refernce:  milliondollarpuzzlewiki  Clue  006  (by  Dr.  Hyperfocus)  
+ 
+
+===== PAGE 277 =====
+ 
+ 
+
+
+===== PAGE 278 =====
+Puzzle  6  (SOLVED)  
+ 
+
+===== PAGE 279 =====
+Puzzle  6  -  $10,000  Every  Day  You  Survive  In  The  Wilderness://   Video  Link:  https://youtu.be/U_LlX4t0A9I?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://medium.com/@beastforce67/puzzle-1a6600218fd0 
+`   Column  clues  (left  to  right  along  the  bottom)  [1,  3,  1,  3,  1,  4,  1,  3,  3,  2,  3,  3,  3,  1,  3]   Row  clues  (top  to  bottom  along  the  right)  [4,  3,  1,  3,  3,  1,  3,  1,  1,  3,  1,  3,  3,  2,  3]   TREE  LOCATIONS  (format:  Row,  Column)  Row  1:  (1,3)  Row  2:  (2,1),  (2,6),  (2,7),  (2,13),  (2,15)  
+Row
+ 
+3:
+ 
+(3,5),
+ 
+(3,10),
+ 
+(3,11)
+ 
+Row
+ 
+4:
+ 
+(4,3),
+ 
+(4,15)
+ 
+Row
+ 
+5:
+ 
+(5,6),
+ 
+(5,8),
+ 
+(5,13)
+ 
+Row
+ 
+6:
+ 
+(6,2)
+ 
+Row
+ 
+7:
+ 
+(7,11)
+ 
+←
+ 
+corrected
+ 
+Row
+ 
+8:
+ 
+(8,2),
+ 
+(8,8),
+ 
+(8,15)
+ 
+←
+ 
+corrected
+ 
+Row
+ 
+9:
+ 
+(no
+ 
+trees)
+ 
+Row
+ 
+10:
+ 
+(10,4),
+ 
+(10,7),
+ 
+(10,10),
+ 
+(10,13)
+ 
+Row
+ 
+11:
+ 
+(11,9),
+ 
+(11,15)
+ 
+Row
+ 
+12:
+ 
+(12,5)
+ 
+Row
+ 
+13:
+ 
+(13,2),
+ 
+(13,3),
+ 
+(13,9),
+ 
+(13,10),
+ 
+(13,14)
+ 
+Row
+ 
+14:
+ 
+(14,6),
+ 
+(14,13)
+ 
+Row
+ 
+15:
+ 
+(15,3),
+ 
+(15,12)
+  t=  tree  H=  tent   1     3     1     3     1     4     1     3     3     2     3     3     3     1     3  H     4     t     H     .     H     9     .     .     .     .     .     2     .     H     4  t     5     6     .     3     t     t     H     .     H     1     H     t     7     t     3  8     .     4     5     t     H     6     .     8     t     t     5     6     .     8     1  .     1     t     H     7     7     .     8     .     7     H     .     H     5     t     3  .     H     2     .     3     t     9     t     H     .     .     2     t     4     H     3  4     t     7     .     .     H     .     6     .     .     1     .     3     .     .     1  .     2     .     .     .     .     .     H     .     2     t     H     .     .     H     3  
+ 
+
+
+===== PAGE 280 =====
+3     t     H     .     .     .     6     t     2     .     3     .     .     3     t     1  .     4     .     1     .     .     7     4     .     H     .     .     2     .     5     1  .     .     2     t     H     5     t     H     1     t     9     H     t     4     3     3  .     .     .     3     8     .     6     7     t     2     .     .     6     H     t     1  .     H     1     7     t     H     .     .     H     5     .     .     .     6     7     3  8     t     t     H     6     9     .     2     t     t     H     .     H     t     1     3  .     6     7     .     2     t     H     .     H     6     .     1     t     3     .     2  .     H     t     2     .     3     .     .     .     .     H     t     H     .     .     3   28163991396974584816488545934914554   Pre  tent:  A   B   C   D   E   F   G   H   I   J   K   L   M   N   O   1  |   2   4   🌳   8   .   1   9   .   .   .   .   .   2   .   6   2  |   🌳   5   6   .   3   🌳   🌳   3   .   9   1   9   🌳   7   🌳   3  |   8   .   4   5   🌳   1   6   .   8   🌳   🌳   5   6   .   8   4  |   .   1   🌳   3   7   7   .   8   .   7   9   .   6   5   🌳   5  |   .   9   2   .   3   🌳   9   🌳   7   .   .   2   🌳   4   4   6  |   4   🌳   7   .   .   5   .   6   .   .   1   .   3   .   .   7  |   .   2   .   .   .   .   .   8   .   2   🌳   4   .   .   8   8  |   3   🌳   1   .   .   .   6   🌳   2   .   3   .   .   3   🌳   9  |   .   4   .   1   .   .   7   4   .   6   .   .   2   .   5  10  |   .   .   2   🌳   4   5   🌳   8   1   🌳   9   8   🌳   4   3  11  |   .   .   .   3   8   .   6   7   🌳   2   .   .   6   5   🌳  12  |   .   4   1   7   🌳   5   .   .   9   5   .   .   .   6   7  13  |   8   🌳   🌳   3   6   9   .   2   🌳   🌳   4   .   9   🌳   1  14  |   .   6   7   .   2   🌳   1   .   4   6   .   1   🌳   3   .  15  |   .   5   🌳   2   .   3   .   .   .   .   5   🌳   4   .   .  After  tents:  A   B   C   D   E   F   G   H   I   J   K   L   M   N   O   1  |   ⛺   4   🌳   ⛺   .   ⛺   9   .   .   .   .   .   2   .   ⛺   2  |   🌳   5   6   .   3   🌳   🌳   ⛺   .   ⛺   1   ⛺   🌳   7   🌳   3  |   8   .   4   5   🌳   ⛺   6   .   8   🌳   🌳   5   6   .   8   4  |   .   1   🌳   ⛺   7   7   .   8   .   7   ⛺   .   ⛺   5   🌳   5  |   .   ⛺   2   .   3   🌳   9   🌳   ⛺   .   .   2   🌳   4   ⛺   6  |   4   🌳   7   .   .   ⛺   .   6   .   .   1   .   3   .   .   7  |   .   2   .   .   .   .   .   ⛺   .   2   🌳   ⛺   .   .   ⛺   8  |   3   🌳   ⛺   .   .   .   6   🌳   2   .   3   .   .   3   🌳   9  |   .   4   .   1   .   .   7   4   .   ⛺   .   .   2   .   5  10  |   .   .   2   🌳   ⛺   5   🌳   ⛺   1   🌳   9   ⛺   🌳   4   3  11  |   .   .   .   3   8   .   6   7   🌳   2   .   .   6   ⛺   🌳  12  |   .   ⛺   1   7   🌳   ⛺   .   .   ⛺   5   .   .   .   6   7  13  |   8   🌳   🌳   ⛺   6   9   .   2   🌳   🌳   ⛺   .   ⛺   🌳   1  14  |   .   6   7   .   2   🌳   ⛺   .   ⛺   6   .   1   🌳   3   .  
+ 
+
+===== PAGE 281 =====
+15  |   .   ⛺   🌳   2   .   3   .   .   .   .   ⛺   🌳   ⛺   .   .   I  think  I  got  pretty  far  into  solving  this  one,  it  was  actually  a  Tents  &  Trees  logic  puzzle.  The  way  
+it
+ 
+works
+ 
+is:
+ 
+you’ve
+ 
+got
+ 
+a
+ 
+15
+ 
+by
+ 
+15
+ 
+grid,
+ 
+a
+ 
+bunch
+ 
+of
+ 
+trees
+ 
+already
+ 
+placed,
+ 
+and
+ 
+then
+ 
+numbers
+ 
+on
+ 
+the
+ 
+edges
+ 
+that
+ 
+tell
+ 
+you
+ 
+how
+ 
+many
+ 
+tents
+ 
+belong
+ 
+in
+ 
+each
+ 
+row
+ 
+and
+ 
+column.
+ 
+The
+ 
+rule
+ 
+is
+ 
+every
+ 
+tree
+ 
+needs
+ 
+a
+ 
+tent
+ 
+next
+ 
+to
+ 
+it,
+ 
+tents
+ 
+can’t
+ 
+touch
+ 
+each
+ 
+other,
+ 
+and
+ 
+the
+ 
+row
+ 
+and
+ 
+column
+ 
+totals
+ 
+have
+ 
+to
+ 
+match
+ 
+those
+ 
+edge
+ 
+numbers.
+  Once  you  have  the  final  tent  locations,  you  use  them  like  a  stencil   For  each  row,  you  look  at  the  faint  digits  only  under  the  tent  squares,  add  them  up,  and  then  
+convert
+ 
+that
+ 
+sum
+ 
+into
+ 
+a
+ 
+letter
+ 
+with
+ 
+A=1,
+ 
+B=2,
+ 
+…
+ 
+Z=26.
+  When  you  do  that  row  by  row,  it  literally  spells  out:   QUARTET  AFTER  PEN  And  if  you  do  the  same  thing  by  columns,  it  spells:   BRAND  LAST  OR  USER   
+Could
+ 
+be
+ 
+NAME
+ 
+-
+ 
+a
+ 
+quartet
+ 
+that
+ 
+goes
+ 
+after
+ 
+pen
+ 
+name,
+ 
+brand
+ 
+name,
+ 
+user
+ 
+name,
+ 
+last
+ 
+name
+ RUQD   
+ 
+
+===== PAGE 282 =====
+Puzzle  7  (SOLVED)  
+ 
+
+===== PAGE 283 =====
+Puzzle  7  -  I  Adopted  100  Dogs!://   Video  Link:  https://youtu.be/lOKASgtr6kU?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://pixelfed.social/BeastForce67 
+  I  answered  each  question  (Q1=1,  Q2=10,  ...)  and  mapped  them  to  a  letter  by  following  Q1  as  
+the
+ 
+top
+ 
+ellipse
+ 
+and
+ 
+going
+ 
+clockwise,
+ 
+not
+ 
+sure
+ 
+if
+ 
+I
+ 
+should
+ 
+map
+ 
+it
+ 
+another
+ 
+way
+ 
+or
+ 
+if
+ 
+I
+ 
+did
+ 
+something
+ 
+wrong.
+  p  b  j  f  w  i  b  g  v  r   u  v  u  c  z  b  h  j  h  f   u  l  o  n  b  y  y  o  x  b   x  x  h  u  j  g  w  t  e  u   q  h  u  m  u  v  l  h  k  u   w  t  w  v  q  l  r  e  i  t   b  a  e  u  r  n  r  d  m  w   
+ 
+
+
+===== PAGE 284 =====
+j  x  h  u  l  e  u  r  s  a   d  q  h  u  d  r  w  n  h  l   a  e  o  g  d  x  x  d  l  w   1  up  2  bone  3  spots  4  collar  5  tail  0  does  not  have    02040  02345  10300  10005  12300  10345  02345  00045  00345  10045   12340  00345  12340  12000  10340  02345  12045  10300  12045  10005   12340  12345  10305  10040  02345  02045  02045  10305  00305  02345   00305  00305  12045  12340  10300  00340  12300  00045  12305  12340   12005  12045  12340  02340  12340  00345  12345  12045  02300  12340   12300  00045  12300  00345  12005  12345  10045  12305  12300  00045   02345  02305  12305  12340  10045  10040  10045  12040  02305  12300   10300  00305  12045  12340  12345  12305  12340  10045  02005  02305   12040  12005  12045  12340  12040  10045  12300  10040  12045  12345   02305  12305  10305  00340  12040  00305  00305  12040  12345  12300   I'm  thinking  it  could  be:  "Just  a  hundred  exquisitely  fuzzy  puppies  can  be  viewed  like  an  ADVLRBA  number  from  a  
+Spielberg
+ 
+movie
+ 
+or
+ 
+a
+ 
+film
+ 
+by
+ 
+Coppola"
+ And  then  replace  the  7/8  letter  gibberish  after  a(n)  with  a  word  that  fits  "ordinal"  works  pretty  well  and  it  fits  the  letter  count,  but  there  is  no  way  I  can  find  to  go  from  
+ADVLRBA
+ 
+->
+ 
+ORDINAL
+ 
+without
+ 
+guessing
+ 
+based
+ 
+on
+ 
+the
+ 
+context
+ Not  sure  if  that  means  "ORDINAL"  is  the  answer,  or  what  the  final  result  we're  looking  for  should  
+be
+  I  like  "one"  as  the  answer  especially  because  the  spotted  dogs  look  like  dalmations  like  you  
+said.
+ 
+It
+ 
+is
+ 
+weird
+ 
+because
+ 
+one
+ 
+is
+ 
+not
+ 
+an
+ 
+adverb,
+ 
+but
+ 
+this
+ 
+makes
+ 
+the
+ 
+most
+ 
+sense
+ 
+to
+ 
+me
+ I  believe  puzzle  4  also  has  a  one  word  answer  so  this  tracks  with  each  puzzle  having  a  one  
+word
+ 
+solution
+ 
+that
+ 
+needs
+ 
+to
+ 
+be
+ 
+strung
+ 
+together
+ 
+to
+ 
+form
+ 
+a
+ 
+clue
+ The  letter  L  was  wrong  initially,  it  was  fixed  to  be  the  word  “adverb”.  Coppola  made  a  film  called  
+“Somewhere”
+ 
+and
+ 
+it
+ 
+fits
+ 
+the
+ 
+other
+ 
+2
+ 
+criteria,
+ 
+so
+ 
+the
+ 
+answer
+ 
+is
+ 
+“somewhere".
+ 
+ 
+
+===== PAGE 285 =====
+Puzzle  8  (SOLVED)  
+ 
+
+===== PAGE 286 =====
+Puzzle  8  -  I  Spent  100  Hours  Inside  The  Pyramids!://   Video  Link:  https://youtu.be/NDsO1LT_0lw?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://imgpile.com/u/beastforce67 
+  66  squares,  43  questions   Possible  solution:  E,  ER,  ERA,  RACE,  LECAR,  ECLAIR,  CALIBER,  BRACIOLE,  CABRIOLET,  ORBICULATE,  CIRCLEABOUT  
+ 
+There's
+ 
+a
+ 
+clear
+ 
+correlation
+ 
+between
+ 
+clues
+ 
+up
+ 
+and
+ 
+down
+ 
+here,
+ 
+with
+ 
+shared
+ 
+letters
+ 
+being
+ 
+consistent
+ 
+down
+ 
+the
+ 
+column,
+ 
+clearly
+ 
+indicating
+ 
+that
+ 
+the
+ 
+shared
+ 
+letters
+ 
+or
+ 
+potentially
+ 
+the
+ 
+“not”
+ 
+shared
+ 
+letters
+ 
+are
+ 
+what
+ 
+go
+ 
+in
+ 
+the
+ 
+pyramid.
+  
+ 
+
+
+===== PAGE 287 =====
+Solutions  for  the  left  side:  
+?
+ 
+?
+ 
+?
+ 
+Calibre/Caliber
+ 
+(the
+ 
+spelling
+ 
+not
+ 
+mattering
+ 
+is
+ 
+significant)
+ 
+Low-Carb
+ 
+?
+ 
+?
+ 
+Duration
+ 
+?
+ 
+Ear
+ 
+Eclair
+ 
+Eon
+ 
+ER
+ 
+?
+ 
+In
+ 
+Utero
+ 
+Inundate
+ 
+?
+ 
+Le
+ 
+Car
+ 
+No
+ 
+Note
+ 
+?
+ 
+ 
+For
+ 
+the
+ 
+Right
+ 
+Side:
+ 
+OI
+ 
+Option
+ 
+Orbicular
+ 
+Orient
+ 
+Out
+ 
+for
+ 
+a
+ 
+spin
+ 
+Outliners
+ 
+Pinto
+ 
+Portion
+ 
+Proton
+ 
+RA
+ 
+Race
+ 
+Rad
+ 
+Rat
+ 
+Poison
+ 
+Resolution
+ 
+Revolutions
+ 
+Rotunda
+ 
+Ruts
+ 
+?
+ 
+Ink
+ 
+Theres
+ 
+like
+ 
+3
+ 
+sisters
+ 
+here
+ 
+ 
+
+===== PAGE 288 =====
+Labor  Union  
+?
+  O  —  Vowel  that’s  not  U  NO  —  Word  symbolized  by  a  crossed  red  ring  EON  —  Length  of  time  something  happens  NOTE  —  Sixteenth,  e.g.  TONER  —  Copier  liquid  ORIENT  —  Give  a  direction,  as  by  a  compass  or  an  HR  seminar  INUTERO  -  Follow-up  to  Nevermind  (2  wds.)  ROUTINES  —  Boring  sequences  OUTLINERS  —  Word  processors  that  create  text  files  with  tree  structures  RESOLUTION  —  You  make  this  on  New  Year’s  REVOLUTIONS  —  Events  that  transform  governments  
+ 
+ 
+I
+ 
+-vowel
+ 
+OI
+ 
+-
+ 
+vandals
+ 
+song
+ 
+“____
+ 
+to
+ 
+the
+ 
+world!”
+ 
+ION
+ 
+-
+ 
+manga
+ 
+series
+ 
+by
+ 
+arina
+ 
+tanemura
+ 
+TONI
+ 
+-
+ 
+Braxton
+ 
+Family
+ 
+singer
+ 
+PINTO
+ 
+-
+ 
+horse
+ 
+or
+ 
+bean
+ 
+type
+ 
+ 
+OPTION
+ 
+-
+ 
+choice
+ 
+among
+ 
+several
+ PORTION  -  amount  served  at  a  meal’  POSITRON  -  electric  charge  of  +1  RATPOISON  -  pest  control  STAINPROOF  OUTFORASPIN    A  RA  OAR  DORA  ADORN  [AROUND]  ROTUNDA  DURATION  TURNONADIME   
+ 
+
+===== PAGE 289 =====
+Puzzle  9  (SOLVED)  
+ 
+
+===== PAGE 290 =====
+Puzzle  9  -  Anything  You  Can  Fit  In  The  Circle  I’ll  Pay  For://   Video  Link:  https://youtu.be/yXWw0_UfSFg?list=PLj-VLkYRjRxm5HVGFVpPP5W7jkvvzd1q7 Puzzle  Link:  https://500px.com/p/beastforce67?view=photos 
+  Also  I  think  this  one  is  ZIPCHAIR,  its  a  gaming  chair  company    The  letters  ZIPCHAIRSQUORUMSFLAMINGOPUSHCONVEXOFWEHIRPLED  form  exactly  3  
+groups
+ 
+of
+ 
+3
+ 
+words:
+ -zip,  chairs,  quorums  -flamingo,  push,  convex  -of,  we,  hirpled   It  seems  to  be  linked  with  What3Words  addresses  (a  geolocating  system  that  uses  3-word  
+combinations
+ 
+for
+ 
+every
+ 
+3m
+ 
+square
+ 
+on
+ 
+Earth).
+  So  it  gives  something  like:  ///zip.chairs.quorums  ///flamingo.push.convex  ///of.we.hirpled   I  tried  to  search  for  them  on  the  website  https://what3words.com/   -///zip.chairs.quorums  doesn't  exist,  but  ///zips.chairs.forums  is  located  "near  Gambo,  
+Newfoundland
+ 
+and
+ 
+Labrador"
+ -///flamingo.push.convex  does'nt  exist,  but  ///flamingo.push.convey  is  located  "near  Glenelg,  
+Highland"
+ 
+ 
+
+
+===== PAGE 291 =====
+-///of.we.hirpleddoesn't  exist  and  nothing  close  to  it  exists  either.  Closest  one  is  
+///soft.when.tripled
+   Since  the  puzzle  features  geodesic  spheres  with  colored  sections,  this  could  be  relevant    NOT  SURE  ABOUT  THIS.  TELL  ME  WHAT  DO  YOU  THINK.   (I'm  working  on  a  flat  version  of  the  sphere  to  make  it  more  visually  appealing)   The  whole  puzzle  is  a  "budget"  game  where  the  position  of  a  letter  determines  its  price  (how  
+many
+ 
+triangles
+ 
+it
+ 
+fills).
+ 
+The
+ 
+sphere
+ 
+have
+ 
+48
+ 
+visible
+ 
+triangles.
+ 
+We
+ 
+have
+ 
+48
+ 
+triangles
+ 
+to
+ 
+fill
+ 
+in
+ 
+total.
+  Here’s  the  logic:   The  Starting  Point:  We  know  I  =  2  (2nd  letter,  blue)  and  A  =  6  (6th  letter,  red).  The  jump  from  2  
+to
+ 
+6
+ 
+suggests
+ 
+a
+ 
+x3
+ 
+multiplier.
+ The  letter  A  is  also  the  3rd  letter  of  the  word  "CHAIRS"  in  the  string.  If  we  apply  the  multiplier  
+3x3
+ 
+we
+ 
+get
+ 
+9.
+ The  9th  letter  of  the  string  is  S.  So,  we  fill  9  triangles  (Green).  The  Chain  Reaction:  Now  take  that  S.  It’s  the  6th  letter  of  "CHAIRS".  Apply  the  multiplier  6x3  
+and
+ 
+you
+ 
+get
+ 
+18.
+ The  18th  letter  is  L.  So,  we  fill  18  triangles  (Light  Blue).  The  Final  Piece:  At  this  point,  we’ve  filled  2  +  6  +  9  +  18  =  35  triangles.  To  reach  the  total  of  48,  
+we
+ 
+need
+ 
+exactly
+ 
+13
+ 
+more.
+ The  13th  letter  in  the  string  is  R.  So,  we  fill  the  last  13  triangles  (Orange).   The  Result:   If  you  take  all  the  letters  we  used  (L,  I,  A,  R,  S),  it  spells  out  "LIARS".    A  few  problems  though:  The  letters  aren't  in  the  right  order  and  we're  only  using  about  half  of  the  full  string  provided  so  It  
+could
+ 
+be
+ 
+a
+ 
+coincidence.
+  What  do  you  guys  think?   UPDATE:  this  is  probably  wrong.  Maybe  doing  it  with  the  whole  sphere  instead  of  just  48  
+triangles
+ 
+could
+ 
+lead
+ 
+to
+ 
+something.
+ 
+  
+ 
+
+===== PAGE 292 =====
+  
+The
+ 
+letters
+ 
+crossed
+ 
+off
+ 
+on
+ 
+the
+ 
+sequence
+ 
+are
+ 
+tied
+ 
+to
+ 
+the
+ 
+triangles
+ 
+in
+ 
+the
+ 
+sphere.
+ 
+The
+ 
+second
+ 
+letter
+ 
+is
+ 
+crossed
+ 
+in
+ 
+Blue
+ 
+(I)
+ 
+and
+ 
+2
+ 
+blue
+ 
+triangles
+ 
+are
+ 
+filled
+ 
+in.
+ 
+Then
+ 
+the
+ 
+6th
+ 
+letter
+ 
+(A)
+ 
+is
+ 
+crossed
+ 
+off
+ 
+in
+ 
+red
+ 
+and
+ 
+then
+ 
+6
+ 
+red
+  
+triangles
+ 
+are
+ 
+filled
+ 
+in.
+ 
+From
+ 
+here
+ 
+we
+ 
+could
+ 
+consider
+ 
+a
+ 
+few
+ 
+interpretations,
+ 
+but
+ 
+one
+ 
+I’ve
+ 
+thought
+ 
+of
+ 
+is
+ 
+potentially
+ 
+vowels,
+ 
+as
+ 
+each
+ 
+crossed
+ 
+letter
+ 
+shown
+ 
+is
+ 
+a
+ 
+vowel.
+ 
+Using
+ 
+this
+ 
+logic
+ 
+here
+ 
+is
+ 
+the
+ 
+sequence
+ 
+of
+ 
+letters/numbers->>>
+ 
+I2,
+ 
+A6,
+ 
+I7,
+ 
+U11,
+ 
+O12,
+ 
+U14,
+ 
+A19,
+ 
+I21,
+ 
+O24,
+ 
+U26,
+ 
+O30,
+ 
+E33,
+ 
+O35,
+ 
+E38,
+ 
+I40,
+ 
+and
+ 
+E44
+ 
+ 
+Also,
+ 
+I
+ 
+believe
+ 
+the
+ 
+goal
+ 
+would
+ 
+be,
+ 
+just
+ 
+as
+ 
+in
+ 
+the
+ 
+video,
+ 
+to
+ 
+“fill”
+ 
+the
+ 
+circle
+ 
+as
+ 
+much
+ 
+as
+ 
+possible.
+ 
+This
+ 
+could
+ 
+mean
+ 
+the
+ 
+sequence
+ 
+of
+ 
+letters+associated
+ 
+numbers
+ 
+that
+ 
+most
+ 
+closely
+ 
+fills
+ 
+the
+ 
+circle
+ 
+as
+ 
+shown
+ 
+(48
+ 
+triangles),
+ 
+or
+ 
+potentially
+ 
+the
+ 
+entire
+ 
+3D
+ 
+sphere
+ 
+the
+ 
+circle
+ 
+is
+ 
+supposed
+ 
+to
+ 
+represent,
+ 
+which
+ 
+I
+ 
+don’t
+ 
+know
+ 
+but
+ 
+will
+ 
+require
+ 
+advanced
+ 
+geometry
+ 
+to
+ 
+solve.
+ 
+ If  it  is  48.  There  are  a  couple  possible  solutions.Otherwise  I  don’t  know  the  number.  But  if  it  is  
+the
+ 
+full
+ 
+sphere
+ 
+it
+ 
+may
+ 
+have
+ 
+fewer.
+ 
+From
+ 
+here
+ 
+I’m
+ 
+not
+ 
+sure
+ 
+what
+ 
+to
+ 
+make
+ 
+of
+ 
+it.
+ 
+It
+ 
+could
+ 
+mean
+ 
+reinterpreting
+ 
+the
+ 
+consonants
+ 
+into
+ 
+a
+ 
+new
+ 
+set
+ 
+of
+ 
+words
+ 
+with
+ 
+the
+ 
+remaining
+ 
+vowels.
+ 
+ 3  numbers  *  (40,  6,  2)   *  (35,  11,  2)  *  (30,  12,  6)  4  numbers  *  (26,  14,  6,  2)  *  (24,  11,  7,  6)  *  (21,  19,  6,  2)  
+ 
+
+
+===== PAGE 293 =====
+*  (21,  14,  11,  2)  5  numbers  *  (19,  14,  7,  6,  2)     One  last  interesting  point.  In  the  commercial  from  last  night,  there  is  a  single  clue  frame  showing   
+_
+ 
+T
+ 
+_
+ 
+_
+ 
+_
+ 
+with
+ 
+the
+ 
+T
+ 
+crossed
+ 
+out
+ 
+just
+ 
+like
+ 
+this
+ 
+clue
+ 
+has
+ 
+crossed
+ 
+out
+ 
+letters.
+ 
+This
+ 
+could
+ 
+be
+ 
+a
+ 
+cypher
+ 
+tied
+ 
+to
+ 
+the
+ 
+sphere/numbers
+ 
+somehow,
+ 
+perhaps
+ 
+yielding
+ 
+a
+ 
+“2”
+ Delete  this  if  im  wrong  but  if  red  represents  the  6  letter  of  the  alphabet  and  blue  represents  the  
+2nd,
+ 
+you
+ 
+get
+ ZBPCHFIRSQUORUMSFLAMINGOPUSHCONVEXOFWEHIRPLED    
+  
+ 
+
+
+===== PAGE 294 =====
+“Finance?”  “Rails?”  Basically,  the  initial  2  show  you  that  you  can  make  triangles  from  smaller  triangles.  This  is,  
+however,
+ 
+not
+ 
+always
+ 
+the
+ 
+case.
+ 
+For
+ 
+example,
+ 
+you
+ 
+can’t
+ 
+make
+ 
+a
+ 
+triangle
+ 
+out
+ 
+of
+ 
+5
+ 
+triangles.
+ 
+Therefore,
+ 
+if
+ 
+you
+ 
+take
+ 
+the
+ 
+letters
+ 
+corresponding
+ 
+to
+ 
+the
+ 
+ones
+ 
+that
+ 
+can’t
+ 
+make
+ 
+triangles
+ 
+(the
+ 
+5th
+ 
+letter
+ 
+for
+ 
+5
+ 
+triangles,
+ 
+etc.)
+ 
+This
+ 
+gives
+ 
+you
+ 
+“homophone
+ 
+for
+ 
+whirled”,
+ 
+which
+ 
+is
+ 
+clearly
+ 
+“world”.
+  
+ 

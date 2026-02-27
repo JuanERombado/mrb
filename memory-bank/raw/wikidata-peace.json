@@ -1,0 +1,24 @@
+﻿{
+  "head" : {
+    "vars" : [ "placeLabel", "countryLabel", "nickname" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "nickname" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "City of Peace and Friendship"
+      },
+      "placeLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tagbilaran"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Philippines"
+      }
+    } ]
+  }
+}

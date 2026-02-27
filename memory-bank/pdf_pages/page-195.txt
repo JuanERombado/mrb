@@ -1,0 +1,7 @@
+BEASTBOT  tip:  
+  Could  it  refer  to  the  combinatorics  of  Sudoku?  Some  reference on  Sudoku  variants  counting:   
+  
+Euler  number  
+ New  puzzles  serve  PDFs  of  the  form  271828  which  looks  like  e  (Euler’s  number).    
+  Can  1 0 ^5  mean  replacing  zero  with  e  and  getting  e^5  (which  is  148.413 ).  
+   New  tip  from  the  BeastBot:   

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MrBeast Million Puzzle - Status Dashboard</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #121d33;
+      --text: #e6eefb;
+      --muted: #9fb0cb;
+      --line: #2a3e61;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --bad: #ef4444;
+      --info: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #0b1220, #08101c);
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+    .hero, .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 1.4rem; }
+    .sub { color: var(--muted); font-size: 0.95rem; }
+    .badges { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: #0f1a30;
+    }
+    .badge.ok { border-color: #1f5b3c; color: #b6f5d2; background: #103123; }
+    .badge.warn { border-color: #6f4e1c; color: #ffdba2; background: #372812; }
+    .badge.bad { border-color: #6b2a2a; color: #ffc2c2; background: #341717; }
+
+    .grid {
+      margin-top: 12px;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .col-12 { grid-column: span 12; }
+    .col-6 { grid-column: span 6; }
+    .col-4 { grid-column: span 4; }
+    @media (max-width: 900px) {
+      .col-6, .col-4 { grid-column: span 12; }
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: #d8e8ff;
+    }
+    .kpi {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin: 2px 0 4px;
+    }
+    .kpi-sub {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.35;
+    }
+    .bar {
+      margin-top: 8px;
+      height: 10px;
+      border-radius: 999px;
+      background: #0d172a;
+      border: 1px solid #223656;
+      overflow: hidden;
+    }
+    .fill { height: 100%; }
+    .ok { background: linear-gradient(90deg, #138a50, #22c55e); }
+    .warn { background: linear-gradient(90deg, #8d5a18, #f59e0b); }
+    .bad { background: linear-gradient(90deg, #8b1f1f, #ef4444); }
+    .info { background: linear-gradient(90deg, #135f91, #38bdf8); }
+
+    ul { margin: 0; padding-left: 18px; }
+    li { margin: 6px 0; line-height: 1.35; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border-bottom: 1px solid #273a5a;
+      padding: 8px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { color: #d6e6ff; }
+    td { color: #dbe7f7; }
+    .mono { font-family: Consolas, "Courier New", monospace; font-size: 0.87rem; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Final Prize Status Dashboard</h1>
+      <div class="sub">Updated: 2026-02-24 (local workspace state)</div>
+      <div class="badges">
+        <span class="badge warn">Overall: Not submission-ready</span>
+        <span class="badge ok">Trips-by-Boat instruction extracted</span>
+        <span class="badge warn">Location operation still unresolved</span>
+        <span class="badge warn">Million Sudoku branch unresolved</span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card col-4">
+        <h2>Trips-by-Boat Rows</h2>
+        <div class="kpi">84 / 91</div>
+        <div class="kpi-sub">Rows with a selected phrase (single/candidate/deduced/confirmed)</div>
+        <div class="bar"><div class="fill info" style="width:92.3%"></div></div>
+        <div class="kpi" style="font-size:1.25rem;margin-top:10px;">41 / 91</div>
+        <div class="kpi-sub">Higher-confidence locked rows (confirmed + deduced)</div>
+        <div class="bar"><div class="fill warn" style="width:45.1%"></div></div>
+      </section>
+
+      <section class="card col-4">
+        <h2>Stage 1 Coverage</h2>
+        <div class="kpi">43 / 51</div>
+        <div class="kpi-sub">Known Stage 1 answer locations</div>
+        <div class="bar"><div class="fill info" style="width:84.3%"></div></div>
+        <div class="kpi-sub" style="margin-top:10px;">
+          Unknown indices: <span class="mono">10, 11, 12, 24, 25, 36, 38, 46</span>
+        </div>
+      </section>
+
+      <section class="card col-4">
+        <h2>Million Sudoku Branch</h2>
+        <div class="kpi">0 / 25</div>
+        <div class="kpi-sub">Sudoku IDs 000001..000025 decoded into isolated detail + subtotal</div>
+        <div class="bar"><div class="fill bad" style="width:0%"></div></div>
+        <div class="kpi-sub" style="margin-top:10px;">
+          New artifact found: <span class="mono">SomeSudoku.txt</span> with 3100 ID+grid records.
+        </div>
+      </section>
+
+      <section class="card col-12">
+        <h2>Frontier Instruction (Known)</h2>
+        <div class="mono">IN JIMMYS VAULT FIRST PART STICKS ROAMY RESULTS IN BETWEEN STAGE ONE ANSWER PAIRS LAST PART HE SHOWED AT START</div>
+        <ul style="margin-top:8px;">
+          <li>This sentence is known; the unresolved part is the exact operation it describes.</li>
+          <li>Hint #15 confirms two remaining unsolved pillars: location-name operation and million-Sudoku operation.</li>
+        </ul>
+      </section>
+
+      <section class="card col-6">
+        <h2>Current Blockers</h2>
+        <table>
+          <thead>
+            <tr><th>Blocker</th><th>Impact</th><th>Needed to clear</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Unresolved boat/car lines</td>
+              <td>Cannot finalize deterministic row-to-letter extraction</td>
+              <td>Resolve lines <span class="mono">6, 8, 16, 28, 32, 37, 57</span></td>
+            </tr>
+            <tr>
+              <td>Stage 1 unknown entries</td>
+              <td>Blocks stable "answer pairs" assembly</td>
+              <td>Resolve indices <span class="mono">10, 11, 12, 24, 25, 36, 38, 46</span></td>
+            </tr>
+            <tr>
+              <td>Roamy/insert operator ambiguity</td>
+              <td>No unique final string from current operator family</td>
+              <td>One extra deterministic rule from hints/evidence</td>
+            </tr>
+            <tr>
+              <td>Sudoku isolation rule unknown</td>
+              <td>Cannot compute Stage 1 Sudoku-derived answer</td>
+              <td>Define per-ID extraction + aggregate total for 000001..000025</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card col-6">
+        <h2>Latest Community Update Factored In</h2>
+        <ul>
+          <li>Processed `C:/Users/jromb/Downloads/The Mr. Beast Files (1).pdf` (19 pages).</li>
+          <li>Deck primarily reinforces Hint #15 Sudoku branch; no new deterministic final-assembly rule.</li>
+          <li>Pulled Dropbox file `SomeSudoku.txt` into local workspace.</li>
+          <li>Structure found: 3100 valid lines, each `<id>\t<81-char grid>`.</li>
+        </ul>
+        <div class="kpi-sub" style="margin-top:10px;">
+          Source refs:
+          <a href="../raw/dropbox-some-sudoku.txt">dropbox-some-sudoku.txt</a>,
+          <a href="hint15-community-latest-assessment.md">hint15-community-latest-assessment.md</a>
+        </div>
+      </section>
+
+      <section class="card col-12">
+        <h2>Are We In Range To Submit A Final Code?</h2>
+        <div class="kpi" style="font-size:1.2rem;">Current call: No (not yet in deterministic range)</div>
+        <ul>
+          <li>No single reproducible pipeline currently outputs a stable final code candidate across known constraints.</li>
+          <li>Best move right now is not blind brute force; it is clearing one blocker in each unsolved branch.</li>
+          <li>If forced to submit now, it would be high-risk speculation, not an evidence-backed solve.</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

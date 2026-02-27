@@ -1,0 +1,1637 @@
+[
+  {
+    "line": 1,
+    "mode": "car",
+    "icon": "RED_CAR",
+    "group_lengths": "5-4",
+    "required_letter": "I",
+    "icon_group": 2,
+    "icon_pos_in_group": 1,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "MOSUL IRAQ",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MOSUL IRAQ",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "mode": "plane",
+    "icon": "GREEN_PLANE",
+    "group_lengths": "9-5-8",
+    "required_letter": "N",
+    "icon_group": 2,
+    "icon_pos_in_group": 1,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "CHARLOTTE NORTH CAROLINA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CHARLOTTE NORTH CAROLINA",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 3,
+    "mode": "plane",
+    "icon": "BLUE_PLANE",
+    "group_lengths": "7-10",
+    "required_letter": "J",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "AMBANJA MADAGASCAR",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "AMBANJA MADAGASCAR",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 4,
+    "mode": "car",
+    "icon": "RED_CAR",
+    "group_lengths": "7-6",
+    "required_letter": "I",
+    "icon_group": 2,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "ARZAMAS RUSSIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ARZAMAS RUSSIA",
+        "source": "stage2.location_strong",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 5,
+    "mode": "car",
+    "icon": "PURPLE_CAR",
+    "group_lengths": "6-7",
+    "required_letter": "M",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "CASPER WYOMING",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CASPER WYOMING",
+        "source": "stage2.location_strong",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 6,
+    "mode": "car",
+    "icon": "PURPLE_CAR",
+    "group_lengths": "7",
+    "required_letter": "M",
+    "icon_group": 1,
+    "icon_pos_in_group": 1,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 7,
+    "mode": "car",
+    "icon": "BLACK_CAR",
+    "group_lengths": "5-5",
+    "required_letter": "Y",
+    "icon_group": 2,
+    "icon_pos_in_group": 5,
+    "line_status": "candidate",
+    "locked_or_selected_phrase": "GENOA ITALY",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "GENOA ITALY",
+        "source": "clue-board",
+        "confidence": "Candidate"
+      }
+    ]
+  },
+  {
+    "line": 8,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "8-8",
+    "required_letter": "S",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 9,
+    "mode": "horse",
+    "icon": "GREEN_HORSE",
+    "group_lengths": "4-6-6",
+    "required_letter": "V",
+    "icon_group": 1,
+    "icon_pos_in_group": 3,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "NOVA RUSSAS BRAZIL",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "NOVA RUSSAS BRAZIL",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 10,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "5-11",
+    "required_letter": "A",
+    "icon_group": 2,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "KABUL AFGHANISTAN",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 11,
+    "mode": "car",
+    "icon": "YELLOW_CAR",
+    "group_lengths": "7-6",
+    "required_letter": "U",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "GIRESUN TURKEY",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "GIRESUN TURKEY",
+        "source": "stage2.location_strong",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 12,
+    "mode": "plane",
+    "icon": "PURPLE_PLANE",
+    "group_lengths": "3-6-2-7-9",
+    "required_letter": "L",
+    "icon_group": 2,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "SAN MIGUEL DE TUCUMAN ARGENTINA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "SAN MIGUEL DE TUCUMAN ARGENTINA",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 13,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "5-4-3-7",
+    "required_letter": "T",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 14,
+    "mode": "plane",
+    "icon": "BLACK_PLANE",
+    "group_lengths": "5-10-4",
+    "required_letter": "F",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "NATIF WATERFALLS OMAN",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "NATIF WATERFALLS OMAN",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 15,
+    "mode": "car",
+    "icon": "RED_CAR",
+    "group_lengths": "4-10",
+    "required_letter": "I",
+    "icon_group": 2,
+    "icon_pos_in_group": 7,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "BAKU AZERBAIJAN",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "BAKU AZERBAIJAN",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 16,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "7-7",
+    "required_letter": "R",
+    "icon_group": 1,
+    "icon_pos_in_group": 7,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 17,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "5-7",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 1,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 18,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "5-5",
+    "required_letter": "T",
+    "icon_group": 2,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CAIRO EGYPT",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 19,
+    "mode": "plane",
+    "icon": "YELLOW_PLANE",
+    "group_lengths": "4-5",
+    "required_letter": "P",
+    "icon_group": 1,
+    "icon_pos_in_group": 1,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "PUNE INDIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "PUNE INDIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 20,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "7-3-4",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "BUFFALO NEW YORK",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 21,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "6-3-5",
+    "required_letter": "R",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TIERRA DEL FUEGO",
+        "source": "stage1.raw",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 22,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "4-3-8",
+    "required_letter": "T",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 23,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "4-6",
+    "required_letter": "S",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "NOME ALASKA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 24,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "7-7",
+    "required_letter": "T",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TALLINN ESTONIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 25,
+    "mode": "car",
+    "icon": "RED_CAR",
+    "group_lengths": "5-5",
+    "required_letter": "I",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "SURAT INDIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "SURAT INDIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 26,
+    "mode": "car",
+    "icon": "BLUE_CAR",
+    "group_lengths": "10-6",
+    "required_letter": "C",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "LASCENSION QUEBEC",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "LASCENSION QUEBEC",
+        "source": "manual.locked_or_candidate",
+        "confidence": "Locked"
+      }
+    ]
+  },
+  {
+    "line": 27,
+    "mode": "horse",
+    "icon": "BLACK_HORSE",
+    "group_lengths": "7-6",
+    "required_letter": "K",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "ANTALYA TURKEY",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ANTALYA TURKEY",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 28,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "10-5",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 29,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "5-6",
+    "required_letter": "R",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "HEARD ISLAND",
+        "source": "stage1.raw",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 30,
+    "mode": "plane",
+    "icon": "RED_PLANE",
+    "group_lengths": "9-6",
+    "required_letter": "O",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "KRASNODAR RUSSIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "KRASNODAR RUSSIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 31,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "16-7",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 10,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "EYJAFJALLAJOKULL ICELAND",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 32,
+    "mode": "car",
+    "icon": "PURPLE_CAR",
+    "group_lengths": "5-9",
+    "required_letter": "M",
+    "icon_group": 1,
+    "icon_pos_in_group": 1,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 33,
+    "mode": "car",
+    "icon": "BLACK_CAR",
+    "group_lengths": "6-6",
+    "required_letter": "Y",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "BEATTY NEVADA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "BEATTY NEVADA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 34,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "4-4",
+    "required_letter": "R",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "LIMA PERU",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 35,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "10-7",
+    "required_letter": "E",
+    "icon_group": 1,
+    "icon_pos_in_group": 9,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "COPENHAGEN DENMARK",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 36,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "7-7",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 7,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ALGIERS ALGERIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 37,
+    "mode": "car",
+    "icon": "YELLOW_CAR",
+    "group_lengths": "4-7",
+    "required_letter": "U",
+    "icon_group": 1,
+    "icon_pos_in_group": 2,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 38,
+    "mode": "plane",
+    "icon": "PURPLE_PLANE",
+    "group_lengths": "5-5-9",
+    "required_letter": "L",
+    "icon_group": 3,
+    "icon_pos_in_group": 7,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "DERBY WHARF AUSTRALIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "DERBY WHARF AUSTRALIA",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 39,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "5-7",
+    "required_letter": "T",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "QUITO ECUADOR",
+        "source": "stage1.raw",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 40,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "5-6",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ARLES FRANCE",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 41,
+    "mode": "car",
+    "icon": "RED_CAR",
+    "group_lengths": "8-6",
+    "required_letter": "I",
+    "icon_group": 1,
+    "icon_pos_in_group": 1,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "ISTANBUL TURKEY",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ISTANBUL TURKEY",
+        "source": "stage2.location_strong",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 42,
+    "mode": "plane",
+    "icon": "GREEN_PLANE",
+    "group_lengths": "6-6",
+    "required_letter": "N",
+    "icon_group": 1,
+    "icon_pos_in_group": 3,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "MANAUS BRAZIL",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MANAUS BRAZIL",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 43,
+    "mode": "car",
+    "icon": "GREEN_CAR",
+    "group_lengths": "5-6",
+    "required_letter": "B",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "VISBY SWEDEN",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "VISBY SWEDEN",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 44,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "9-6",
+    "required_letter": "E",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ASCENSION ISLAND",
+        "source": "stage1.raw",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 45,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "6-6",
+    "required_letter": "T",
+    "icon_group": 1,
+    "icon_pos_in_group": 2,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ITURUP RUSSIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 46,
+    "mode": "horse",
+    "icon": "YELLOW_HORSE",
+    "group_lengths": "12-3-7",
+    "required_letter": "W",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "CHRISTCHURCH NEW ZEALAND",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CHRISTCHURCH NEW ZEALAND",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 47,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "3-7-9",
+    "required_letter": "E",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "NEW ORLEANS LOUISIANA",
+        "source": "stage1.manual_expand",
+        "confidence": "Unconfirmed"
+      }
+    ]
+  },
+  {
+    "line": 48,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "4-8",
+    "required_letter": "E",
+    "icon_group": 2,
+    "icon_pos_in_group": 7,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MALE MALDIVES",
+        "source": "stage1.raw",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 49,
+    "mode": "plane",
+    "icon": "GREEN_PLANE",
+    "group_lengths": "9-8",
+    "required_letter": "N",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "VELINGRAD BULGARIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "VELINGRAD BULGARIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 50,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "10-7",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 51,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "6-10",
+    "required_letter": "T",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MAPUTO MOZAMBIQUE",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 52,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "6-6",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ANKARA TURKEY",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 53,
+    "mode": "horse",
+    "icon": "PURPLE_HORSE",
+    "group_lengths": "7-6-8",
+    "required_letter": "G",
+    "icon_group": 3,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "CASTELO BRANCO PORTUGAL",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CASTELO BRANCO PORTUGAL",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 54,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "5-4",
+    "required_letter": "E",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 55,
+    "mode": "plane",
+    "icon": "RED_PLANE",
+    "group_lengths": "9-7",
+    "required_letter": "O",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "MARRAKESH MOROCCO",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MARRAKESH MOROCCO",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 56,
+    "mode": "plane",
+    "icon": "GREEN_PLANE",
+    "group_lengths": "8-7",
+    "required_letter": "N",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "EDMONTON ALBERTA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "EDMONTON ALBERTA",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 57,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "5-5",
+    "required_letter": "E",
+    "icon_group": 2,
+    "icon_pos_in_group": 2,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 58,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "6-9",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "KUPANG INDONESIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 59,
+    "mode": "plane",
+    "icon": "GREEN_PLANE",
+    "group_lengths": "7-7",
+    "required_letter": "N",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "ORLANDO FLORIDA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ORLANDO FLORIDA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 60,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "6-8",
+    "required_letter": "S",
+    "icon_group": 2,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "LAHORE PAKISTAN",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 61,
+    "mode": "horse",
+    "icon": "YELLOW_HORSE",
+    "group_lengths": "6-3-6",
+    "required_letter": "W",
+    "icon_group": 3,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "MONKEY BAY MALAWI",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MONKEY BAY MALAWI",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 62,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "3-2-2-10",
+    "required_letter": "E",
+    "icon_group": 4,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ILE DE LA POSSESSION",
+        "source": "stage1.raw",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 63,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "5-3-7",
+    "required_letter": "R",
+    "icon_group": 3,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TAMPA BAY FLORIDA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 64,
+    "mode": "plane",
+    "icon": "YELLOW_PLANE",
+    "group_lengths": "8-3-11",
+    "required_letter": "P",
+    "icon_group": 3,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "TACURONG THE PHILIPPINES",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TACURONG THE PHILIPPINES",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 65,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "5-5",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "THANE INDIA",
+        "source": "stage1.raw",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 66,
+    "mode": "car",
+    "icon": "RED_CAR",
+    "group_lengths": "9-8",
+    "required_letter": "I",
+    "icon_group": 2,
+    "icon_pos_in_group": 2,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "MARQUETTE MICHIGAN",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MARQUETTE MICHIGAN",
+        "source": "manual.locked_or_candidate",
+        "confidence": "Locked"
+      }
+    ]
+  },
+  {
+    "line": 67,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "6-5-7",
+    "required_letter": "R",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 68,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "7-7",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TBILISI GEORGIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Probable"
+      }
+    ]
+  },
+  {
+    "line": 69,
+    "mode": "plane",
+    "icon": "PURPLE_PLANE",
+    "group_lengths": "11-6",
+    "required_letter": "L",
+    "icon_group": 1,
+    "icon_pos_in_group": 2,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "VLADIVOSTOK RUSSIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "VLADIVOSTOK RUSSIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 70,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "6-8",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "candidate",
+    "locked_or_selected_phrase": "DEKALB ILLINOIS",
+    "candidate_count": 2,
+    "candidates": [
+      {
+        "phrase": "DEKALB ILLINOIS",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      },
+      {
+        "phrase": "NAZARE PORTUGAL",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 71,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "8-8",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 72,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "6-5-8",
+    "required_letter": "T",
+    "icon_group": 2,
+    "icon_pos_in_group": 5,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 73,
+    "mode": "plane",
+    "icon": "YELLOW_PLANE",
+    "group_lengths": "11",
+    "required_letter": "P",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "SAINT-PIERRE",
+    "candidate_count": 2,
+    "candidates": [
+      {
+        "phrase": "SAINT-PIERRE",
+        "source": "manual.locked_or_candidate",
+        "confidence": "Locked"
+      },
+      {
+        "phrase": "SAINTPIERRE",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 74,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "10-9",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 8,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 75,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "5-4-7",
+    "required_letter": "R",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 76,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "4-5",
+    "required_letter": "T",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 77,
+    "mode": "horse",
+    "icon": "RED_HORSE",
+    "group_lengths": "5-10-7",
+    "required_letter": "H",
+    "icon_group": 3,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "CESKE BUDEJOVICE CZECHIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CESKE BUDEJOVICE CZECHIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 78,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "11-9-11",
+    "required_letter": "E",
+    "icon_group": 1,
+    "icon_pos_in_group": 11,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "YELLOWKNIFE NORTHWEST TERRITORIES",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 79,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "6-6",
+    "required_letter": "S",
+    "icon_group": 2,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 2,
+    "candidates": [
+      {
+        "phrase": "ITURUP RUSSIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      },
+      {
+        "phrase": "MOSCOW RUSSIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 80,
+    "mode": "horse",
+    "icon": "RED_HORSE",
+    "group_lengths": "6-5",
+    "required_letter": "H",
+    "icon_group": 2,
+    "icon_pos_in_group": 2,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "CURICO CHILE",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "CURICO CHILE",
+        "source": "confirmed-line-mappings",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 81,
+    "mode": "plane",
+    "icon": "RED_PLANE",
+    "group_lengths": "10-7",
+    "required_letter": "O",
+    "icon_group": 1,
+    "icon_pos_in_group": 2,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "COCHABAMBA BOLIVIA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "COCHABAMBA BOLIVIA",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 82,
+    "mode": "horse",
+    "icon": "YELLOW_HORSE",
+    "group_lengths": "5-3-7",
+    "required_letter": "W",
+    "icon_group": 2,
+    "icon_pos_in_group": 3,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "OKATO NEW ZEALAND",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "OKATO NEW ZEALAND",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 83,
+    "mode": "boat",
+    "icon": "GOLD_BOAT",
+    "group_lengths": "11",
+    "required_letter": "E",
+    "icon_group": 1,
+    "icon_pos_in_group": 2,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 2,
+    "candidates": [
+      {
+        "phrase": "YELLOWKNIFE",
+        "source": "stage1.raw",
+        "confidence": "Confirmed"
+      },
+      {
+        "phrase": "YELLOWSTONE",
+        "source": "stage1.raw",
+        "confidence": "Unconfirmed"
+      }
+    ]
+  },
+  {
+    "line": 84,
+    "mode": "horse",
+    "icon": "BLUE_HORSE",
+    "group_lengths": "6-4",
+    "required_letter": "D",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "locked",
+    "locked_or_selected_phrase": "SOKODE TOGO",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "SOKODE TOGO",
+        "source": "stage2.location_strong",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 85,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "5-5",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 1,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "ACCRA GHANA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 86,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "12-10",
+    "required_letter": "T",
+    "icon_group": 1,
+    "icon_pos_in_group": 3,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "line": 87,
+    "mode": "boat",
+    "icon": "GREEN_BOAT",
+    "group_lengths": "8-10",
+    "required_letter": "S",
+    "icon_group": 1,
+    "icon_pos_in_group": 3,
+    "line_status": "candidate",
+    "locked_or_selected_phrase": "TASHKENT UZBEKISTAN",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TASHKENT UZBEKISTAN",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 88,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "5-8",
+    "required_letter": "T",
+    "icon_group": 1,
+    "icon_pos_in_group": 4,
+    "line_status": "open",
+    "locked_or_selected_phrase": "",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "DIMTU ETHIOPIA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 89,
+    "mode": "boat",
+    "icon": "BROWN_BOAT",
+    "group_lengths": "7-6",
+    "required_letter": "A",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "candidate",
+    "locked_or_selected_phrase": "TIJUANA MEXICO",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "TIJUANA MEXICO",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 90,
+    "mode": "boat",
+    "icon": "SILVER_BOAT",
+    "group_lengths": "8-6",
+    "required_letter": "R",
+    "icon_group": 1,
+    "icon_pos_in_group": 5,
+    "line_status": "candidate",
+    "locked_or_selected_phrase": "MONTREAL CANADA",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "MONTREAL CANADA",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  },
+  {
+    "line": 91,
+    "mode": "boat",
+    "icon": "PURPLE_BOAT",
+    "group_lengths": "7-6",
+    "required_letter": "T",
+    "icon_group": 1,
+    "icon_pos_in_group": 6,
+    "line_status": "candidate",
+    "locked_or_selected_phrase": "WICHITA KANSAS",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "phrase": "WICHITA KANSAS",
+        "source": "stage1.manual_expand",
+        "confidence": "Confirmed"
+      }
+    ]
+  }
+]

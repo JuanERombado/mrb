@@ -1,0 +1,25 @@
+line	group_lengths	icon	required_letter	rank_in_line	score	phrase	source	confidence	stage1_root_hit	exact_count	root_count	second_count
+8	8-8	GREEN_BOAT	S	1	100	BOBONONG BOTSWANA	atlas.pool	Unconfirmed	0	0	0	0
+8	8-8	GREEN_BOAT	S	2	100	COLUMBIA MISSOURI	atlas.pool	Unconfirmed	0	0	0	0
+8	8-8	GREEN_BOAT	S	3	100	GABORONE BOTSWANA	atlas.pool	Unconfirmed	0	0	0	0
+8	8-8	GREEN_BOAT	S	4	100	RAMOTSWA BOTSWANA	atlas.pool	Unconfirmed	0	0	0	0
+8	8-8	GREEN_BOAT	S	5	100	TLOKWENG BOTSWANA	atlas.pool	Unconfirmed	0	0	0	0
+16	7-7	SILVER_BOAT	R	1	100	CALABAR NIGERIA	atlas.pool	Unconfirmed	0	0	0	8
+16	7-7	SILVER_BOAT	R	2	100	JUPITER FLORIDA	atlas.pool	Unconfirmed	0	0	0	31
+16	7-7	SILVER_BOAT	R	3	100	SHKODER ALBANIA	atlas.pool	Unconfirmed	0	0	0	0
+16	7-7	SILVER_BOAT	R	4	100	TANGIER MOROCCO	atlas.pool	Unconfirmed	0	0	0	13
+16	7-7	SILVER_BOAT	R	5	100	WETZLAR GERMANY	atlas.pool	Unconfirmed	0	0	0	3
+16	7-7	SILVER_BOAT	R	6	100	WINDSOR ONTARIO	atlas.pool	Unconfirmed	0	0	0	0
+28	10-5	GREEN_BOAT	S	1	100	ANKLESHWAR INDIA	atlas.pool	Unconfirmed	0	0	0	56
+28	10-5	GREEN_BOAT	S	2	100	CHALISGAON INDIA	atlas.pool	Unconfirmed	0	0	0	56
+28	10-5	GREEN_BOAT	S	3	100	FORBESGANJ INDIA	atlas.pool	Unconfirmed	0	0	0	56
+28	10-5	GREEN_BOAT	S	4	100	KATSUSHIKA JAPAN	atlas.pool	Unconfirmed	0	0	0	4
+28	10-5	GREEN_BOAT	S	5	100	NAWANSHAHR INDIA	atlas.pool	Unconfirmed	0	0	0	56
+28	10-5	GREEN_BOAT	S	6	100	SANKESHWAR INDIA	atlas.pool	Unconfirmed	0	0	0	56
+57	5-5	GOLD_BOAT	E	1	370	SEOUL SEOUL	atlas.pool	Probable	1	0	28	28
+57	5-5	GOLD_BOAT	E	2	100	DELHI DELHI	atlas.pool	Unconfirmed	0	0	0	0
+57	5-5	GOLD_BOAT	E	3	100	PATAN NEPAL	atlas.pool	Unconfirmed	0	0	0	0
+57	5-5	GOLD_BOAT	E	4	100	PLANO TEXAS	atlas.pool	Unconfirmed	0	0	0	0
+57	5-5	GOLD_BOAT	E	5	100	RUIRU KENYA	atlas.pool	Unconfirmed	0	0	0	0
+57	5-5	GOLD_BOAT	E	6	100	SANAA YEMEN	atlas.pool	Unconfirmed	0	0	0	0
+57	5-5	GOLD_BOAT	E	7	100	THIKA KENYA	atlas.pool	Unconfirmed	0	0	0	0

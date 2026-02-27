@@ -1,0 +1,97 @@
+-///of.we.hirpleddoesn't  exist  and  nothing  close  to  it  exists  either.  Closest  one  is  
+///soft.when.tripled
+   Since  the  puzzle  features  geodesic  spheres  with  colored  sections,  this  could  be  relevant    NOT  SURE  ABOUT  THIS.  TELL  ME  WHAT  DO  YOU  THINK.   (I'm  working  on  a  flat  version  of  the  sphere  to  make  it  more  visually  appealing)   The  whole  puzzle  is  a  "budget"  game  where  the  position  of  a  letter  determines  its  price  (how  
+many
+ 
+triangles
+ 
+it
+ 
+fills).
+ 
+The
+ 
+sphere
+ 
+have
+ 
+48
+ 
+visible
+ 
+triangles.
+ 
+We
+ 
+have
+ 
+48
+ 
+triangles
+ 
+to
+ 
+fill
+ 
+in
+ 
+total.
+  Here’s  the  logic:   The  Starting  Point:  We  know  I  =  2  (2nd  letter,  blue)  and  A  =  6  (6th  letter,  red).  The  jump  from  2  
+to
+ 
+6
+ 
+suggests
+ 
+a
+ 
+x3
+ 
+multiplier.
+ The  letter  A  is  also  the  3rd  letter  of  the  word  "CHAIRS"  in  the  string.  If  we  apply  the  multiplier  
+3x3
+ 
+we
+ 
+get
+ 
+9.
+ The  9th  letter  of  the  string  is  S.  So,  we  fill  9  triangles  (Green).  The  Chain  Reaction:  Now  take  that  S.  It’s  the  6th  letter  of  "CHAIRS".  Apply  the  multiplier  6x3  
+and
+ 
+you
+ 
+get
+ 
+18.
+ The  18th  letter  is  L.  So,  we  fill  18  triangles  (Light  Blue).  The  Final  Piece:  At  this  point,  we’ve  filled  2  +  6  +  9  +  18  =  35  triangles.  To  reach  the  total  of  48,  
+we
+ 
+need
+ 
+exactly
+ 
+13
+ 
+more.
+ The  13th  letter  in  the  string  is  R.  So,  we  fill  the  last  13  triangles  (Orange).   The  Result:   If  you  take  all  the  letters  we  used  (L,  I,  A,  R,  S),  it  spells  out  "LIARS".    A  few  problems  though:  The  letters  aren't  in  the  right  order  and  we're  only  using  about  half  of  the  full  string  provided  so  It  
+could
+ 
+be
+ 
+a
+ 
+coincidence.
+  What  do  you  guys  think?   UPDATE:  this  is  probably  wrong.  Maybe  doing  it  with  the  whole  sphere  instead  of  just  48  
+triangles
+ 
+could
+ 
+lead
+ 
+to
+ 
+something.
+ 
+  
+ 

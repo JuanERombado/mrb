@@ -1,0 +1,8 @@
+﻿{
+  "head" : {
+    "vars" : [ "place", "placeLabel", "countryLabel", "nickname" ]
+  },
+  "results" : {
+    "bindings" : [ ]
+  }
+}

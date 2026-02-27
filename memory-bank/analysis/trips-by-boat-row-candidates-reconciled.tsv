@@ -1,0 +1,112 @@
+line	mode	icon	group_lengths	required_letter	icon_group	icon_pos_in_group	selection_status	selected_phrase	candidate_count	candidate_rank	candidate_phrase	candidate_source	candidate_confidence	selection_reason
+1	car	RED_CAR	5-4	I	2	1	confirmed	MOSUL IRAQ	1	1	MOSUL IRAQ	stage2.location_strong	Confirmed	single candidate
+2	plane	GREEN_PLANE	9-5-8	N	2	1	confirmed	CHARLOTTE NORTH CAROLINA	1	1	CHARLOTTE NORTH CAROLINA	confirmed-line-mappings	Confirmed	single candidate
+3	plane	BLUE_PLANE	7-10	J	1	6	confirmed	AMBANJA MADAGASCAR	1	1	AMBANJA MADAGASCAR	stage2.location_strong	Confirmed	single candidate
+4	car	RED_CAR	7-6	I	2	5	confirmed	ARZAMAS RUSSIA	1	1	ARZAMAS RUSSIA	stage2.location_strong	Probable	single candidate
+5	car	PURPLE_CAR	6-7	M	2	4	confirmed	CASPER WYOMING	1	1	CASPER WYOMING	stage2.location_strong	Probable	single candidate
+6	car	PURPLE_CAR	7	M	1	1	open		0					no candidate currently fits constraints
+7	car	BLACK_CAR	5-5	Y	2	5	candidate	GENOA ITALY	1	1	GENOA ITALY	clue-board	Candidate	single candidate
+8	boat	GREEN_BOAT	8-8	S	2	4	multi		5	1	BOBONONG BOTSWANA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+8	boat	GREEN_BOAT	8-8	S	2	4	multi		5	2	COLUMBIA MISSOURI	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+8	boat	GREEN_BOAT	8-8	S	2	4	multi		5	3	GABORONE BOTSWANA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+8	boat	GREEN_BOAT	8-8	S	2	4	multi		5	4	RAMOTSWA BOTSWANA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+8	boat	GREEN_BOAT	8-8	S	2	4	multi		5	5	TLOKWENG BOTSWANA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+9	horse	GREEN_HORSE	4-6-6	V	1	3	confirmed	NOVA RUSSAS BRAZIL	1	1	NOVA RUSSAS BRAZIL	stage2.location_strong	Confirmed	single candidate
+10	boat	BROWN_BOAT	5-11	A	2	5	candidate	KABUL AFGHANISTAN	1	1	KABUL AFGHANISTAN	stage1.manual_expand	Confirmed	single candidate
+11	car	YELLOW_CAR	7-6	U	1	6	confirmed	GIRESUN TURKEY	1	1	GIRESUN TURKEY	stage2.location_strong	Probable	single candidate
+12	plane	PURPLE_PLANE	3-6-2-7-9	L	2	6	confirmed	SAN MIGUEL DE TUCUMAN ARGENTINA	1	1	SAN MIGUEL DE TUCUMAN ARGENTINA	confirmed-line-mappings	Confirmed	single candidate
+13	boat	PURPLE_BOAT	5-4-3-7	T	2	3	deduced	LOWER HUTT NEW ZEALAND	1	1	LOWER HUTT NEW ZEALAND	clue-board.screenshot	Probable	clue-board screenshot shows LOWER HU[icon]T NEW ZEALAND pattern
+14	plane	BLACK_PLANE	5-10-4	F	1	5	confirmed	NATIF WATERFALLS OMAN	1	1	NATIF WATERFALLS OMAN	confirmed-line-mappings	Confirmed	single candidate
+15	car	RED_CAR	4-10	I	2	7	confirmed	BAKU AZERBAIJAN	1	1	BAKU AZERBAIJAN	stage2.location_strong	Confirmed	single candidate
+16	boat	SILVER_BOAT	7-7	R	1	7	multi		6	1	CALABAR NIGERIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+16	boat	SILVER_BOAT	7-7	R	1	7	multi		6	2	JUPITER FLORIDA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+16	boat	SILVER_BOAT	7-7	R	1	7	multi		6	3	SHKODER ALBANIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+16	boat	SILVER_BOAT	7-7	R	1	7	multi		6	4	TANGIER MOROCCO	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+16	boat	SILVER_BOAT	7-7	R	1	7	multi		6	5	WETZLAR GERMANY	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+16	boat	SILVER_BOAT	7-7	R	1	7	multi		6	6	WINDSOR ONTARIO	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+17	boat	GREEN_BOAT	5-7	S	1	1	candidate	SUCRE BOLIVIA	1	1	SUCRE BOLIVIA	focused.attack	Probable	single candidate
+18	boat	PURPLE_BOAT	5-5	T	2	5	candidate	CAIRO EGYPT	1	1	CAIRO EGYPT	stage1.manual_expand	Confirmed	single candidate
+19	plane	YELLOW_PLANE	4-5	P	1	1	confirmed	PUNE INDIA	1	1	PUNE INDIA	stage2.location_strong	Confirmed	single candidate
+20	boat	BROWN_BOAT	7-3-4	A	1	5	candidate	BUFFALO NEW YORK	1	1	BUFFALO NEW YORK	stage1.manual_expand	Confirmed	single candidate
+21	boat	SILVER_BOAT	6-3-5	R	1	5	candidate	TIERRA DEL FUEGO	1	1	TIERRA DEL FUEGO	stage1.raw	Confirmed	single candidate
+22	boat	PURPLE_BOAT	4-3-8	T	2	3	deduced	DIVO COT EDIVOIRE	1	1	DIVO COT EDIVOIRE	clue-board.screenshot	Probable	latest clue-board crop shows DIVO CO[icon] EDIVOIRE with line 22 geometry
+23	boat	GREEN_BOAT	4-6	S	2	4	candidate	NOME ALASKA	1	1	NOME ALASKA	stage1.manual_expand	Confirmed	single candidate
+24	boat	PURPLE_BOAT	7-7	T	2	3	candidate	TALLINN ESTONIA	1	1	TALLINN ESTONIA	stage1.manual_expand	Confirmed	single candidate
+25	car	RED_CAR	5-5	I	2	4	confirmed	SURAT INDIA	1	1	SURAT INDIA	stage2.location_strong	Confirmed	single candidate
+26	car	BLUE_CAR	10-6	C	1	4	confirmed	LASCENSION QUEBEC	1	1	LASCENSION QUEBEC	manual.locked_or_candidate	Locked	single candidate
+27	horse	BLACK_HORSE	7-6	K	2	4	confirmed	ANTALYA TURKEY	1	1	ANTALYA TURKEY	confirmed-line-mappings	Confirmed	single candidate
+28	boat	GREEN_BOAT	10-5	S	1	6	multi		6	1	ANKLESHWAR INDIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+28	boat	GREEN_BOAT	10-5	S	1	6	multi		6	2	CHALISGAON INDIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+28	boat	GREEN_BOAT	10-5	S	1	6	multi		6	3	FORBESGANJ INDIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+28	boat	GREEN_BOAT	10-5	S	1	6	multi		6	4	KATSUSHIKA JAPAN	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+28	boat	GREEN_BOAT	10-5	S	1	6	multi		6	5	NAWANSHAHR INDIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+28	boat	GREEN_BOAT	10-5	S	1	6	multi		6	6	SANKESHWAR INDIA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+29	boat	SILVER_BOAT	5-6	R	1	4	candidate	HEARD ISLAND	1	1	HEARD ISLAND	stage1.raw	Confirmed	single candidate
+30	plane	RED_PLANE	9-6	O	1	6	confirmed	KRASNODAR RUSSIA	1	1	KRASNODAR RUSSIA	stage2.location_strong	Confirmed	single candidate
+31	boat	BROWN_BOAT	16-7	A	1	10	candidate	EYJAFJALLAJOKULL ICELAND	1	1	EYJAFJALLAJOKULL ICELAND	stage1.manual_expand	Confirmed	single candidate
+32	car	PURPLE_CAR	5-9	M	1	1	open		0					no candidate currently fits constraints
+33	car	BLACK_CAR	6-6	Y	1	6	confirmed	BEATTY NEVADA	1	1	BEATTY NEVADA	stage2.location_strong	Confirmed	single candidate
+34	boat	SILVER_BOAT	4-4	R	2	3	candidate	LIMA PERU	1	1	LIMA PERU	stage1.manual_expand	Confirmed	single candidate
+35	boat	GOLD_BOAT	10-7	E	1	9	candidate	COPENHAGEN DENMARK	1	1	COPENHAGEN DENMARK	stage1.manual_expand	Confirmed	single candidate
+36	boat	GREEN_BOAT	7-7	S	1	7	candidate	ALGIERS ALGERIA	1	1	ALGIERS ALGERIA	stage1.manual_expand	Confirmed	single candidate
+37	car	YELLOW_CAR	4-7	U	1	2	open		0					no candidate currently fits constraints
+38	plane	PURPLE_PLANE	5-5-9	L	3	7	confirmed	DERBY WHARF AUSTRALIA	1	1	DERBY WHARF AUSTRALIA	confirmed-line-mappings	Confirmed	single candidate
+39	boat	PURPLE_BOAT	5-7	T	1	4	candidate	QUITO ECUADOR	1	1	QUITO ECUADOR	stage1.raw	Confirmed	single candidate
+40	boat	GREEN_BOAT	5-6	S	1	5	candidate	ARLES FRANCE	1	1	ARLES FRANCE	stage1.manual_expand	Confirmed	single candidate
+41	car	RED_CAR	8-6	I	1	1	confirmed	ISTANBUL TURKEY	1	1	ISTANBUL TURKEY	stage2.location_strong	Probable	single candidate
+42	plane	GREEN_PLANE	6-6	N	1	3	confirmed	MANAUS BRAZIL	1	1	MANAUS BRAZIL	stage2.location_strong	Confirmed	single candidate
+43	car	GREEN_CAR	5-6	B	1	4	confirmed	VISBY SWEDEN	1	1	VISBY SWEDEN	stage2.location_strong	Confirmed	single candidate
+44	boat	GOLD_BOAT	9-6	E	1	4	candidate	ASCENSION ISLAND	1	1	ASCENSION ISLAND	stage1.raw	Confirmed	single candidate
+45	boat	PURPLE_BOAT	6-6	T	1	2	candidate	ITURUP RUSSIA	1	1	ITURUP RUSSIA	stage1.manual_expand	Confirmed	single candidate
+46	horse	YELLOW_HORSE	12-3-7	W	2	3	confirmed	CHRISTCHURCH NEW ZEALAND	1	1	CHRISTCHURCH NEW ZEALAND	stage2.location_strong	Confirmed	single candidate
+47	boat	GOLD_BOAT	3-7-9	E	2	4	candidate	NEW ORLEANS LOUISIANA	1	1	NEW ORLEANS LOUISIANA	stage1.manual_expand	Unconfirmed	single candidate
+48	boat	GOLD_BOAT	4-8	E	2	7	candidate	MALE MALDIVES	1	1	MALE MALDIVES	stage1.raw	Probable	single candidate
+49	plane	GREEN_PLANE	9-8	N	1	5	confirmed	VELINGRAD BULGARIA	1	1	VELINGRAD BULGARIA	stage2.location_strong	Confirmed	single candidate
+50	boat	GREEN_BOAT	10-7	S	1	3	candidate	CASABLANCA MOROCCO	1	1	CASABLANCA MOROCCO	focused.attack	Probable	single candidate
+51	boat	PURPLE_BOAT	6-10	T	1	5	candidate	MAPUTO MOZAMBIQUE	1	1	MAPUTO MOZAMBIQUE	stage1.manual_expand	Confirmed	single candidate
+52	boat	BROWN_BOAT	6-6	A	1	6	candidate	ANKARA TURKEY	1	1	ANKARA TURKEY	stage1.manual_expand	Confirmed	single candidate
+53	horse	PURPLE_HORSE	7-6-8	G	3	6	confirmed	CASTELO BRANCO PORTUGAL	1	1	CASTELO BRANCO PORTUGAL	stage2.location_strong	Confirmed	single candidate
+54	boat	GOLD_BOAT	5-4	E	2	4	candidate	ALOFI NIUE	1	1	ALOFI NIUE	atlas.hypothesis	Unconfirmed	single candidate
+55	plane	RED_PLANE	9-7	O	2	4	confirmed	MARRAKESH MOROCCO	1	1	MARRAKESH MOROCCO	stage2.location_strong	Confirmed	single candidate
+56	plane	GREEN_PLANE	8-7	N	1	5	confirmed	EDMONTON ALBERTA	1	1	EDMONTON ALBERTA	confirmed-line-mappings	Confirmed	single candidate
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	1	SEOUL SEOUL	atlas.pool	Probable	multiple candidates remain after uniqueness pass
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	2	DELHI DELHI	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	3	PATAN NEPAL	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	4	PLANO TEXAS	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	5	RUIRU KENYA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	6	SANAA YEMEN	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+57	boat	GOLD_BOAT	5-5	E	2	2	multi		7	7	THIKA KENYA	atlas.pool	Unconfirmed	multiple candidates remain after uniqueness pass
+58	boat	BROWN_BOAT	6-9	A	1	4	candidate	KUPANG INDONESIA	1	1	KUPANG INDONESIA	stage1.manual_expand	Confirmed	single candidate
+59	plane	GREEN_PLANE	7-7	N	1	5	confirmed	ORLANDO FLORIDA	1	1	ORLANDO FLORIDA	stage2.location_strong	Confirmed	single candidate
+60	boat	GREEN_BOAT	6-8	S	2	5	candidate	LAHORE PAKISTAN	1	1	LAHORE PAKISTAN	stage1.manual_expand	Confirmed	single candidate
+61	horse	YELLOW_HORSE	6-3-6	W	3	5	confirmed	MONKEY BAY MALAWI	1	1	MONKEY BAY MALAWI	stage2.location_strong	Confirmed	single candidate
+62	boat	GOLD_BOAT	3-2-2-10	E	4	5	candidate	ILE DE LA POSSESSION	1	1	ILE DE LA POSSESSION	stage1.raw	Confirmed	single candidate
+63	boat	SILVER_BOAT	5-3-7	R	3	4	candidate	TAMPA BAY FLORIDA	1	1	TAMPA BAY FLORIDA	stage1.manual_expand	Confirmed	single candidate
+64	plane	YELLOW_PLANE	8-3-11	P	3	6	confirmed	TACURONG THE PHILIPPINES	1	1	TACURONG THE PHILIPPINES	confirmed-line-mappings	Confirmed	single candidate
+65	boat	BROWN_BOAT	5-5	A	1	3	candidate	THANE INDIA	1	1	THANE INDIA	stage1.raw	Probable	single candidate
+66	car	RED_CAR	9-8	I	2	2	confirmed	MARQUETTE MICHIGAN	1	1	MARQUETTE MICHIGAN	manual.locked_or_candidate	Locked	single candidate
+67	boat	SILVER_BOAT	6-5-7	R	2	3	candidate	MARINA GORKA BELARUS	1	1	MARINA GORKA BELARUS	atlas.hypothesis	Unconfirmed	single candidate
+68	boat	GREEN_BOAT	7-7	S	1	6	candidate	TBILISI GEORGIA	1	1	TBILISI GEORGIA	stage1.manual_expand	Probable	single candidate
+69	plane	PURPLE_PLANE	11-6	L	1	2	confirmed	VLADIVOSTOK RUSSIA	1	1	VLADIVOSTOK RUSSIA	stage2.location_strong	Confirmed	single candidate
+70	boat	BROWN_BOAT	6-8	A	1	4	deduced	DEKALB ILLINOIS	1	1	DEKALB ILLINOIS	clue-board.screenshot	Probable	clue-board screenshot shows DEK[icon]AB ILLINOIS pattern
+71	boat	GREEN_BOAT	8-8	S	1	5	candidate	TOADSUCK ARKANSAS	1	1	TOADSUCK ARKANSAS	manual.addition	Probable	single candidate
+72	boat	PURPLE_BOAT	6-5-8	T	2	5	candidate	SUNGAI SIPUT MALAYSIA	1	1	SUNGAI SIPUT MALAYSIA	atlas.hypothesis	Unconfirmed	single candidate
+73	plane	YELLOW_PLANE	11	P	1	6	confirmed	SAINTPIERRE	1	1	SAINTPIERRE	confirmed-line-mappings	Confirmed	single candidate
+74	boat	BROWN_BOAT	10-9	A	1	8	candidate	QUEENSLAND AUSTRALIA	1	1	QUEENSLAND AUSTRALIA	focused.attack	Probable	single candidate
+75	boat	SILVER_BOAT	5-4-7	R	2	3	candidate	KUTNA HORA CZECHIA	1	1	KUTNA HORA CZECHIA	atlas.hypothesis	Unconfirmed	single candidate
+76	boat	PURPLE_BOAT	4-5	T	2	3	candidate	DOHA QATAR	1	1	DOHA QATAR	focused.attack	Probable	single candidate
+77	horse	RED_HORSE	5-10-7	H	3	5	confirmed	CESKE BUDEJOVICE CZECHIA	1	1	CESKE BUDEJOVICE CZECHIA	stage2.location_strong	Confirmed	single candidate
+78	boat	GOLD_BOAT	11-9-11	E	1	11	candidate	YELLOWKNIFE NORTHWEST TERRITORIES	1	1	YELLOWKNIFE NORTHWEST TERRITORIES	stage1.manual_expand	Confirmed	single candidate
+79	boat	GREEN_BOAT	6-6	S	2	4	deduced	MOSCOW RUSSIA	1	1	MOSCOW RUSSIA	stage1.manual_expand	Confirmed	uniqueness pass removed roots already used by single-candidate lines
+80	horse	RED_HORSE	6-5	H	2	2	confirmed	CURICO CHILE	1	1	CURICO CHILE	confirmed-line-mappings	Confirmed	single candidate
+81	plane	RED_PLANE	10-7	O	1	2	confirmed	COCHABAMBA BOLIVIA	1	1	COCHABAMBA BOLIVIA	stage2.location_strong	Confirmed	single candidate
+82	horse	YELLOW_HORSE	5-3-7	W	2	3	confirmed	OKATO NEW ZEALAND	1	1	OKATO NEW ZEALAND	stage2.location_strong	Confirmed	single candidate
+83	boat	GOLD_BOAT	11	E	1	2	deduced	YELLOWSTONE	1	1	YELLOWSTONE	stage1.raw	Unconfirmed	uniqueness pass removed roots already used by single-candidate lines
+84	horse	BLUE_HORSE	6-4	D	1	5	confirmed	SOKODE TOGO	1	1	SOKODE TOGO	stage2.location_strong	Confirmed	single candidate
+85	boat	BROWN_BOAT	5-5	A	1	1	candidate	ACCRA GHANA	1	1	ACCRA GHANA	stage1.manual_expand	Confirmed	single candidate
+86	boat	PURPLE_BOAT	12-10	T	1	3	candidate	ANTANANARIVO MADAGASCAR	1	1	ANTANANARIVO MADAGASCAR	atlas.hypothesis	Unconfirmed	single candidate
+87	boat	GREEN_BOAT	8-10	S	1	3	candidate	TASHKENT UZBEKISTAN	1	1	TASHKENT UZBEKISTAN	stage1.manual_expand	Confirmed	single candidate
+88	boat	PURPLE_BOAT	5-8	T	1	4	candidate	DIMTU ETHIOPIA	1	1	DIMTU ETHIOPIA	stage1.manual_expand	Confirmed	single candidate
+89	boat	BROWN_BOAT	7-6	A	1	5	candidate	TIJUANA MEXICO	1	1	TIJUANA MEXICO	stage1.manual_expand	Confirmed	single candidate
+90	boat	SILVER_BOAT	8-6	R	1	5	candidate	MONTREAL CANADA	1	1	MONTREAL CANADA	stage1.manual_expand	Confirmed	single candidate
+91	boat	PURPLE_BOAT	7-6	T	1	6	candidate	WICHITA KANSAS	1	1	WICHITA KANSAS	stage1.manual_expand	Confirmed	single candidate

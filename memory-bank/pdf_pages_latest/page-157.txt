@@ -1,0 +1,25 @@
+ 
+Archive  theories:   
+ Here's  the  explanation  for  my  schizo  session  ●  The  4  people  in  the  back  =  4  bits  ●  Person  front  left  shows  the  key  (Square,  Circle,  Head)  ●  Apply  the  decode  to  each  person  and  you  get  a  binary  out  depending  on  what  
+you
+ 
+think
+ 
+is
+ 
+a
+ 
+1
+ 
+or
+ 
+0
+ Green  =  0100  ->  4  OR  1011  ->  11  Pink  =  0100  ->  4  OR  1011  ->  11  Blue  =  0011  ->  3  OR  
+1100
+ 
+->
+ 
+12
+ 
+Analysis:
+ 1.  Given  that  the  man  is  covering  the  last  symbol  -->  they  are  the  last  symbol  

@@ -1,0 +1,29 @@
+Connects  to  the  withdrawal  slip  in  the  bank  from  beastbot  clue.  
+  With  a  clue  from  beastbot  “There  are  no  1’s  in  that  number,  which  is  normal  for  a  puzzle  of  this  
+type.
+ 
+But
+ 
+there
+ 
+are
+ 
+0’s,
+ 
+which
+ 
+would
+ 
+normally
+ 
+be
+ 
+highly
+ 
+problematic.”
+  This  points  us  in  the  direction  of  a  cell  phone  T9  cipher.   When  applying  -1,  +1  periodic  shifts  to  numbers  on  the  slip,  the  potential  solution was  achieved.   650283979  5480234354-->  569374888  6399325263   Translating  this  through  the  standard  cell  phone  number  pad  provides  us  with  -  LOWER  HUTT NEW  ZEALAND.   Credits  to  @Sarah  for  the  find    
+Screen  5:  Balerina/Spider( SOLVED:  ANKARA,  
+Turkey)
+ 
+-  Ballerina  (Arabesque  -  Gymnastics  Move)  -  Tarantula  (Arachnid)  
+ 

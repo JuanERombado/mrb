@@ -1,0 +1,2 @@
+/*O_o*/
+google.visualization.Query.setResponse({"version":"0.6","reqId":"0","status":"ok","sig":"1430736947","table":{"cols":[{"id":"A","label":"","type":"string"},{"id":"B","label":"","type":"string"},{"id":"C","label":"","type":"string"}],"rows":[{"c":[null,{"v":"i promise one of these sheets still has the crossword"},{"v":null}]},{"c":[null,{"v":"find it"},{"v":"dd"}]}],"parsedNumHeaders":0}});
